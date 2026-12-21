@@ -1,0 +1,228 @@
+{
+  "八方向F1": {
+    "整图": 20.73,
+    "两端配对": 80.12,
+    "计数": {
+      "TP": 30195,
+      "all_pred": 226672,
+      "resolved_pred": 38109,
+      "unresolved_pred": 188563,
+      "all_truth": 64700,
+      "conditional_truth": 37269,
+      "full_FP": 196477,
+      "full_FN": 34505,
+      "missing_endpoint_FN": 27431,
+      "covered_endpoint_FN": 7074,
+      "corresponding_endpoint_pairs": 36020,
+      "direction_correct_on_corresponding_pairs": 30195
+    },
+    "场景数": 69,
+    "帧数": 2750
+  },
+  "接近任务": {
+    "predicted_rows": 15,
+    "body_clear": 15,
+    "control_valid": 15,
+    "terminal_2_to_8_m": 14,
+    "correct_clear_near_route": 9
+  },
+  "表5.10场景": [
+    "scene-0012",
+    "scene-0013",
+    "scene-0016",
+    "scene-0019",
+    "scene-0020",
+    "scene-0021",
+    "scene-0025",
+    "scene-0026",
+    "scene-0027",
+    "scene-0030",
+    "scene-0032",
+    "scene-0035",
+    "scene-0042",
+    "scene-0047",
+    "scene-0049",
+    "scene-0053",
+    "scene-0059",
+    "scene-0060",
+    "scene-0075",
+    "scene-0092",
+    "scene-0095",
+    "scene-0098",
+    "scene-0099",
+    "scene-0102",
+    "scene-0129"
+  ],
+  "原版未通过衔接复核": [
+    [
+      "scene-0026",
+      0,
+      3,
+      [
+        {
+          "index": 175,
+          "from": [
+            "38f33ff3-80e3-42fe-82b1-447baa87eae5"
+          ],
+          "to": [
+            "b870fb0d-378c-4613-a1ea-5f55ccdaf03c"
+          ]
+        }
+      ]
+    ],
+    [
+      "scene-0026",
+      0,
+      1,
+      [
+        {
+          "index": 175,
+          "from": [
+            "38f33ff3-80e3-42fe-82b1-447baa87eae5"
+          ],
+          "to": [
+            "b870fb0d-378c-4613-a1ea-5f55ccdaf03c"
+          ]
+        }
+      ]
+    ],
+    [
+      "scene-0129",
+      28,
+      0,
+      [
+        {
+          "index": 975,
+          "from": [
+            "3426f386-740d-4d71-9181-18fc9a069b4b"
+          ],
+          "to": [
+            "1e5a2b63-1b6e-4364-b003-d36c89b4714a"
+          ]
+        }
+      ]
+    ]
+  ],
+  "二次搜索": {
+    "lane_connection": {
+      "tasks": 143,
+      "replanned": 6,
+      "generated": 79,
+      "passed": 54
+    },
+    "lane_direction_connection": {
+      "tasks": 143,
+      "replanned": 5,
+      "generated": 60,
+      "passed": 60
+    }
+  },
+  "独立复核": {
+    "lane_connection": {
+      "generated": 79,
+      "passed": 54
+    },
+    "lane_direction_connection": {
+      "generated": 60,
+      "passed": 60
+    }
+  },
+  "各相机配置调整次数": {
+    "S2_1": 256,
+    "S2_3": 373,
+    "S2_6": 632
+  },
+  "类别核对": {
+    "base": {
+      "ordinary_covered": {
+        "n": 18,
+        "schema_valid": 18,
+        "target_correct": 13,
+        "selected_nonnull": 14
+      },
+      "ordinary_missing": {
+        "n": 37,
+        "schema_valid": 37,
+        "target_correct": 0,
+        "selected_nonnull": 12
+      },
+      "true_no_match": {
+        "n": 11,
+        "schema_valid": 11,
+        "target_correct": 0,
+        "selected_nonnull": 3
+      },
+      "controlled_fault": {
+        "n": 33,
+        "schema_valid": 33,
+        "target_correct": 0,
+        "selected_nonnull": 0
+      }
+    },
+    "checked": {
+      "ordinary_covered": {
+        "n": 18,
+        "schema_valid": 18,
+        "target_correct": 15,
+        "selected_nonnull": 16
+      },
+      "ordinary_missing": {
+        "n": 37,
+        "schema_valid": 37,
+        "target_correct": 0,
+        "selected_nonnull": 15
+      },
+      "true_no_match": {
+        "n": 11,
+        "schema_valid": 11,
+        "target_correct": 0,
+        "selected_nonnull": 3
+      },
+      "controlled_fault": {
+        "n": 33,
+        "schema_valid": 33,
+        "target_correct": 0,
+        "selected_nonnull": 0
+      }
+    }
+  },
+  "加粗单元格": {
+    "表5.2 nuScenes 69场景前视三维建图方法对比": 12,
+    "表5.3 nuScenes 69场景不同相机数量的建图结果": 12,
+    "表5.4 静止确认前后的目标选择结果": 6,
+    "表5.5 不同地图约束下的路线生成与车道规则检查结果": 4,
+    "表5.6 KITTI Object单帧三维定位与车辆中心补偿结果": 14,
+    "表5.7 KITTI Tracking连续帧建图与中心补偿结果（11个窗口，1030帧）": 19,
+    "表5.8 Qwen2-VL在三项任务上的验证结果": 10,
+    "表5.9 道路场景图上99条指令的目标选择结果": 18,
+    "表5.10 对象维护消融结果（nuScenes 25场景，前视全距离）": 4,
+    "表5.11 nuScenes节点输出策略对比（六相机联合视域）": 31
+  },
+  "输入指纹": {
+    "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/ablations/map_constraints_dev_full_001/cases.jsonl": "26872a87b2f5f3338e0fe3ebdc45654a3059c99826bedac8cea38e3c43795e57",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/selected69_range50_20261210_v1/by_scene.json": "055bf7610cf6aa8ae0f5e2fe96d6ecb0689ad2303b566b5d26863d709d7aae1c",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/structure_subset_development_navigation_20261209_v1/summary.json": "f54dc7031beb78b99c7c2819162946d50d41e3eaa2a6ec9328da5109cd4a2960",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_compensated_cameras_20261215_v1/by_log.json": "5de765c77015c85b190084d4e88416aafe5e331a120e52f470274ee21fcc20aa",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_compensated_cameras_20261215_v1/by_scene.json": "630825385e0a145b81b58f5bdba0586a2191014d0f0b09bcd26094885d3741d4",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_compensated_cameras_20261215_v1/frames.jsonl.gz": "2904284199ee8718889ec10da9b3e8f9ef93cdbb22c6c0eec1a8b74b7498ff05",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_compensated_cameras_20261215_v1/summary.json": "0738b8cc57ae45b428a6cf9aed6fb7b2e1d0d1bbac4724dd4eb08388d5d2c6a1",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_continuous_audit_20261215_v1/audit.jsonl.gz": "b77090515ba16074c4075f97f3bdcbe39f059b847c4453b04b9c232b36a4728a",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_continuous_audit_20261215_v1/summary.json": "5a2f5dda365f01b114509ac79767d81215e8a5984dff145a51c35f7af19cb8c3",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_lane_transitions_20261215_v1/cases.jsonl.gz": "a63a6a014117bc1f14cc29b45d17e6458601a9871bf8d14a881079527ecd55db",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_lane_transitions_20261215_v1/summary.json": "615b4380c482f0bba29a5c20fa220711261edb28c754ae0bae6f3fdb4b31a4c7",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.3.json": "201aaab0fffdaaa4a83fcedfa542a4bf155153ac49d6280a1aad1b390f114392",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.4.json": "717098388fd1d8b587ee0ac2db48469258655f41ba738fee96e10dda4a80a674",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.5.json": "2e8a3e139dbaf4657b7ca258213f2a48c84464cf2c25713bbe262aa34c676837",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.6.json": "031ff47d52ef51f12346901177147fc18bf1f8e20aa74d333ac52697aa049d79",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.7.json": "90ae8272b59f49e45b085c1f140d6e561ec6779f2c63e140445302b754673bed",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.8.json": "3768fb7561f5465db6153edc1096a679c53fb8e185d1471654521fecbf4c1d09",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/approach.jsonl.gz": "eaf1c4abf2ed728574304f71011e0d10b86c83a3a3ab7f0c8e35590929b65647",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/summary.json": "555c28bf22bb7a06bae2d537d30330d71082a95f4b8b5829db11a547a81e9bc3",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/qwen_navigation_scope_20261209_v1/summary.json": "0e83ed34afa5e246d23aa7f491cb72963f866cb416f069a9ec0d2c9377cda459",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_category_consistency_20261215_v1/paired.jsonl": "8f7f0eaf94c6a0e1162c19dd7e0c5661e974fbf8b66ec84a490258a92eab8267",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_category_consistency_20261215_v1/summary.json": "73582642430007bcdb683fa1d444b842fac51754094bd4468d4ac4e261bd685c",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_graph_replay_20261215_v1/summary.json": "5cfc6b4dfb1d122b057d754bd8f612ffff66c82dcd1c1176d82fae4f471f90f7",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_route_intents_20261215_v1/protocol.json": "4d6ca4b678abacada0230d75d2d91d493f89b301f847fc9f96ffc97eee66a24b",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_route_intents_20261215_v1/replay.json": "a04f681a03ba444a4a4ba88c2bce485f7d66a739e4e036e4f5d9d952d5eebf71"
+  }
+}
