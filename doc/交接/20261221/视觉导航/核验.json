@@ -1,0 +1,36 @@
+{
+  "verified_files": 792,
+  "causal_bindings": 1526,
+  "tasks": [
+    5832,
+    84,
+    210
+  ],
+  "pixel_test": {
+    "color": [
+      "white",
+      "gray",
+      "white"
+    ],
+    "class": [
+      "car",
+      "bus",
+      "car"
+    ]
+  },
+  "async": {
+    "used": 52,
+    "requests": 94,
+    "calls": 42,
+    "hits": 31,
+    "deferred": 21
+  },
+  "batch_differences": [],
+  "archive_differences": [
+    "scene-0092-f016-d004"
+  ],
+  "model_matches_archive": {
+    "model-00001-of-00002.safetensors": true,
+    "model-00002-of-00002.safetensors": true
+  }
+}

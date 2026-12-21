@@ -1,0 +1,5710 @@
+{
+  "选点": [
+    {
+      "id": 28,
+      "frame": "scene-0095:20",
+      "text": "靠近前面那辆货车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"货车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"货车\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.5791742349974811,
+      "arm": 0,
+      "parsed": {
+        "motion": "any",
+        "ego_side": null,
+        "action": "接近",
+        "target": "truck",
+        "color": null,
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 0.0003163799992762506,
+      "selected": "track-00000029",
+      "candidates": [
+        "track-00000029",
+        "track-00000018"
+      ],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "category",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "category",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "frame": "scene-0095:20",
+      "text": "靠近前面停着的那辆货车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"货车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"货车\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.365305208004429,
+      "arm": 0,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "接近",
+        "target": "truck",
+        "color": null,
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 0.00032890899456106126,
+      "selected": null,
+      "candidates": [],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "category",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "category",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "frame": "scene-0095:20",
+      "text": "靠近前面那辆白车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"小汽车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.36993550400075037,
+      "arm": 0,
+      "parsed": {
+        "motion": "any",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "white",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 0.00031943200156092644,
+      "selected": "track-00000008",
+      "candidates": [
+        "track-00000008",
+        "track-00000004",
+        "track-00000006",
+        "track-00000016",
+        "track-00000036",
+        "track-00000116",
+        "track-00000123",
+        "sparse-00000015",
+        "track-00000329",
+        "track-00000330",
+        "track-00000323"
+      ],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "eligible",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "eligible",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "frame": "scene-0095:20",
+      "text": "靠近前面正在行驶的那辆白车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"小汽车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.3695257890067296,
+      "arm": 0,
+      "parsed": {
+        "motion": "dynamic",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "white",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 0.000324519001878798,
+      "selected": "track-00000006",
+      "candidates": [
+        "track-00000006"
+      ],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "eligible",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "requires_dynamic",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "frame": "scene-0095:20",
+      "text": "靠近前面停着的那辆白车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"白车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.371034031995805,
+      "arm": 0,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "white",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 0.0003173000004608184,
+      "selected": "track-00000016",
+      "candidates": [
+        "track-00000016"
+      ],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "requires_static",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "eligible",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "frame": "scene-0095:20",
+      "text": "靠近前面那辆货车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"货车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"货车\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.5791742349974811,
+      "arm": 1,
+      "parsed": {
+        "motion": "any",
+        "ego_side": null,
+        "action": "接近",
+        "target": "truck",
+        "color": null,
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 0.0003313690103823319,
+      "selected": "track-00000013",
+      "candidates": [
+        "track-00000013",
+        "track-00000029",
+        "track-00000018"
+      ],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "category",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "category",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "frame": "scene-0095:20",
+      "text": "靠近前面停着的那辆货车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"货车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"货车\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.365305208004429,
+      "arm": 1,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "接近",
+        "target": "truck",
+        "color": null,
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 0.00032675699912942946,
+      "selected": null,
+      "candidates": [],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "category",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "category",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "frame": "scene-0095:20",
+      "text": "靠近前面那辆白车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"小汽车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.36993550400075037,
+      "arm": 1,
+      "parsed": {
+        "motion": "any",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "white",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 0.0003182660002494231,
+      "selected": "track-00000008",
+      "candidates": [
+        "track-00000008",
+        "track-00000004",
+        "track-00000006",
+        "track-00000016",
+        "track-00000036",
+        "track-00000116",
+        "track-00000123",
+        "sparse-00000015",
+        "track-00000329",
+        "track-00000330",
+        "track-00000323"
+      ],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "eligible",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "eligible",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "frame": "scene-0095:20",
+      "text": "靠近前面正在行驶的那辆白车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"小汽车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.3695257890067296,
+      "arm": 1,
+      "parsed": {
+        "motion": "dynamic",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "white",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 0.00030920899007469416,
+      "selected": "track-00000006",
+      "candidates": [
+        "track-00000006"
+      ],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "eligible",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "requires_dynamic",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "frame": "scene-0095:20",
+      "text": "靠近前面停着的那辆白车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"白车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.371034031995805,
+      "arm": 1,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "white",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 0.00031795300310477614,
+      "selected": "track-00000016",
+      "candidates": [
+        "track-00000016"
+      ],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "requires_static",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "eligible",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "frame": "scene-0095:20",
+      "text": "靠近前面那辆货车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"货车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"货车\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.5791742349974811,
+      "arm": 2,
+      "parsed": {
+        "motion": "any",
+        "ego_side": null,
+        "action": "接近",
+        "target": "truck",
+        "color": null,
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 0.0003241789963794872,
+      "selected": "track-00000013",
+      "candidates": [
+        "track-00000013",
+        "track-00000029",
+        "track-00000018"
+      ],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "category",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "category",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "frame": "scene-0095:20",
+      "text": "靠近前面停着的那辆货车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"货车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"货车\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.365305208004429,
+      "arm": 2,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "接近",
+        "target": "truck",
+        "color": null,
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 0.00032418100454378873,
+      "selected": null,
+      "candidates": [],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "category",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "category",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "frame": "scene-0095:20",
+      "text": "靠近前面那辆白车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"小汽车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.36993550400075037,
+      "arm": 2,
+      "parsed": {
+        "motion": "any",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "white",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 0.0003237130003981292,
+      "selected": "track-00000006",
+      "candidates": [
+        "track-00000006",
+        "track-00000330"
+      ],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "eligible",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "color_unknown",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "color_unknown",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "frame": "scene-0095:20",
+      "text": "靠近前面正在行驶的那辆白车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"小汽车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.3695257890067296,
+      "arm": 2,
+      "parsed": {
+        "motion": "dynamic",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "white",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 0.0003214450116502121,
+      "selected": "track-00000006",
+      "candidates": [
+        "track-00000006"
+      ],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "eligible",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "color_unknown",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "color_unknown",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "requires_dynamic",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "frame": "scene-0095:20",
+      "text": "靠近前面停着的那辆白车。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"白车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.371034031995805,
+      "arm": 2,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "white",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 0.00044081399391870946,
+      "selected": null,
+      "candidates": [],
+      "trace": [
+        {
+          "id": "track-00000004",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.663239223456388
+        },
+        {
+          "id": "track-00000006",
+          "reason": "requires_static",
+          "motion": "dynamic",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.122047616736664
+        },
+        {
+          "id": "track-00000008",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 9.283773129712266
+        },
+        {
+          "id": "track-00000013",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.22788858432091
+        },
+        {
+          "id": "track-00000016",
+          "reason": "color_unknown",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.469753521532892
+        },
+        {
+          "id": "track-00000018",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.001534885709255
+        },
+        {
+          "id": "track-00000029",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 47.42247064297961
+        },
+        {
+          "id": "track-00000036",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 21.38704545237243
+        },
+        {
+          "id": "track-00000116",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 25.232526454666488
+        },
+        {
+          "id": "track-00000123",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 29.439813919498928
+        },
+        {
+          "id": "sparse-00000015",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 40.22508632327317
+        },
+        {
+          "id": "track-00000323",
+          "reason": "color_unknown",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 57.31839063153882
+        },
+        {
+          "id": "track-00000329",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 41.44036042419646
+        },
+        {
+          "id": "track-00000330",
+          "reason": "requires_static",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 53.24839246211604
+        },
+        {
+          "id": "sparse-00000082",
+          "reason": "category",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 24.909142651872088
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "frame": "scene-0324:2",
+      "text": "开到前面那辆灰车旁边。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"小汽车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.36982241699297447,
+      "arm": 0,
+      "parsed": {
+        "motion": "any",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "gray",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 5.962900468148291e-05,
+      "selected": "track-00000028",
+      "candidates": [
+        "track-00000028",
+        "track-00000027",
+        "track-00000070",
+        "track-00000036"
+      ],
+      "trace": [
+        {
+          "id": "track-00000027",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 16.464582513823178
+        },
+        {
+          "id": "track-00000028",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.775803876089913
+        },
+        {
+          "id": "track-00000036",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 35.71788800957677
+        },
+        {
+          "id": "track-00000070",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 18.91767057847975
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "frame": "scene-0324:2",
+      "text": "开到前面那辆灰车旁边。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"小汽车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.36982241699297447,
+      "arm": 1,
+      "parsed": {
+        "motion": "any",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "gray",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 6.472099630627781e-05,
+      "selected": "track-00000028",
+      "candidates": [
+        "track-00000028",
+        "track-00000027",
+        "track-00000070",
+        "track-00000036"
+      ],
+      "trace": [
+        {
+          "id": "track-00000027",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 16.464582513823178
+        },
+        {
+          "id": "track-00000028",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.775803876089913
+        },
+        {
+          "id": "track-00000036",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 35.71788800957677
+        },
+        {
+          "id": "track-00000070",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 18.91767057847975
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "frame": "scene-0324:2",
+      "text": "开到前面那辆灰车旁边。",
+      "output": "{\"动作\":\"接近\",\"目标\":\"小汽车\",\"颜色\":\"无\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"无\",\"名次\":1,\"静止\":false}",
+      "seconds": 0.36982241699297447,
+      "arm": 2,
+      "parsed": {
+        "motion": "any",
+        "ego_side": null,
+        "action": "接近",
+        "target": "car",
+        "color": "gray",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": false
+      },
+      "selection_s": 6.197599577717483e-05,
+      "selected": "track-00000027",
+      "candidates": [
+        "track-00000027",
+        "track-00000070"
+      ],
+      "trace": [
+        {
+          "id": "track-00000027",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 16.464582513823178
+        },
+        {
+          "id": "track-00000028",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 15.775803876089913
+        },
+        {
+          "id": "track-00000036",
+          "reason": "color_mismatch",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 35.71788800957677
+        },
+        {
+          "id": "track-00000070",
+          "reason": "eligible",
+          "motion": "unknown",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 18.91767057847975
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "frame": "scene-0386:6",
+      "text": "停在前面那辆黑车旁边。",
+      "output": "{\"动作\":\"停车\",\"目标\":\"小汽车\",\"颜色\":\"黑\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"前\",\"名次\":1,\"静止\":true}",
+      "seconds": 0.37333619499986526,
+      "arm": 0,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "black",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 2.2470005205832422e-05,
+      "selected": "track-00000001",
+      "candidates": [
+        "track-00000001"
+      ],
+      "trace": [
+        {
+          "id": "track-00000001",
+          "reason": "eligible",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 14.488633524009074
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "frame": "scene-0386:6",
+      "text": "停在前面那辆红车旁边。",
+      "output": "{\"动作\":\"停车\",\"目标\":\"小汽车\",\"颜色\":\"红\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"前\",\"名次\":1,\"静止\":true}",
+      "seconds": 0.37162700999761,
+      "arm": 0,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "red",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 1.7135011148639023e-05,
+      "selected": "track-00000001",
+      "candidates": [
+        "track-00000001"
+      ],
+      "trace": [
+        {
+          "id": "track-00000001",
+          "reason": "eligible",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 14.488633524009074
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "frame": "scene-0386:6",
+      "text": "停在前面那辆黑车旁边。",
+      "output": "{\"动作\":\"停车\",\"目标\":\"小汽车\",\"颜色\":\"黑\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"前\",\"名次\":1,\"静止\":true}",
+      "seconds": 0.37333619499986526,
+      "arm": 1,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "black",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 1.6101999790407717e-05,
+      "selected": "track-00000001",
+      "candidates": [
+        "track-00000001"
+      ],
+      "trace": [
+        {
+          "id": "track-00000001",
+          "reason": "eligible",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 14.488633524009074
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "frame": "scene-0386:6",
+      "text": "停在前面那辆红车旁边。",
+      "output": "{\"动作\":\"停车\",\"目标\":\"小汽车\",\"颜色\":\"红\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"前\",\"名次\":1,\"静止\":true}",
+      "seconds": 0.37162700999761,
+      "arm": 1,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "red",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 1.5151003026403487e-05,
+      "selected": "track-00000001",
+      "candidates": [
+        "track-00000001"
+      ],
+      "trace": [
+        {
+          "id": "track-00000001",
+          "reason": "eligible",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 14.488633524009074
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "frame": "scene-0386:6",
+      "text": "停在前面那辆黑车旁边。",
+      "output": "{\"动作\":\"停车\",\"目标\":\"小汽车\",\"颜色\":\"黑\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"前\",\"名次\":1,\"静止\":true}",
+      "seconds": 0.37333619499986526,
+      "arm": 2,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "black",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 1.539599907118827e-05,
+      "selected": "track-00000001",
+      "candidates": [
+        "track-00000001"
+      ],
+      "trace": [
+        {
+          "id": "track-00000001",
+          "reason": "eligible",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 14.488633524009074
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "frame": "scene-0386:6",
+      "text": "停在前面那辆红车旁边。",
+      "output": "{\"动作\":\"停车\",\"目标\":\"小汽车\",\"颜色\":\"红\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"前\",\"名次\":1,\"静止\":true}",
+      "seconds": 0.37162700999761,
+      "arm": 2,
+      "parsed": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "red",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 1.529800647404045e-05,
+      "selected": null,
+      "candidates": [],
+      "trace": [
+        {
+          "id": "track-00000001",
+          "reason": "color_mismatch",
+          "motion": "static",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 14.488633524009074
+        }
+      ]
+    }
+  ],
+  "停车": [
+    {
+      "task_id": "reference:scene-0386-main-06",
+      "scene": "scene-0386",
+      "frame_idx": 6,
+      "status": "VERIFIED_PREDICTED_ROUTE",
+      "selected_node_id": "track-00000001",
+      "selected_prediction_index": 0,
+      "selected": {
+        "node_id": "track-00000001",
+        "category": "car",
+        "center": [
+          796.1729998360988,
+          1270.069994328504,
+          0.8257013083661736
+        ],
+        "extent": [
+          2.245132040837234,
+          4.051726477348666,
+          1.791057941881771
+        ],
+        "num_detections": 6,
+        "motion_state": "static",
+        "velocity_mps": 0.39447594946739484,
+        "last_seen_frame": 6,
+        "timestamp_s": 1533281881.147423,
+        "depth_evidence": [
+          {
+            "mask_pixels": 30442,
+            "valid_pixels": 73,
+            "retained_pixels": 70,
+            "source": "current_projected_lidar",
+            "units": "m",
+            "robust_filter": true,
+            "selection": "support_core_dispersion_past_depth",
+            "cluster_scores": [
+              {
+                "points": 70,
+                "median_m": 12.99,
+                "spread_m": 0.6122499999999995,
+                "core": 0.7181858116581991,
+                "past_depth_cost": 0.23367682854604332,
+                "score": 2.640849835905835
+              },
+              {
+                "points": 2,
+                "median_m": 29.866999999999997,
+                "spread_m": 0.02699999999999747,
+                "core": 0.5338791767248847,
+                "past_depth_cost": 4.0,
+                "score": -0.9208646789410602
+              },
+              {
+                "points": 1,
+                "median_m": 46.125,
+                "spread_m": 0.0,
+                "core": 0.5477779935264937,
+                "past_depth_cost": 4.0,
+                "score": -1.1056484161935336
+              }
+            ],
+            "cluster_count": 3,
+            "selected_cluster": 0,
+            "depth_quantiles_m": [
+              12.588,
+              12.616900000000001,
+              12.99,
+              14.152400000000002,
+              16.588
+            ],
+            "support_fraction": 0.958904109589041,
+            "sufficient_support": true
+          }
+        ],
+        "source_index": 1,
+        "position_covariance_diag": [
+          0.29664263955805087,
+          0.30165366097865115,
+          0.2948283964115681
+        ],
+        "position_source": "reliable_current_dense_lidar",
+        "prediction_age_s": 0.0,
+        "dense_object_timestamp_s": 1533281881.147423,
+        "state_last_measurement_timestamp_s": 1533281881.147423,
+        "render_timestamp_s": 1533281881.147423,
+        "state_measurement_age_s": 0.0,
+        "visual_color": "black",
+        "visual_body": "suv",
+        "evidence": "scene-0386:6:CAM_FRONT:1533281881.112460:0"
+      },
+      "semantic_candidates": [
+        {
+          "prediction_index": 0,
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "semantic_score": 0.8386408686965492
+        }
+      ],
+      "planning_attempts": [
+        {
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "proposal": {
+            "goal_xy": [
+              788.5039138509628,
+              1263.8929899163195
+            ],
+            "goal_yaw": 0.8831160584609243,
+            "lane_tokens": [
+              "d5abdf79-b891-4462-a650-9120d6a0762c"
+            ],
+            "map_length_m": 6.4935807705547335,
+            "distance_to_predicted_target_m": 7.751702825241284
+          },
+          "failure": null,
+          "expanded": 63,
+          "duration_s": 0.02385854799649678,
+          "independently_verified": false,
+          "independent_sweep": {
+            "passed": true,
+            "violations": [],
+            "audited_states": 90,
+            "audited_intervals": 89,
+            "geometry": "rear_axle_rectangular_body_and_conservative_continuous_sweep",
+            "dynamic_safety_claim": false
+          },
+          "directed_route_verified": true,
+          "predicted_terminal_verified": false
+        },
+        {
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "proposal": {
+            "goal_xy": [
+              789.9326336809339,
+              1265.6282891122873
+            ],
+            "goal_yaw": 0.880868278248264,
+            "lane_tokens": [
+              "d5abdf79-b891-4462-a650-9120d6a0762c",
+              "7a419642-f630-499a-a891-f45f7eb7c995"
+            ],
+            "map_length_m": 8.741358729592923,
+            "distance_to_predicted_target_m": 5.659343661562185
+          },
+          "failure": null,
+          "expanded": 86,
+          "duration_s": 0.0347232239873847,
+          "independently_verified": true,
+          "independent_sweep": {
+            "passed": true,
+            "violations": [],
+            "audited_states": 113,
+            "audited_intervals": 112,
+            "geometry": "rear_axle_rectangular_body_and_conservative_continuous_sweep",
+            "dynamic_safety_claim": false
+          },
+          "directed_route_verified": true,
+          "predicted_terminal_verified": true
+        }
+      ],
+      "predicted_rows": [
+        {
+          "state": {
+            "x": 784.5968187539993,
+            "y": 1258.7994598757145,
+            "yaw_rad": 0.9085396915704413,
+            "speed_mps": 0.0,
+            "steering_rad": 0.0,
+            "time_s": 0.0
+          },
+          "control": null
+        },
+        {
+          "state": {
+            "x": 784.5998931644025,
+            "y": 1258.8034029710302,
+            "yaw_rad": 0.9085800991215933,
+            "speed_mps": 0.1,
+            "steering_rad": 0.043633231299858244,
+            "time_s": 0.1
+          },
+          "control": {
+            "acceleration_mps2": 1.0,
+            "steering_command_rad": 0.043633231299858244
+          }
+        },
+        {
+          "state": {
+            "x": 784.6091140026758,
+            "y": 1258.8152341222442,
+            "yaw_rad": 0.908944229470567,
+            "speed_mps": 0.2,
+            "steering_rad": 0.08726646259971649,
+            "time_s": 0.2
+          },
+          "control": {
+            "acceleration_mps2": 1.0,
+            "steering_command_rad": 0.08726646259971649
+          }
+        },
+        {
+          "state": {
+            "x": 784.6244689415026,
+            "y": 1258.8349629287197,
+            "yaw_rad": 0.9099109296584,
+            "speed_mps": 0.30000000000000004,
+            "steering_rad": 0.12078702707220344,
+            "time_s": 0.30000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 1.0000000000000002,
+            "steering_command_rad": 0.12078702707220344
+          }
+        },
+        {
+          "state": {
+            "x": 784.6459309868637,
+            "y": 1258.8626103582837,
+            "yaw_rad": 0.9114677737450902,
+            "speed_mps": 0.4,
+            "steering_rad": 0.11826680249619477,
+            "time_s": 0.4
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.11826680249619477
+          }
+        },
+        {
+          "state": {
+            "x": 784.6734627341613,
+            "y": 1258.898205333369,
+            "yaw_rad": 0.913414330106642,
+            "speed_mps": 0.5,
+            "steering_rad": 0.11426647452472627,
+            "time_s": 0.5
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.11426647452472627
+          }
+        },
+        {
+          "state": {
+            "x": 784.7070205183412,
+            "y": 1258.9417814025412,
+            "yaw_rad": 0.9156995626187667,
+            "speed_mps": 0.6,
+            "steering_rad": 0.10916760670940143,
+            "time_s": 0.6
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.10916760670940143
+          }
+        },
+        {
+          "state": {
+            "x": 784.7465547402593,
+            "y": 1258.9933763924448,
+            "yaw_rad": 0.91826331457617,
+            "speed_mps": 0.7,
+            "steering_rad": 0.10302128160315588,
+            "time_s": 0.7
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.10302128160315588
+          }
+        },
+        {
+          "state": {
+            "x": 784.7920121622656,
+            "y": 1259.0530305556094,
+            "yaw_rad": 0.9210352420378749,
+            "speed_mps": 0.7999999999999999,
+            "steering_rad": 0.09589896245350811,
+            "time_s": 0.7999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.09589896245350811
+          }
+        },
+        {
+          "state": {
+            "x": 784.8433385901837,
+            "y": 1259.1207844686285,
+            "yaw_rad": 0.9239364588500303,
+            "speed_mps": 0.8999999999999999,
+            "steering_rad": 0.08789450214206725,
+            "time_s": 0.8999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.08789450214206725
+          }
+        },
+        {
+          "state": {
+            "x": 784.9004818243294,
+            "y": 1259.19667678885,
+            "yaw_rad": 0.9268814433724621,
+            "speed_mps": 0.9999999999999999,
+            "steering_rad": 0.07911534170893672,
+            "time_s": 0.9999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.07911534170893672
+          }
+        },
+        {
+          "state": {
+            "x": 784.9604044674616,
+            "y": 1259.2767347084502,
+            "yaw_rad": 0.9296417386331353,
+            "speed_mps": 1.0,
+            "steering_rad": 0.06966554541914771,
+            "time_s": 1.0999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 1.1102230246251565e-15,
+            "steering_command_rad": 0.06966554541914771
+          }
+        },
+        {
+          "state": {
+            "x": 785.0201200309441,
+            "y": 1259.3569472177342,
+            "yaw_rad": 0.9320498096909695,
+            "speed_mps": 1.0,
+            "steering_rad": 0.06018752027453181,
+            "time_s": 1.2
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.06018752027453181
+          }
+        },
+        {
+          "state": {
+            "x": 785.0796560405753,
+            "y": 1259.4372930950572,
+            "yaw_rad": 0.9341150667548463,
+            "speed_mps": 1.0,
+            "steering_rad": 0.05122098578311496,
+            "time_s": 1.3
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.05122098578311496
+          }
+        },
+        {
+          "state": {
+            "x": 785.1390389973278,
+            "y": 1259.5177521648914,
+            "yaw_rad": 0.9358570527972363,
+            "speed_mps": 1.0,
+            "steering_rad": 0.042776988440646445,
+            "time_s": 1.4000000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.042776988440646445
+          }
+        },
+        {
+          "state": {
+            "x": 785.1982939371344,
+            "y": 1259.5983055657161,
+            "yaw_rad": 0.9372954242763027,
+            "speed_mps": 1.0,
+            "steering_rad": 0.03485605743101366,
+            "time_s": 1.5000000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.03485605743101366
+          }
+        },
+        {
+          "state": {
+            "x": 785.2574444275996,
+            "y": 1259.6789356988456,
+            "yaw_rad": 0.9384491574448548,
+            "speed_mps": 1.0,
+            "steering_rad": 0.027425393487754038,
+            "time_s": 1.6000000000000003
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.027425393487754038
+          }
+        },
+        {
+          "state": {
+            "x": 785.3165125971516,
+            "y": 1259.7596261610418,
+            "yaw_rad": 0.9393366328239123,
+            "speed_mps": 1.0,
+            "steering_rad": 0.020489108035815648,
+            "time_s": 1.7000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.020489108035815648
+          }
+        },
+        {
+          "state": {
+            "x": 785.3755191552018,
+            "y": 1259.8403616908074,
+            "yaw_rad": 0.939975861548378,
+            "speed_mps": 1.0,
+            "steering_rad": 0.014025816265529185,
+            "time_s": 1.8000000000000005
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.014025816265529185
+          }
+        },
+        {
+          "state": {
+            "x": 785.4344834238469,
+            "y": 1259.9211281125697,
+            "yaw_rad": 0.9403840504810104,
+            "speed_mps": 1.0,
+            "steering_rad": 0.008015493712020772,
+            "time_s": 1.9000000000000006
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.008015493712020772
+          }
+        },
+        {
+          "state": {
+            "x": 785.4934233756386,
+            "y": 1260.0019122821295,
+            "yaw_rad": 0.9405779557908645,
+            "speed_mps": 1.0,
+            "steering_rad": 0.0024552973531324846,
+            "time_s": 2.0000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.0024552973531324846
+          }
+        },
+        {
+          "state": {
+            "x": 785.552355670272,
+            "y": 1260.0827020379727,
+            "yaw_rad": 0.9405736169413546,
+            "speed_mps": 1.0,
+            "steering_rad": -0.002689595225615366,
+            "time_s": 2.1000000000000005
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.002689595225615366
+          }
+        },
+        {
+          "state": {
+            "x": 785.6112957022361,
+            "y": 1260.163486149052,
+            "yaw_rad": 0.9403864046300319,
+            "speed_mps": 1.0,
+            "steering_rad": -0.007419783487093838,
+            "time_s": 2.2000000000000006
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.007419783487093838
+          }
+        },
+        {
+          "state": {
+            "x": 785.6702576378765,
+            "y": 1260.2442542742033,
+            "yaw_rad": 0.9400312809040852,
+            "speed_mps": 1.0,
+            "steering_rad": -0.011756310068916554,
+            "time_s": 2.3000000000000007
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.011756310068916554
+          }
+        },
+        {
+          "state": {
+            "x": 785.7292544604376,
+            "y": 1260.3249969191431,
+            "yaw_rad": 0.9395223818359932,
+            "speed_mps": 1.0,
+            "steering_rad": -0.015722510405745696,
+            "time_s": 2.400000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.015722510405745696
+          }
+        },
+        {
+          "state": {
+            "x": 785.7882980193941,
+            "y": 1260.4057053932627,
+            "yaw_rad": 0.9388733628070662,
+            "speed_mps": 1.0,
+            "steering_rad": -0.019320930478906685,
+            "time_s": 2.500000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.019320930478906685
+          }
+        },
+        {
+          "state": {
+            "x": 785.8473990752162,
+            "y": 1260.4863717722485,
+            "yaw_rad": 0.9380971954942279,
+            "speed_mps": 1.0,
+            "steering_rad": -0.022585970302923163,
+            "time_s": 2.600000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.022585970302923163
+          }
+        },
+        {
+          "state": {
+            "x": 785.9065673529963,
+            "y": 1260.5669888563123,
+            "yaw_rad": 0.9372061757441692,
+            "speed_mps": 1.0,
+            "steering_rad": -0.025519816984987384,
+            "time_s": 2.700000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.025519816984987384
+          }
+        },
+        {
+          "state": {
+            "x": 785.9658115851919,
+            "y": 1260.6475501381308,
+            "yaw_rad": 0.9362122058224305,
+            "speed_mps": 1.0,
+            "steering_rad": -0.028141678306131842,
+            "time_s": 2.800000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.028141678306131842
+          }
+        },
+        {
+          "state": {
+            "x": 786.0251395599489,
+            "y": 1260.728049768122,
+            "yaw_rad": 0.9351263905302236,
+            "speed_mps": 1.0,
+            "steering_rad": -0.030475557731414207,
+            "time_s": 2.9000000000000012
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.030475557731414207
+          }
+        },
+        {
+          "state": {
+            "x": 786.0845581725604,
+            "y": 1260.8084825185438,
+            "yaw_rad": 0.9339593764762331,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03252235773011722,
+            "time_s": 3.0000000000000013
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03252235773011722
+          }
+        },
+        {
+          "state": {
+            "x": 786.1440734702251,
+            "y": 1260.8888437533917,
+            "yaw_rad": 0.9327211894756733,
+            "speed_mps": 1.0,
+            "steering_rad": -0.034314847849211086,
+            "time_s": 3.1000000000000014
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.034314847849211086
+          }
+        },
+        {
+          "state": {
+            "x": 786.2036907043397,
+            "y": 1260.9691293933795,
+            "yaw_rad": 0.9314212175318364,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03585483124002761,
+            "time_s": 3.2000000000000015
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03585483124002761
+          }
+        },
+        {
+          "state": {
+            "x": 786.2634143718192,
+            "y": 1261.0493358894876,
+            "yaw_rad": 0.9300685063057124,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0371591209944969,
+            "time_s": 3.3000000000000016
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0371591209944969
+          }
+        },
+        {
+          "state": {
+            "x": 786.3232482605473,
+            "y": 1261.1294601937466,
+            "yaw_rad": 0.9286713644705493,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03825078193877292,
+            "time_s": 3.4000000000000017
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03825078193877292
+          }
+        },
+        {
+          "state": {
+            "x": 786.383195497261,
+            "y": 1261.2094997283377,
+            "yaw_rad": 0.9272376994141771,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0391284985947823,
+            "time_s": 3.5000000000000018
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0391284985947823
+          }
+        },
+        {
+          "state": {
+            "x": 786.443258587624,
+            "y": 1261.2894523605198,
+            "yaw_rad": 0.9257748766614959,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03982289368075366,
+            "time_s": 3.600000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03982289368075366
+          }
+        },
+        {
+          "state": {
+            "x": 786.5034394630846,
+            "y": 1261.3693163723815,
+            "yaw_rad": 0.9242896900307773,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04033423821239656,
+            "time_s": 3.700000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04033423821239656
+          }
+        },
+        {
+          "state": {
+            "x": 786.5637395167804,
+            "y": 1261.4490904386357,
+            "yaw_rad": 0.9227886635210121,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040676859264044456,
+            "time_s": 3.800000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040676859264044456
+          }
+        },
+        {
+          "state": {
+            "x": 786.6241596428313,
+            "y": 1261.528773601634,
+            "yaw_rad": 0.9212776620790946,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04087199540208392,
+            "time_s": 3.900000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04087199540208392
+          }
+        },
+        {
+          "state": {
+            "x": 786.684700277703,
+            "y": 1261.608365244509,
+            "yaw_rad": 0.9197622255094817,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04091595703642633,
+            "time_s": 4.000000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04091595703642633
+          }
+        },
+        {
+          "state": {
+            "x": 786.745361433359,
+            "y": 1261.6878650701838,
+            "yaw_rad": 0.9182474365762241,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040837081466253214,
+            "time_s": 4.100000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040837081466253214
+          }
+        },
+        {
+          "state": {
+            "x": 786.8061427368636,
+            "y": 1261.7672730751035,
+            "yaw_rad": 0.9167378865514006,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0406335267849408,
+            "time_s": 4.200000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0406335267849408
+          }
+        },
+        {
+          "state": {
+            "x": 786.8670434591077,
+            "y": 1261.8465895308702,
+            "yaw_rad": 0.9152379787352842,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040317260220313414,
+            "time_s": 4.300000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040317260220313414
+          }
+        },
+        {
+          "state": {
+            "x": 786.9280625466698,
+            "y": 1261.925814963099,
+            "yaw_rad": 0.91375154154131,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03990729358201448,
+            "time_s": 4.4
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03990729358201448
+          }
+        },
+        {
+          "state": {
+            "x": 786.9891986556227,
+            "y": 1262.0049501283725,
+            "yaw_rad": 0.9122821616218868,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03939763172761745,
+            "time_s": 4.5
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03939763172761745
+          }
+        },
+        {
+          "state": {
+            "x": 787.050450177172,
+            "y": 1262.0839959970688,
+            "yaw_rad": 0.9108330519516175,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0388143966905812,
+            "time_s": 4.6
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0388143966905812
+          }
+        },
+        {
+          "state": {
+            "x": 787.1118152696872,
+            "y": 1262.1629537308631,
+            "yaw_rad": 0.9094070176387055,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03815343692575199,
+            "time_s": 4.699999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03815343692575199
+          }
+        },
+        {
+          "state": {
+            "x": 787.1732918799617,
+            "y": 1262.2418246681925,
+            "yaw_rad": 0.9080067580104263,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03742458706326417,
+            "time_s": 4.799999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03742458706326417
+          }
+        },
+        {
+          "state": {
+            "x": 787.2348777676588,
+            "y": 1262.3206103069047,
+            "yaw_rad": 0.9066344797826389,
+            "speed_mps": 1.0,
+            "steering_rad": -0.036644555237732315,
+            "time_s": 4.899999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.036644555237732315
+          }
+        },
+        {
+          "state": {
+            "x": 787.2965705317248,
+            "y": 1262.399312285028,
+            "yaw_rad": 0.9052922298386408,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03580523451834494,
+            "time_s": 4.999999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03580523451834494
+          }
+        },
+        {
+          "state": {
+            "x": 787.3583676289275,
+            "y": 1262.477932367362,
+            "yaw_rad": 0.9039817582471645,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03493072226397494,
+            "time_s": 5.099999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03493072226397494
+          }
+        },
+        {
+          "state": {
+            "x": 787.4202663988809,
+            "y": 1262.5564724266867,
+            "yaw_rad": 0.9027044868111185,
+            "speed_mps": 1.0,
+            "steering_rad": -0.034014611559093695,
+            "time_s": 5.1999999999999975
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.034014611559093695
+          }
+        },
+        {
+          "state": {
+            "x": 787.4822640784223,
+            "y": 1262.634934433063,
+            "yaw_rad": 0.9014618079678502,
+            "speed_mps": 1.0,
+            "steering_rad": -0.033064881753692175,
+            "time_s": 5.299999999999997
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.033064881753692175
+          }
+        },
+        {
+          "state": {
+            "x": 787.5443578193822,
+            "y": 1262.7133204402287,
+            "yaw_rad": 0.9002546966217091,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03209606530603267,
+            "time_s": 5.399999999999997
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03209606530603267
+          }
+        },
+        {
+          "state": {
+            "x": 787.6065447084246,
+            "y": 1262.791632570127,
+            "yaw_rad": 0.8990840426938611,
+            "speed_mps": 1.0,
+            "steering_rad": -0.031098207783225553,
+            "time_s": 5.4999999999999964
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.031098207783225553
+          }
+        },
+        {
+          "state": {
+            "x": 787.6688217794135,
+            "y": 1262.8698730031415,
+            "yaw_rad": 0.8979505065663727,
+            "speed_mps": 1.0,
+            "steering_rad": -0.030093641835418614,
+            "time_s": 5.599999999999996
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.030093641835418614
+          }
+        },
+        {
+          "state": {
+            "x": 787.7311860324351,
+            "y": 1262.9480439628646,
+            "yaw_rad": 0.8968544913821992,
+            "speed_mps": 1.0,
+            "steering_rad": -0.029073910921108156,
+            "time_s": 5.699999999999996
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.029073910921108156
+          }
+        },
+        {
+          "state": {
+            "x": 787.7936344422882,
+            "y": 1263.0261477090867,
+            "yaw_rad": 0.8957964379274097,
+            "speed_mps": 1.0,
+            "steering_rad": -0.028045440672564977,
+            "time_s": 5.799999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.028045440672564977
+          }
+        },
+        {
+          "state": {
+            "x": 787.8561639706426,
+            "y": 1263.1041865277398,
+            "yaw_rad": 0.8947764343660234,
+            "speed_mps": 1.0,
+            "steering_rad": -0.027020832658674887,
+            "time_s": 5.899999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.027020832658674887
+          }
+        },
+        {
+          "state": {
+            "x": 787.9187715803996,
+            "y": 1263.1821627189593,
+            "yaw_rad": 0.8937945485638892,
+            "speed_mps": 1.0,
+            "steering_rad": -0.025988584136719083,
+            "time_s": 5.999999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.025988584136719083
+          }
+        },
+        {
+          "state": {
+            "x": 787.9814542430028,
+            "y": 1263.2600785906836,
+            "yaw_rad": 0.8928506750218075,
+            "speed_mps": 1.0,
+            "steering_rad": -0.024969557217769094,
+            "time_s": 6.099999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.024969557217769094
+          }
+        },
+        {
+          "state": {
+            "x": 788.0442089525974,
+            "y": 1263.337936446674,
+            "yaw_rad": 0.8919445112028308,
+            "speed_mps": 1.0,
+            "steering_rad": -0.023953528682802712,
+            "time_s": 6.199999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.023953528682802712
+          }
+        },
+        {
+          "state": {
+            "x": 788.1070327297551,
+            "y": 1263.415738582858,
+            "yaw_rad": 0.891075848146281,
+            "speed_mps": 1.0,
+            "steering_rad": -0.022945678106775665,
+            "time_s": 6.299999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.022945678106775665
+          }
+        },
+        {
+          "state": {
+            "x": 788.1699226291503,
+            "y": 1263.4934872804527,
+            "yaw_rad": 0.8902441778239352,
+            "speed_mps": 1.0,
+            "steering_rad": -0.021956973204668054,
+            "time_s": 6.399999999999993
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.021956973204668054
+          }
+        },
+        {
+          "state": {
+            "x": 788.2328757495696,
+            "y": 1263.5711847971606,
+            "yaw_rad": 0.889449025254005,
+            "speed_mps": 1.0,
+            "steering_rad": -0.020974670320216254,
+            "time_s": 6.499999999999993
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.020974670320216254
+          }
+        },
+        {
+          "state": {
+            "x": 788.2958892372762,
+            "y": 1263.648833363707,
+            "yaw_rad": 0.8886897868428836,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0200184623843412,
+            "time_s": 6.5999999999999925
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0200184623843412
+          }
+        },
+        {
+          "state": {
+            "x": 788.3589602964067,
+            "y": 1263.7264351746603,
+            "yaw_rad": 0.887965710747336,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01907666650294823,
+            "time_s": 6.699999999999992
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01907666650294823
+          }
+        },
+        {
+          "state": {
+            "x": 788.422086379163,
+            "y": 1263.8039922328433,
+            "yaw_rad": 0.8872712791341808,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018418247246411102,
+            "time_s": 6.799999999999992
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018418247246411102
+          }
+        },
+        {
+          "state": {
+            "x": 788.4852658117123,
+            "y": 1263.8815058375556,
+            "yaw_rad": 0.8865895705081162,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01838986224911816,
+            "time_s": 6.8999999999999915
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01838986224911816
+          }
+        },
+        {
+          "state": {
+            "x": 788.5484980499863,
+            "y": 1263.9589763716715,
+            "yaw_rad": 0.8859084113976188,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388583447364156,
+            "time_s": 6.999999999999991
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388583447364156
+          }
+        },
+        {
+          "state": {
+            "x": 788.6117830423867,
+            "y": 1264.0364038173884,
+            "yaw_rad": 0.885227277094236,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01838852311789669,
+            "time_s": 7.099999999999991
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01838852311789669
+          }
+        },
+        {
+          "state": {
+            "x": 788.6751207585468,
+            "y": 1264.1137881396057,
+            "yaw_rad": 0.8845461439637754,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388520130956654,
+            "time_s": 7.19999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388520130956654
+          }
+        },
+        {
+          "state": {
+            "x": 788.7385111690336,
+            "y": 1264.1911293024602,
+            "yaw_rad": 0.8838650108915287,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519975406328,
+            "time_s": 7.29999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519975406328
+          }
+        },
+        {
+          "state": {
+            "x": 788.8019542444353,
+            "y": 1264.2684272700724,
+            "yaw_rad": 0.883183877822324,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966754523,
+            "time_s": 7.39999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966754523
+          }
+        },
+        {
+          "state": {
+            "x": 788.8654499553179,
+            "y": 1264.3456820065803,
+            "yaw_rad": 0.8825027447532854,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966421005,
+            "time_s": 7.499999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966421005
+          }
+        },
+        {
+          "state": {
+            "x": 788.928998272223,
+            "y": 1264.4228934761422,
+            "yaw_rad": 0.8818216116842521,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966463568,
+            "time_s": 7.599999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966463568
+          }
+        },
+        {
+          "state": {
+            "x": 788.9925991656679,
+            "y": 1264.5000616429365,
+            "yaw_rad": 0.8811404786152162,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966574444,
+            "time_s": 7.699999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966574444
+          }
+        },
+        {
+          "state": {
+            "x": 789.0562526061454,
+            "y": 1264.5771864711617,
+            "yaw_rad": 0.8804593455461767,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966654953,
+            "time_s": 7.799999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966654953
+          }
+        },
+        {
+          "state": {
+            "x": 789.1199585641242,
+            "y": 1264.654267925036,
+            "yaw_rad": 0.8797782124771336,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966789054,
+            "time_s": 7.899999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966789054
+          }
+        },
+        {
+          "state": {
+            "x": 789.1837170100481,
+            "y": 1264.7313059687986,
+            "yaw_rad": 0.8790970794080932,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966488527,
+            "time_s": 7.999999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966488527
+          }
+        },
+        {
+          "state": {
+            "x": 789.2475279143371,
+            "y": 1264.8083005667079,
+            "yaw_rad": 0.8784159463390537,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966738247,
+            "time_s": 8.099999999999987
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966738247
+          }
+        },
+        {
+          "state": {
+            "x": 789.3113912473864,
+            "y": 1264.885251683043,
+            "yaw_rad": 0.8777348132700071,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966876363,
+            "time_s": 8.199999999999987
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966876363
+          }
+        },
+        {
+          "state": {
+            "x": 789.3753069795673,
+            "y": 1264.962159282103,
+            "yaw_rad": 0.8770536802009499,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519967326145,
+            "time_s": 8.299999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519967326145
+          }
+        },
+        {
+          "state": {
+            "x": 789.4392750812266,
+            "y": 1265.039023328207,
+            "yaw_rad": 0.876372547131882,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519967444474,
+            "time_s": 8.399999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519967444474
+          }
+        },
+        {
+          "state": {
+            "x": 789.5032955226867,
+            "y": 1265.1158437856948,
+            "yaw_rad": 0.8756914140628291,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966511564,
+            "time_s": 8.499999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966511564
+          }
+        },
+        {
+          "state": {
+            "x": 789.5673682742457,
+            "y": 1265.1926206189262,
+            "yaw_rad": 0.8750102809937994,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.599999999999985
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.6250784512155,
+            "y": 1265.2616824406546,
+            "yaw_rad": 0.8743972612316782,
+            "speed_mps": 0.8,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.699999999999985
+          },
+          "control": {
+            "acceleration_mps2": -1.9999999999999996,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.6699934075409,
+            "y": 1265.3153727247427,
+            "yaw_rad": 0.8739204680833614,
+            "speed_mps": 0.6000000000000001,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.799999999999985
+          },
+          "control": {
+            "acceleration_mps2": -1.9999999999999996,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7020911896261,
+            "y": 1265.353709813326,
+            "yaw_rad": 0.8735799015488492,
+            "speed_mps": 0.4000000000000001,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.899999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7213561252601,
+            "y": 1265.3767068186069,
+            "yaw_rad": 0.8733755616281424,
+            "speed_mps": 0.20000000000000007,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.999999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 5.551115123125783e-17,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.099999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.199999999999983
+          },
+          "control": {
+            "acceleration_mps2": -5.551115123125783e-16,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.299999999999983
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.399999999999983
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.499999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.599999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.699999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.799999999999981
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.89999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.99999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.09999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.19999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.29999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.399999999999979
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.499999999999979
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.599999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.699999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.799999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.899999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.999999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 11.099999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 11.199999999999976
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        }
+      ],
+      "actual_execution": false,
+      "actual_arrival_credit": false,
+      "gt_in_inference": false,
+      "qwen_used": true,
+      "output_mode": "timed_trajectory",
+      "map_sha256": "17939122b940d7faff50fa7ff623ded7f739549a781c32dff1ecd1ac7bebca02",
+      "path_length_m": 8.349999453223045,
+      "selected_lane_tokens": [
+        "d5abdf79-b891-4462-a650-9120d6a0762c",
+        "7a419642-f630-499a-a891-f45f7eb7c995"
+      ],
+      "duration_s": 0.1438431610004045,
+      "visual_trace": [
+        {
+          "id": "track-00000001",
+          "category": "car",
+          "color": "black",
+          "evidence": "scene-0386:6:CAM_FRONT:1533281881.112460:0",
+          "reason": "eligible"
+        }
+      ],
+      "selection_and_plan_s": 0.14393431799544487,
+      "requires_static": true,
+      "graph_motion": {
+        "track-00000000": "unknown",
+        "track-00000001": "static",
+        "track-00000002": "static",
+        "track-00000006": "unknown",
+        "sparse-00000005": "unknown"
+      },
+      "query_target": "track-00000001",
+      "locked_target": "track-00000001",
+      "frame": "scene-0386:6",
+      "arm": 2,
+      "extra_id": 31,
+      "text": "停在前面那辆黑车旁边。",
+      "correct_target": true,
+      "terminal_2_to_8_m": true,
+      "control_valid": true,
+      "body_clear": true,
+      "correct_clear_near_route": true,
+      "assigned_identity": "c9130a4001ad4a90a93c04ac5a2e578c",
+      "first_candidate": "track-00000001",
+      "first_correct": true,
+      "covered": true,
+      "model_intent": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "black",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      }
+    },
+    {
+      "task_id": "reference:scene-0386-main-06",
+      "scene": "scene-0386",
+      "frame_idx": 6,
+      "status": "NO_QUERY_TARGET",
+      "selected_node_id": null,
+      "selected_prediction_index": null,
+      "selected": null,
+      "semantic_candidates": [],
+      "planning_attempts": [],
+      "predicted_rows": [],
+      "actual_execution": false,
+      "actual_arrival_credit": false,
+      "gt_in_inference": false,
+      "qwen_used": true,
+      "output_mode": "timed_trajectory",
+      "map_sha256": "17939122b940d7faff50fa7ff623ded7f739549a781c32dff1ecd1ac7bebca02",
+      "duration_s": 0.00030786100251134485,
+      "visual_trace": [
+        {
+          "id": "track-00000001",
+          "category": "car",
+          "color": "black",
+          "evidence": "scene-0386:6:CAM_FRONT:1533281881.112460:0",
+          "reason": "color_mismatch"
+        }
+      ],
+      "selection_and_plan_s": 0.00035639099951367825,
+      "requires_static": true,
+      "graph_motion": {
+        "track-00000000": "unknown",
+        "track-00000001": "static",
+        "track-00000002": "static",
+        "track-00000006": "unknown",
+        "sparse-00000005": "unknown"
+      },
+      "query_target": null,
+      "locked_target": null,
+      "frame": "scene-0386:6",
+      "arm": 2,
+      "extra_id": 32,
+      "text": "停在前面那辆红车旁边。",
+      "correct_target": false,
+      "terminal_2_to_8_m": false,
+      "control_valid": false,
+      "body_clear": false,
+      "correct_clear_near_route": false,
+      "assigned_identity": null,
+      "first_candidate": null,
+      "first_correct": false,
+      "covered": false,
+      "model_intent": {
+        "motion": "static",
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "red",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      }
+    }
+  ],
+  "跟车": [
+    {
+      "text": "跟着本车道前面那辆黑车。",
+      "response": "{\"动作\":\"跟车\",\"目标\":\"小汽车\",\"颜色\":\"黑\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"前\",\"名次\":1,\"静止\":false}",
+      "arm": 2,
+      "trace": [
+        {
+          "id": "track-00000001",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000002",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000003",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000004",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000005",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000006",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000007",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000008",
+          "color": "black",
+          "passed_color": true
+        },
+        {
+          "id": "track-00000009",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000010",
+          "color": "white",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000011",
+          "color": "black",
+          "passed_color": true
+        },
+        {
+          "id": "track-00000000",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000022",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000025",
+          "color": "white",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000026",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000034",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000039",
+          "color": "black",
+          "passed_color": true
+        },
+        {
+          "id": "track-00000040",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000042",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000043",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "sparse-00000001",
+          "color": "black",
+          "passed_color": true
+        }
+      ],
+      "result": {
+        "task_id": "scene-0193:f4:follow-nearest-same-route-v2",
+        "status": "PREDICTED_GEOMETRY_TIME_TRAJECTORY",
+        "selected_node_id": "track-00000011",
+        "selected_center": [
+          561.7608442546367,
+          1463.0798454188648,
+          0.9500084439411461
+        ],
+        "predicted_states": [
+          {
+            "x": 580.5894935653273,
+            "y": 1463.177235187704,
+            "yaw_rad": -3.1332976171306326,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.0,
+            "time_s": 0.0
+          },
+          {
+            "x": 580.2519426078936,
+            "y": 1463.174708511064,
+            "yaw_rad": -3.1357274333201923,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.03886030635376742,
+            "time_s": 0.1
+          },
+          {
+            "x": 579.9143844334828,
+            "y": 1463.1735470901813,
+            "yaw_rad": -3.140570744809217,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.038580063457564165,
+            "time_s": 0.2
+          },
+          {
+            "x": 579.5768244587548,
+            "y": 1463.173965223976,
+            "yaw_rad": 3.1382456171669677,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.031281791852219736,
+            "time_s": 0.30000000000000004
+          },
+          {
+            "x": 579.2392684413395,
+            "y": 1463.1756767905888,
+            "yaw_rad": 3.135031521895147,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.02012265905044629,
+            "time_s": 0.4
+          },
+          {
+            "x": 578.9017177761538,
+            "y": 1463.178247120333,
+            "yaw_rad": 3.1331294574880797,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.010302325034717391,
+            "time_s": 0.5
+          },
+          {
+            "x": 578.5641707809716,
+            "y": 1463.1812658358253,
+            "yaw_rad": 3.132334499163864,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.002414491095408783,
+            "time_s": 0.6000000000000001
+          },
+          {
+            "x": 578.226624822164,
+            "y": 1463.1843992523582,
+            "yaw_rad": 3.132411896267456,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.003652618841535136,
+            "time_s": 0.7000000000000001
+          },
+          {
+            "x": 577.8890775745589,
+            "y": 1463.1873897700045,
+            "yaw_rad": 3.1331478758616633,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.008120788477117561,
+            "time_s": 0.8
+          },
+          {
+            "x": 577.5515275530004,
+            "y": 1463.1900471728302,
+            "yaw_rad": 3.1343571884745653,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.011224126497528915,
+            "time_s": 0.9
+          },
+          {
+            "x": 577.2139741987113,
+            "y": 1463.1922388929672,
+            "yaw_rad": 3.13588331748365,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.013188340752834853,
+            "time_s": 1.0
+          },
+          {
+            "x": 576.8764177295798,
+            "y": 1463.1938805428742,
+            "yaw_rad": 3.137596971642118,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.01422349242320788,
+            "time_s": 1.1
+          },
+          {
+            "x": 576.538858894936,
+            "y": 1463.1949270835853,
+            "yaw_rad": 3.1393938969859114,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.014520180578714093,
+            "time_s": 1.2000000000000002
+          },
+          {
+            "x": 576.2012987218574,
+            "y": 1463.1953647968048,
+            "yaw_rad": 3.1411923406144027,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.014247775636679158,
+            "time_s": 1.3
+          },
+          {
+            "x": 575.8637383002198,
+            "y": 1463.1952041360967,
+            "yaw_rad": -3.1402548939991615,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.013554608943659377,
+            "time_s": 1.4000000000000001
+          },
+          {
+            "x": 575.5261786261422,
+            "y": 1463.1944734736073,
+            "yaw_rad": -3.138621920071636,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.012566803435121964,
+            "time_s": 1.5
+          },
+          {
+            "x": 575.188620505834,
+            "y": 1463.1932137643232,
+            "yaw_rad": -3.1371242918922673,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.011389804022846018,
+            "time_s": 1.6
+          },
+          {
+            "x": 574.8510645118006,
+            "y": 1463.191474083401,
+            "yaw_rad": -3.1357802695735995,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.010109867627370381,
+            "time_s": 1.7000000000000002
+          },
+          {
+            "x": 574.5135109790845,
+            "y": 1463.1893079721797,
+            "yaw_rad": -3.1345984188065623,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.008795789545337114,
+            "time_s": 1.8
+          },
+          {
+            "x": 574.1759600285081,
+            "y": 1463.1867705206075,
+            "yaw_rad": -3.1335796767926682,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.007500798227416281,
+            "time_s": 1.9000000000000001
+          },
+          {
+            "x": 573.8384116052547,
+            "y": 1463.183916106722,
+            "yaw_rad": -3.132719176442624,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.006264520560424357,
+            "time_s": 2.0
+          },
+          {
+            "x": 573.5008655234905,
+            "y": 1463.1807967106554,
+            "yaw_rad": -3.1320078252388095,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.005114934675478858,
+            "time_s": 2.1
+          },
+          {
+            "x": 573.1633215103687,
+            "y": 1463.1774607210214,
+            "yaw_rad": -3.1314336444024344,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.004070246688173162,
+            "time_s": 2.2
+          },
+          {
+            "x": 572.8257792451856,
+            "y": 1463.1739521546554,
+            "yaw_rad": -3.130982880859562,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.003140645557614529,
+            "time_s": 2.3000000000000003
+          },
+          {
+            "x": 572.4882383914753,
+            "y": 1463.1703102157644,
+            "yaw_rad": -3.1306409092546357,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.0023299054907410396,
+            "time_s": 2.4000000000000004
+          },
+          {
+            "x": 572.150698621339,
+            "y": 1463.1665691269295,
+            "yaw_rad": -3.130392944257806,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.001636817997776763,
+            "time_s": 2.5
+          },
+          {
+            "x": 571.8131596323263,
+            "y": 1463.1627581715588,
+            "yaw_rad": -3.1302245849800046,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.001056445931794048,
+            "time_s": 2.6
+          },
+          {
+            "x": 571.4756211578017,
+            "y": 1463.158901894863,
+            "yaw_rad": -3.130122213744867,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.0005811998588814057,
+            "time_s": 2.7
+          },
+          {
+            "x": 571.1380829720096,
+            "y": 1463.1550204178961,
+            "yaw_rad": -3.130073271032003,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.00020174314229303033,
+            "time_s": 2.8000000000000003
+          },
+          {
+            "x": 570.8005448911184,
+            "y": 1463.1511298264063,
+            "yaw_rad": -3.1300664273302634,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -9.226354136237673e-05,
+            "time_s": 2.9000000000000004
+          },
+          {
+            "x": 570.4630067714306,
+            "y": 1463.1472426029945,
+            "yaw_rad": -3.130091671116122,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.00031156463249627564,
+            "time_s": 3.0
+          }
+        ],
+        "language": {
+          "status": "parsed",
+          "intent": {
+            "action": "follow_vehicle",
+            "target_category": "vehicle",
+            "lane_relation": "same_lane",
+            "direction": "ahead",
+            "rank": null
+          }
+        },
+        "candidates": [
+          {
+            "node_id": "track-00000008",
+            "category": "car",
+            "center": [
+              551.5292495759281,
+              1445.5354884931517,
+              3.1724190900050178
+            ],
+            "age_s": 0.3999950885772705,
+            "track_span_s": 0.9999949932098389,
+            "speed_mps": 0.5948272634520317,
+            "possible_routes": [],
+            "reason": "no_compatible_forward_directed_lane"
+          },
+          {
+            "node_id": "track-00000011",
+            "category": "car",
+            "center": [
+              561.7608442546367,
+              1463.0798454188648,
+              0.9500084439411461
+            ],
+            "age_s": 0.3999950885772705,
+            "track_span_s": 0.9999949932098389,
+            "speed_mps": 3.4585065832320923,
+            "possible_routes": [
+              {
+                "tokens": [
+                  "951303ee-583c-4cc1-b56e-09c3ca736087"
+                ],
+                "ahead_m": 20.211369780708154,
+                "ego_offset_m": 0.07597404651792361,
+                "target_offset_m": 0.06885470159189043
+              }
+            ]
+          },
+          {
+            "node_id": "track-00000039",
+            "category": "car",
+            "center": [
+              560.8803955416565,
+              1452.4976104368234,
+              1.621831687099313
+            ],
+            "age_s": 0.3999950885772705,
+            "track_span_s": 0.0,
+            "speed_mps": 0.0,
+            "possible_routes": [],
+            "reason": "no_compatible_forward_directed_lane"
+          }
+        ],
+        "GT_in_inference": false,
+        "past_only": true,
+        "ego_lane_candidates": [
+          [
+            0.07597404651792361,
+            0.002341691401978707,
+            "951303ee-583c-4cc1-b56e-09c3ca736087"
+          ]
+        ],
+        "selected_category": "car",
+        "selected_lane_tokens": [
+          "951303ee-583c-4cc1-b56e-09c3ca736087"
+        ],
+        "selected_target_extrapolated_xy": [
+          560.37772665589,
+          1463.1070769567089
+        ],
+        "target_history_span_s": 0.9999949932098389,
+        "trajectory_lane_tokens": [
+          "951303ee-583c-4cc1-b56e-09c3ca736087",
+          "35fe8ade-7d13-4794-8ee6-68905a7c509a",
+          "e4b6e9b8-4eb3-40e2-ae77-220bd8126f0b"
+        ],
+        "estimated_ego_speed_mps": 3.3756050236132866,
+        "estimated_target_speed_mps": 3.456916714799606,
+        "command_speed_mps": 3.3756050236132866,
+        "predicted_initial_body_gap_m": 15.867554271427029,
+        "reference_geometry_states": [
+          {
+            "time_s": 0.0,
+            "x": 580.5894935653273,
+            "y": 1463.177235187704,
+            "yaw_rad": -3.1332976171306326
+          },
+          {
+            "time_s": 0.1,
+            "x": 580.2518713485782,
+            "y": 1463.1812416910795,
+            "yaw_rad": -3.13306344799048
+          },
+          {
+            "time_s": 0.2,
+            "x": 579.9142491318291,
+            "y": 1463.1852481944552,
+            "yaw_rad": -3.1328292788502363
+          },
+          {
+            "time_s": 0.30000000000000004,
+            "x": 579.5766269150799,
+            "y": 1463.189254697831,
+            "yaw_rad": -3.132595109710038
+          },
+          {
+            "time_s": 0.4,
+            "x": 579.2390046983309,
+            "y": 1463.1932612012067,
+            "yaw_rad": -3.132360940569841
+          },
+          {
+            "time_s": 0.5,
+            "x": 578.9013824815818,
+            "y": 1463.1972677045824,
+            "yaw_rad": -3.1321267714296432
+          },
+          {
+            "time_s": 0.6000000000000001,
+            "x": 578.5637602648328,
+            "y": 1463.201274207958,
+            "yaw_rad": -3.1318926022894438
+          },
+          {
+            "time_s": 0.7000000000000001,
+            "x": 578.2261380480836,
+            "y": 1463.2052807113334,
+            "yaw_rad": -3.1316584331492456
+          },
+          {
+            "time_s": 0.8,
+            "x": 577.8885158313345,
+            "y": 1463.2092872147093,
+            "yaw_rad": -3.1314242640090497
+          },
+          {
+            "time_s": 0.9,
+            "x": 577.5508936145854,
+            "y": 1463.213293718085,
+            "yaw_rad": -3.1311900948688494
+          },
+          {
+            "time_s": 1.0,
+            "x": 577.2132713978363,
+            "y": 1463.2173002214606,
+            "yaw_rad": -3.1309559257286512
+          },
+          {
+            "time_s": 1.1,
+            "x": 576.8757299910891,
+            "y": 1463.2137097499656,
+            "yaw_rad": -3.130955925728654
+          },
+          {
+            "time_s": 1.2000000000000002,
+            "x": 576.5381885843419,
+            "y": 1463.2101192784705,
+            "yaw_rad": -3.130955925728654
+          },
+          {
+            "time_s": 1.3,
+            "x": 576.2006471775948,
+            "y": 1463.2065288069755,
+            "yaw_rad": -3.130955925729106
+          },
+          {
+            "time_s": 1.4000000000000001,
+            "x": 575.8631057708475,
+            "y": 1463.2029383354804,
+            "yaw_rad": -3.1309559257286512
+          },
+          {
+            "time_s": 1.5,
+            "x": 575.5255643641003,
+            "y": 1463.1993478639854,
+            "yaw_rad": -3.130955925728654
+          },
+          {
+            "time_s": 1.6,
+            "x": 575.1880229573532,
+            "y": 1463.1957573924903,
+            "yaw_rad": -3.130955925728654
+          },
+          {
+            "time_s": 1.7000000000000002,
+            "x": 574.850481550606,
+            "y": 1463.1921669209953,
+            "yaw_rad": -3.1309559257286512
+          },
+          {
+            "time_s": 1.8,
+            "x": 574.5129401438587,
+            "y": 1463.1885764495003,
+            "yaw_rad": -3.1309559257286512
+          },
+          {
+            "time_s": 1.9000000000000001,
+            "x": 574.1753987371115,
+            "y": 1463.1849859780052,
+            "yaw_rad": -3.130955925728654
+          },
+          {
+            "time_s": 2.0,
+            "x": 573.8378573303644,
+            "y": 1463.18139550651,
+            "yaw_rad": -3.1309559257286512
+          },
+          {
+            "time_s": 2.1,
+            "x": 573.5003159236171,
+            "y": 1463.177805035015,
+            "yaw_rad": -3.1309559257286512
+          },
+          {
+            "time_s": 2.2,
+            "x": 573.16277451687,
+            "y": 1463.1742145635199,
+            "yaw_rad": -3.130955925728654
+          },
+          {
+            "time_s": 2.3000000000000003,
+            "x": 572.8252331101228,
+            "y": 1463.1706240920248,
+            "yaw_rad": -3.130955925728654
+          },
+          {
+            "time_s": 2.4000000000000004,
+            "x": 572.4876917033756,
+            "y": 1463.1670336205298,
+            "yaw_rad": -3.1309559257286512
+          },
+          {
+            "time_s": 2.5,
+            "x": 572.1501502966283,
+            "y": 1463.1634431490347,
+            "yaw_rad": -3.130955925729106
+          },
+          {
+            "time_s": 2.6,
+            "x": 571.8126088898812,
+            "y": 1463.1598526775397,
+            "yaw_rad": -3.1309559257291086
+          },
+          {
+            "time_s": 2.7,
+            "x": 571.475067483134,
+            "y": 1463.1562622060446,
+            "yaw_rad": -3.1309559257286512
+          },
+          {
+            "time_s": 2.8000000000000003,
+            "x": 571.1375260763867,
+            "y": 1463.1526717345496,
+            "yaw_rad": -3.1309559257286512
+          },
+          {
+            "time_s": 2.9000000000000004,
+            "x": 570.7999846696396,
+            "y": 1463.1490812630545,
+            "yaw_rad": -3.130955925728654
+          },
+          {
+            "time_s": 3.0,
+            "x": 570.4624432628924,
+            "y": 1463.1454907915595,
+            "yaw_rad": -3.130955925728654
+          }
+        ],
+        "control_integration_states": [
+          {
+            "x": 580.5894935653273,
+            "y": 1463.177235187704,
+            "yaw_rad": -3.1332976171306326,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.0,
+            "time_s": 0.0
+          },
+          {
+            "x": 580.2519416069663,
+            "y": 1463.174845184943,
+            "yaw_rad": -3.1357271274201532,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.03886030635376742,
+            "time_s": 0.1
+          },
+          {
+            "x": 579.9143834363084,
+            "y": 1463.173682673741,
+            "yaw_rad": -3.1405704388774325,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.038580063457564165,
+            "time_s": 0.2
+          },
+          {
+            "x": 579.5768234304049,
+            "y": 1463.1740750024205,
+            "yaw_rad": 3.138245942515022,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.03128179185221974,
+            "time_s": 0.3
+          },
+          {
+            "x": 579.2392672151208,
+            "y": 1463.1757471825076,
+            "yaw_rad": 3.135031880618582,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.02012265905044629,
+            "time_s": 0.4
+          },
+          {
+            "x": 578.901716287378,
+            "y": 1463.1782828444263,
+            "yaw_rad": 3.1331298315011704,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.010302325034717391,
+            "time_s": 0.5
+          },
+          {
+            "x": 578.5641690438952,
+            "y": 1463.18127369226,
+            "yaw_rad": 3.132334877298847,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.0024144910954087898,
+            "time_s": 0.6
+          },
+          {
+            "x": 578.2266228863863,
+            "y": 1463.18438564473,
+            "yaw_rad": 3.1324122741650253,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.0036526188415351313,
+            "time_s": 0.7
+          },
+          {
+            "x": 577.8890754987325,
+            "y": 1463.1873603210374,
+            "yaw_rad": 3.133148252534731,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.008120788477117561,
+            "time_s": 0.8
+          },
+          {
+            "x": 577.5515253903918,
+            "y": 1463.1900066821072,
+            "yaw_rad": 3.134357564176998,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.011224126497528915,
+            "time_s": 0.9
+          },
+          {
+            "x": 577.2139719904803,
+            "y": 1463.1921913667056,
+            "yaw_rad": 3.135883692695341,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.013188340752834853,
+            "time_s": 1.0
+          },
+          {
+            "x": 576.8764155030419,
+            "y": 1463.1938292488323,
+            "yaw_rad": 3.13759734670076,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.01422349242320788,
+            "time_s": 1.1
+          },
+          {
+            "x": 576.5388566647717,
+            "y": 1463.1948746193127,
+            "yaw_rad": 3.1393942720313692,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.014520180578714093,
+            "time_s": 1.2
+          },
+          {
+            "x": 576.2012964927723,
+            "y": 1463.195313164148,
+            "yaw_rad": 3.141192715648737,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.014247775636679158,
+            "time_s": 1.3
+          },
+          {
+            "x": 575.8637360700405,
+            "y": 1463.1951548151135,
+            "yaw_rad": -3.140254519034433,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.013554608943659379,
+            "time_s": 1.4
+          },
+          {
+            "x": 575.526176388729,
+            "y": 1463.194427500657,
+            "yaw_rad": -3.138621545239712,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.012566803435121964,
+            "time_s": 1.5
+          },
+          {
+            "x": 575.1886182534622,
+            "y": 1463.193171804812,
+            "yaw_rad": -3.137123917233261,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.011389804022846018,
+            "time_s": 1.6
+          },
+          {
+            "x": 574.8510622369014,
+            "y": 1463.1914364993029,
+            "yaw_rad": -3.1357798950981,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.010109867627370385,
+            "time_s": 1.7
+          },
+          {
+            "x": 574.5135086753614,
+            "y": 1463.1892748834853,
+            "yaw_rad": -3.1345980445011463,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.008795789545337114,
+            "time_s": 1.8
+          },
+          {
+            "x": 574.1759576915204,
+            "y": 1463.1867418601005,
+            "yaw_rad": -3.1335793026296312,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.007500798227416283,
+            "time_s": 1.9
+          },
+          {
+            "x": 573.8384092325884,
+            "y": 1463.1838916678334,
+            "yaw_rad": -3.1327188023891903,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.006264520560424357,
+            "time_s": 2.0
+          },
+          {
+            "x": 573.5008631146467,
+            "y": 1463.1807761884404,
+            "yaw_rad": -3.132007451263719,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.005114934675478858,
+            "time_s": 2.1
+          },
+          {
+            "x": 573.163319066477,
+            "y": 1463.1774437465285,
+            "yaw_rad": -3.1314332704795658,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.004070246688173162,
+            "time_s": 2.2
+          },
+          {
+            "x": 572.8257767686362,
+            "y": 1463.1739383231202,
+            "yaw_rad": -3.1309825069691546,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.0031406455576145323,
+            "time_s": 2.3
+          },
+          {
+            "x": 572.4882358855336,
+            "y": 1463.1702991091647,
+            "yaw_rad": -3.1306405353829603,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.0023299054907410426,
+            "time_s": 2.4
+          },
+          {
+            "x": 572.1506960897877,
+            "y": 1463.1665603315043,
+            "yaw_rad": -3.1303925703960567,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.001636817997776763,
+            "time_s": 2.5
+          },
+          {
+            "x": 571.8131570791604,
+            "y": 1463.1627512909174,
+            "yaw_rad": -3.130224211122981,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.001056445931794048,
+            "time_s": 2.6
+          },
+          {
+            "x": 571.4756185869866,
+            "y": 1463.158896559309,
+            "yaw_rad": -3.1301218398897706,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.0005811998588814057,
+            "time_s": 2.7
+          },
+          {
+            "x": 571.1380803873031,
+            "y": 1463.1550162905696,
+            "yaw_rad": -3.1300728971774934,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": 0.00020174314229303163,
+            "time_s": 2.8
+          },
+          {
+            "x": 570.8005422959545,
+            "y": 1463.1511266068094,
+            "yaw_rad": -3.1300660534758036,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -9.226354136237575e-05,
+            "time_s": 2.9
+          },
+          {
+            "x": 570.463004168841,
+            "y": 1463.1472400284135,
+            "yaw_rad": -3.1300912972615604,
+            "speed_mps": 3.3756050236132866,
+            "steering_rad": -0.00031156463249627564,
+            "time_s": 3.0
+          }
+        ],
+        "controls": [
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03886030635376742
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.038580063457564165
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03128179185221974
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.02012265905044629
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.010302325034717391
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0024144910954087898
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.0036526188415351318
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.008120788477117561
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.011224126497528915
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.013188340752834853
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.01422349242320788
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.014520180578714093
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.014247775636679158
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.013554608943659379
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.012566803435121964
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.011389804022846018
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.010109867627370385
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.008795789545337114
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.007500798227416283
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.006264520560424357
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.005114934675478858
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.004070246688173162
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.0031406455576145323
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.0023299054907410426
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.001636817997776763
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.001056445931794048
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.0005811998588814057
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.0002017431422930316
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -9.226354136237575e-05
+          },
+          {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.00031156463249627564
+          }
+        ],
+        "continuous_curve": {
+          "continuous_curvature": true,
+          "interpolation": "continuous_piecewise_linear_steering",
+          "sampling_dt_s": 0.1,
+          "max_steering_rate_radps": 0.3886030635376742,
+          "max_curvature_per_m": 0.014399955356700137,
+          "min_allowed_radius_m": 4.320903228410836,
+          "integration": "eight-point Gaussian quadrature over each control interval",
+          "max_speed_mps": 3.3756050236132866,
+          "max_abs_steering_rad": 0.03886030635376742
+        },
+        "kinematic_audit": {
+          "passed": true,
+          "violations": [],
+          "states": 31,
+          "seed_control_replayed": true,
+          "continuous_curve_limits_passed": true
+        },
+        "motion_model": "continuous_bicycle_3s_0.1s"
+      }
+    },
+    {
+      "text": "跟着本车道前面那辆红车。",
+      "response": "{\"动作\":\"跟车\",\"目标\":\"小汽车\",\"颜色\":\"红\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"前\",\"名次\":1,\"静止\":false}",
+      "arm": 2,
+      "trace": [
+        {
+          "id": "track-00000001",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000002",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000003",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000004",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000005",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000006",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000007",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000008",
+          "color": "black",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000009",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000010",
+          "color": "white",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000011",
+          "color": "black",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000000",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000022",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000025",
+          "color": "white",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000026",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000034",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000039",
+          "color": "black",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000040",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000042",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "track-00000043",
+          "color": "unknown",
+          "passed_color": false
+        },
+        {
+          "id": "sparse-00000001",
+          "color": "black",
+          "passed_color": false
+        }
+      ],
+      "result": {
+        "task_id": "scene-0193:f4:follow-nearest-same-route-v2",
+        "status": "NO_CURRENT_GRAPH",
+        "selected_node_id": null,
+        "selected_center": null,
+        "predicted_states": [],
+        "language": {
+          "status": "parsed",
+          "intent": {
+            "action": "follow_vehicle",
+            "target_category": "vehicle",
+            "lane_relation": "same_lane",
+            "direction": "ahead",
+            "rank": null
+          }
+        },
+        "candidates": [],
+        "GT_in_inference": false,
+        "past_only": true
+      }
+    }
+  ]
+}

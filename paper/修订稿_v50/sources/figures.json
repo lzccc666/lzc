@@ -1,0 +1,620 @@
+{
+  "principle_projection": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图2.1_点云投影与实例掩膜采样.png",
+    "source": "本论文第2章原理绘制",
+    "export": "400 dpi PNG、矢量 PDF",
+    "filename": "图2.1_点云投影与实例掩膜采样",
+    "generator": "scripts/build_chapter2_figures.py",
+    "backend": "Python matplotlib",
+    "alt_text": "相机投影射线和实例掩膜内外的激光点。",
+    "caption": "图2.1 点云投影与实例掩膜采样原理",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图2.1_点云投影与实例掩膜采样.pdf"
+  },
+  "time_example": {
+    "caption": "图2.2 nuScenes同帧六路相机与激光雷达的采样时差",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图2.2_六路相机采样时差.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图2.2_六路相机采样时差.pdf",
+    "alt_text": "同一次雷达扫描对应六路相机，左前视与左后视的采样时差分别为6.96和49.54毫秒。",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0916/frames.jsonl.xz"
+    ],
+    "generator": "scripts/figures_v39.py",
+    "kind": "回放",
+    "evidence": "sources/绘图数据_v39.json#time_example"
+  },
+  "lora": {
+    "caption": "图2.3 线性层的低秩适配结构",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图2.3_低秩适配.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图2.3_低秩适配.pdf",
+    "alt_text": "同一输入分别通过冻结权重和低秩分支，低秩增量经缩放后与原输出相加。",
+    "source": [
+      "/home/lzc/lzc/paper/修订稿_v50/sources/论文正文.md"
+    ],
+    "generator": "scripts/figures_v39.py",
+    "kind": "原理示意",
+    "evidence": "sources/绘图数据_v39.json#lora"
+  },
+  "principle_road": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图2.4_道路约束与车身占用.png",
+    "source": "本论文第2章原理绘制",
+    "export": "400 dpi PNG + PDF",
+    "filename": "图2.4_道路约束与车身占用",
+    "generator": "scripts/build_chapter2_figures.py",
+    "backend": "Python matplotlib",
+    "alt_text": "道路边界、行车方向及沿路径放置的车身矩形。",
+    "caption": "图2.4 道路范围、车道方向及车身占用示意",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图2.4_道路约束与车身占用.pdf"
+  },
+  "pipeline": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图2.5_系统总体流程.png",
+    "source": "本论文第2章原理绘制",
+    "export": "400 dpi PNG、矢量 PDF",
+    "filename": "图2.5_系统总体流程",
+    "generator": "scripts/build_chapter2_figures.py",
+    "backend": "Python matplotlib",
+    "alt_text": "从相机与雷达观测构建场景图，结合语言指令和道路地图规划路线。",
+    "caption": "图2.5 系统总体流程",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图2.5_系统总体流程.pdf"
+  },
+  "case": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.1_nuScenes前视定位与中心补偿.png",
+    "cases": [
+      {
+        "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.1_原场景.png",
+        "source": [
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0916/frames.jsonl.xz",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/scene-0916.jsonl.gz",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0916/source_members.json",
+          "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive09/samples/CAM_FRONT/n015-2018-10-08-15-36-50+0800__CAM_FRONT__1538984240412460.jpg",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_selected99_20261208_v1/by_frame.jsonl.gz"
+        ],
+        "scene": "scene-0916",
+        "frame_idx": 14,
+        "sample_token": "609d5177362340458a3bfd4949cd1e64",
+        "scope": "front",
+        "method": "S2_6",
+        "metrics": {
+          "predictions": 5,
+          "truth": 5,
+          "true_positive": 5,
+          "unmatched_predictions": 0,
+          "false_negative": 0,
+          "duplicate_nodes": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "center_error_m_mean": 0.7823806338907449,
+          "matches": [
+            {
+              "prediction_index": 0,
+              "truth_index": 1,
+              "distance_m": 0.6063164680911048
+            },
+            {
+              "prediction_index": 1,
+              "truth_index": 0,
+              "distance_m": 1.2295673852607543
+            },
+            {
+              "prediction_index": 2,
+              "truth_index": 3,
+              "distance_m": 0.9264800561980874
+            },
+            {
+              "prediction_index": 3,
+              "truth_index": 2,
+              "distance_m": 1.0647509238744026
+            },
+            {
+              "prediction_index": 4,
+              "truth_index": 4,
+              "distance_m": 0.08478833602937569
+            }
+          ]
+        },
+        "center_offsets_xy_m": {},
+        "visual_verification": [
+          {
+            "category": "motorcycle",
+            "detection_index": 0,
+            "projected_label_overlap": 0.8118493277221907
+          },
+          {
+            "category": "car",
+            "detection_index": 1,
+            "projected_label_overlap": 0.7750287955530785
+          },
+          {
+            "category": "car",
+            "detection_index": 4,
+            "projected_label_overlap": 0.7548270802939393
+          },
+          {
+            "category": "car",
+            "detection_index": 3,
+            "projected_label_overlap": 0.6687449847613122
+          },
+          {
+            "category": "car",
+            "detection_index": 2,
+            "projected_label_overlap": 0.7841325301260765
+          }
+        ],
+        "panel_d_simulation_fraction_toward_label": 0.9,
+        "generator": "scripts/build_localization_case.py"
+      },
+      {
+        "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.1_中心补偿场景.png",
+        "source": [
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0035/frames.jsonl.xz",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/scene-0035.jsonl.gz",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0035/source_members.json",
+          "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive01/samples/CAM_FRONT/n015-2018-07-24-10-42-41+0800__CAM_FRONT__1532400196612460.jpg",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_selected99_20261208_v1/by_frame.jsonl.gz"
+        ],
+        "scene": "scene-0035",
+        "frame_idx": 26,
+        "sample_token": "c76efd09fff94c32b9a77b0c634856af",
+        "scope": "front",
+        "method": "S2_6",
+        "metrics": {
+          "predictions": 5,
+          "truth": 6,
+          "true_positive": 3,
+          "unmatched_predictions": 2,
+          "false_negative": 3,
+          "duplicate_nodes": 0,
+          "recall": 0.5,
+          "precision": 0.6,
+          "center_error_m_mean": 0.48543429142707833,
+          "matches": [
+            {
+              "prediction_index": 0,
+              "truth_index": 0,
+              "distance_m": 0.824380712541641
+            },
+            {
+              "prediction_index": 1,
+              "truth_index": 2,
+              "distance_m": 0.5325923933265938
+            },
+            {
+              "prediction_index": 3,
+              "truth_index": 3,
+              "distance_m": 0.0993297684130002
+            }
+          ]
+        },
+        "center_offsets": {
+          "track-00000259": [
+            0.13123053996512524,
+            0.5356710261526616
+          ]
+        },
+        "visual_verification": [
+          {
+            "category": "motorcycle",
+            "detection_index": 3,
+            "projected_label_overlap": 0.5199471438625922
+          },
+          {
+            "category": "car",
+            "detection_index": 1,
+            "projected_label_overlap": 0.8373443449755761
+          },
+          {
+            "category": "truck",
+            "detection_index": 0,
+            "projected_label_overlap": 0.7356801974518089
+          }
+        ],
+        "generator": "scripts/build_localization_case.py"
+      }
+    ],
+    "generator": "scripts/combine_localization_cases.py",
+    "alt_text": "两个前视场景的车辆检测、中心投影和地面中心对照，场景一的2至5号汽车显示模拟位移。",
+    "caption": "图3.1 前视车辆识别与定位示例"
+  },
+  "center_example": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.2_可见面车辆中心补偿示例.png",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_selected99_20261208_v1/by_frame.jsonl.gz",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0075/frames.jsonl.xz",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/scene-0075.jsonl.gz"
+    ],
+    "generator": "scripts/build_result_figures.py",
+    "scene": "scene-0075",
+    "frame_idx": 16,
+    "node_id": "sparse-00000077",
+    "before_m": 0.9289234898530394,
+    "after_m": 0.3343230976495008,
+    "alt_text": "小汽车可见面实测点与中心补偿方向，中心误差由0.93米减至0.33米。",
+    "caption": "图3.2 基于车身可见面的中心补偿示例",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.2_可见面车辆中心补偿示例.pdf"
+  },
+  "depth": {
+    "caption": "图3.3 摩托车掩膜内两组激光点的累计得分",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.3_摩托车深度簇筛选.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.3_摩托车深度簇筛选.pdf",
+    "alt_text": "近簇含9个点，远簇含11个点。计入中心项后近簇反超，最终得分分别为1.831和0.603。",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0916/frames.jsonl.xz",
+      "/home/lzc/lzc/conceptgraph/slam/sparse_observations.py"
+    ],
+    "generator": "scripts/figures_v44.py",
+    "kind": "回放",
+    "evidence": "sources/绘图数据_v39.json#depth"
+  },
+  "assignment": {
+    "caption": "图3.4 跨帧关联的候选配对与一对一匹配结果",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.4_跨帧一对一分配.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.4_跨帧一对一分配.pdf",
+    "alt_text": "虚线表示候选配对。若1接续B，只能匹配一对。1接续A、2接续B可以匹配两对。观测3新建节点，C暂时保留。",
+    "source": [
+      "/home/lzc/lzc/conceptgraph/completion/association.py"
+    ],
+    "generator": "scripts/figures_v44.py",
+    "kind": "方法示意",
+    "evidence": "sources/绘图数据_v39.json#assignment"
+  },
+  "expiry": {
+    "caption": "图3.5 短期节点的观测更新与过期判定",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.5_短期节点过期判定.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.5_短期节点过期判定.pdf",
+    "alt_text": "实心点表示匹配成功。上排在1秒时再次匹配，下排只在0秒时匹配成功，此后未再匹配。每0.5秒检查一次，下排节点在2.5秒时因超时被移除。",
+    "source": [
+      "/home/lzc/lzc/conceptgraph/slam/streamlined_mapping.py"
+    ],
+    "generator": "scripts/figures_v46.py",
+    "kind": "方法示意",
+    "evidence": "sources/绘图数据_v39.json#expiry",
+    "export": "480 dpi PNG、矢量 PDF"
+  },
+  "relations_case": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.6_八方向关系方法示意.png",
+    "source": [
+      "/home/lzc/lzc/scripts/build_single8_method_figure.py",
+      "/home/lzc/lzc/paper/修订稿_v50/sources/论文正文.md"
+    ],
+    "export": "480 dpi PNG、矢量 PDF",
+    "alt_text": "以行驶视角划分八个扇区，各占45度。以b为参照，a在左前方，两者相距5米。",
+    "caption": "图3.6 八方向扇区划分与相对方位判定",
+    "generator": "scripts/figures_v46.py",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.6_八方向关系方法示意.pdf"
+  },
+  "relations_matrix": {
+    "caption": "图3.7 前视画面中五辆车的相对方位与距离",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.7_前视对象关系查询.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图3.7_前视对象关系查询.pdf",
+    "alt_text": "行表示查询车辆，列表示参照车辆。摩托车1在小汽车1左侧5.69米。摩托车1与小汽车4的间距超过12米。",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0916/frames.jsonl.xz",
+      "/home/lzc/lzc/conceptgraph/scenegraph/relation_single8_20261125.py"
+    ],
+    "generator": "scripts/figures_v46.py",
+    "kind": "回放",
+    "evidence": "sources/绘图数据_v39.json#relations_matrix",
+    "export": "480 dpi PNG、矢量 PDF",
+    "labels": [
+      "摩托车1",
+      "小汽车1",
+      "小汽车2",
+      "小汽车3",
+      "小汽车4"
+    ]
+  },
+  "retrieval_flow": {
+    "caption": "图4.1 基于场景图的导航目标检索流程",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.1_场景图目标检索流程.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.1_场景图目标检索流程.pdf",
+    "alt_text": "指令条件与场景图共同限定候选。无候选或证据不足时不返回目标。",
+    "source": [
+      "/home/lzc/lzc/paper/修订稿_v50/sources/论文正文.md",
+      "/home/lzc/lzc/conceptgraph/navigation/semantic.py"
+    ],
+    "generator": "scripts/figures_v39.py",
+    "kind": "流程图",
+    "evidence": "sources/绘图数据_v39.json#retrieval_flow"
+  },
+  "ring": {
+    "caption": "图4.2 目标周围接近点的生成与筛选",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.2_接近点生成与筛选.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.2_接近点生成与筛选.pdf",
+    "alt_text": "左图按相等角度从目标包围框向外取12个候选点，右图为车道投影、去重并检查与障碍物的距离。",
+    "source": [
+      "/home/lzc/lzc/conceptgraph/navigation/target_selector.py"
+    ],
+    "generator": "scripts/figures_v49.py",
+    "kind": "方法示意",
+    "evidence": "sources/绘图数据_v39.json#ring"
+  },
+  "navigation_route": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.3_起始帧与停车轨迹.png",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.3.json",
+      "/home/lzc/lzc/dataset/processed/navstage2_20261124_v2/method_inputs.jsonl",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0386/frames.jsonl.xz",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0386/source_members.json",
+      "/home/lzc/lzc/dataset/processed/nuscenes_selected99_single8_local_v1/geometry/scene-0386.json",
+      "/home/lzc/lzc/dataset/nuscenes_map_expansion/expansion/singapore-onenorth.json",
+      "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n015-2018-08-03-15-31-50+0800__CAM_FRONT__1533281881112460.jpg",
+      "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/sweeps/LIDAR_TOP/n015-2018-08-03-15-31-50+0800__LIDAR_TOP__1533281881101037.pcd.bin",
+      "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_route_intents_20261215_v1/replay.json"
+    ],
+    "generator": "scripts/figures_v50.py",
+    "scene": "scene-0386",
+    "frame_idx": 6,
+    "task_id": "reference:scene-0386-main-06",
+    "path_length_m": 8.349999453223045,
+    "alt_text": "前视相机与激光点云中的1号小汽车，以及与两个候选停车点对应的车道位置。实心点B为选定的候选点。",
+    "caption": "图4.3 目标车辆的观测结果与接近轨迹",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.3_起始帧与停车轨迹.pdf",
+    "sample_token": "ee60ecaf4fa6444ca41da3c6fec6e820",
+    "instruction": "将车辆驶向观察范围内静止小汽车旁的合法区域",
+    "intent": {
+      "动作": "接近静止目标",
+      "参照": "无",
+      "方位": "无",
+      "目标": "小汽车"
+    },
+    "replay": "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.3.json",
+    "parser": "Qwen2-VL-2B-Instruct",
+    "model_input": {
+      "text": "将车辆驶向观察范围内静止小汽车旁的合法区域",
+      "response": "{\"动作\":\"接近静止目标\",\"参照\":\"无\",\"方位\":\"无\",\"目标\":\"小汽车\"}"
+    },
+    "intent_source": "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_route_intents_20261215_v1/replay.json"
+  },
+  "navigation_keep_lane": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.4_沿当前车道直行.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.4_沿当前车道直行.pdf",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/navigation_review_portal_20261211_v2/evidence/scene-0009_f25_straight-natural__graph.json",
+      "/home/lzc/lzc/outputs/reports/chapter4_navigation_figures_20261212/figure_sources.json",
+      "/home/lzc/lzc/outputs/reports/chapter4_navigation_figures_20261212/language_model_outputs.json"
+    ],
+    "generator": "/home/lzc/lzc/scripts/plot_chapter4_navigation_cases_20261212.py",
+    "task_id": "scene-0009:f25:straight-natural",
+    "scene": "scene-0009",
+    "frame_idx": 25,
+    "sample_token": "0c10b2165f86467dae3b2d30516726e3",
+    "path_length_m": 27.70000000000013,
+    "trajectory_duration_s": 28.20000000000013,
+    "alt_text": "规划起始帧的前视图像。俯视图中蓝色轨迹在当前车道内向前延伸。",
+    "instruction": "沿当前车道继续直行。",
+    "intent": {
+      "action": "keep_lane_forward",
+      "distance_m": null
+    },
+    "evidence_sha256": "db8861a6414b16965524cecd9fd655edcac4f68294a2ba2d9ffb7f118049a78b",
+    "caption": "图4.4 沿当前车道直行的规划结果",
+    "replay": "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.4.json",
+    "parser": "Qwen2-VL-2B-Instruct",
+    "model_input": {
+      "text": "沿当前车道继续直行。",
+      "response": "{\"动作\":\"直行\",\"参照\":\"无\",\"方位\":\"无\",\"目标\":\"无\"}"
+    },
+    "intent_source": "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_route_intents_20261215_v1/replay.json"
+  },
+  "navigation_turn_right": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.5_路口右转.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.5_路口右转.pdf",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/navigation_review_portal_20261211_v2/evidence/scene-0394_f30_turn_right__graph.json",
+      "/home/lzc/lzc/outputs/reports/chapter4_navigation_figures_20261212/figure_sources.json",
+      "/home/lzc/lzc/outputs/reports/chapter4_navigation_figures_20261212/language_model_outputs.json",
+      "/home/lzc/lzc/outputs/reports/chapter4_navigation_figures_20261212/short_instruction_replays.json"
+    ],
+    "generator": "/home/lzc/lzc/scripts/plot_chapter4_navigation_cases_20261212.py",
+    "task_id": "scene-0394:f30:turn_right",
+    "scene": "scene-0394",
+    "frame_idx": 30,
+    "sample_token": "51f9fe5506a74524ac798f455ce8ca81",
+    "path_length_m": 31.10000000000018,
+    "trajectory_duration_s": 31.60000000000018,
+    "alt_text": "规划起始帧的前视图像。俯视图中蓝色轨迹沿有向连接段转向右侧车道。",
+    "instruction": "前面路口右转。",
+    "intent": {
+      "action": "turn_right",
+      "distance_m": null
+    },
+    "evidence_sha256": "4b2ae8b6d768ba62b85f380e1456dac472b5c9f983810048d1f0c01a9cdceb11",
+    "caption": "图4.5 路口右转的规划结果",
+    "replay": "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.5.json",
+    "parser": "Qwen2-VL-2B-Instruct",
+    "model_input": {
+      "text": "前面路口右转。",
+      "response": "{\"动作\":\"右转\",\"参照\":\"无\",\"方位\":\"无\",\"目标\":\"无\"}"
+    },
+    "intent_source": "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_route_intents_20261215_v1/replay.json"
+  },
+  "navigation_follow_lead": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.6_同车道跟车.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.6_同车道跟车.pdf",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/navigation_review_portal_20261211_v2/evidence/scene-0193_f4_follow-nearest-same-route-v2__graph.json",
+      "/home/lzc/lzc/outputs/reports/chapter4_follow_alternative_20261212/follow_scene-0193_f04.json"
+    ],
+    "task_id": "scene-0193:f4:follow-nearest-same-route-v2",
+    "scene": "scene-0193",
+    "frame_idx": 4,
+    "sample_token": "c0968eedc9c94ac8b8d5aaa47a60ea2a",
+    "path_length_m": 10.126814,
+    "trajectory_duration_s": 3.0,
+    "alt_text": "前视图像中的方框和俯视图中的菱形标出所选前车。蓝色轨迹在同一车道上向前延伸。",
+    "instruction": "跟着本车道的前车。",
+    "intent": {
+      "action": "follow_vehicle",
+      "target_category": "vehicle",
+      "lane_relation": "same_lane",
+      "direction": "ahead",
+      "rank": null
+    },
+    "evidence_sha256": "9101cdea69ddd4aacf48f2284207a3f79e43e31faa20437aaf626cf8275aaed0",
+    "maximum_center_offset_m": 0.07597404651790868,
+    "all_ego_body_sweeps_in_selected_lane": true,
+    "caption": "图4.6 同车道跟车的规划结果",
+    "replay": "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.6.json",
+    "parser": "Qwen2-VL-2B-Instruct",
+    "model_input": {
+      "text": "跟着本车道的前车。",
+      "response": "{\"动作\":\"本车道跟车\",\"参照\":\"无\",\"方位\":\"前方\",\"目标\":\"车辆\"}"
+    },
+    "intent_source": "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_route_intents_20261215_v1/replay.json"
+  },
+  "navigation_park_gap": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.7_两车之间的入位.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.7_两车之间的入位.pdf",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/parking_candidate_review_20261211_release_v1/between_vehicles_scene-0128_10.json",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/parking_candidate_review_20261211_release_v1/pending_cases.jsonl",
+      "/home/lzc/lzc/outputs/reports/chapter4_parking_figures_20261212/figure_sources.json"
+    ],
+    "generator": "/home/lzc/lzc/scripts/plot_chapter4_parking_cases_20261212.py",
+    "task_id": "scene-0128:f10:between_vehicles",
+    "scene": "scene-0128",
+    "frame_idx": 10,
+    "sample_token": "d8fc55cac6bb431b89ca33e889a02139",
+    "path_length_m": 11.610972869250498,
+    "alt_text": "右前视相机画面框出两辆参照车，俯视图示出从左侧车道起步、驶入右侧停车区域的路线和终点车身。",
+    "source_task_instruction": "停进前面那两辆并排车中间的空位。",
+    "language_parse": "fixed small intent vocabulary",
+    "evidence_sha256": "f5213b7c8e9dd0e017b245b77bd0d84c550a2ad51b42eb0e6691f4e9fd0d25ba",
+    "static_sweep_intervals": 54,
+    "caption": "图4.7 两车之间的入位规划结果",
+    "replay": "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.7.json",
+    "parser": "Qwen2-VL-2B-Instruct",
+    "model_input": {
+      "text": "停进前面那两辆并排车中间的空位。",
+      "response": "{\"动作\":\"两车间泊车\",\"参照\":\"两辆车\",\"方位\":\"中间\",\"目标\":\"无\"}"
+    },
+    "intent_source": "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_route_intents_20261215_v1/replay.json"
+  },
+  "navigation_park_pedestrian": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.8_行人附近路边停车.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图4.8_行人附近路边停车.pdf",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/parking_candidate_review_20261211_release_v1/pedestrian_curb_scene-0102_22.json",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/parking_candidate_review_20261211_release_v1/pending_cases.jsonl",
+      "/home/lzc/lzc/outputs/reports/chapter4_parking_figures_20261212/figure_sources.json"
+    ],
+    "generator": "/home/lzc/lzc/scripts/plot_chapter4_parking_cases_20261212.py",
+    "task_id": "scene-0102:f22:pedestrian_curb",
+    "scene": "scene-0102",
+    "frame_idx": 22,
+    "sample_token": "be3fb86ba1a846719241b051d3ec4385",
+    "path_length_m": 19.16244226420787,
+    "alt_text": "前视相机画面框出右侧桥栏旁的行人，俯视图示出从自车位置前往本侧道路边缘的路线和终点车身。",
+    "source_task_instruction": "在前面行人最近的路边停一下。",
+    "language_parse": "fixed small intent vocabulary",
+    "evidence_sha256": "758447ab2e31383ae7dca9b2974cb31cc185ba3aeb6688c0b55bc9638f77a970",
+    "static_sweep_intervals": 75,
+    "illustrative_instruction": "在前面那位行人附近靠边停一下。",
+    "caption": "图4.8 行人附近的路边停车规划结果",
+    "replay": "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.8.json",
+    "parser": "Qwen2-VL-2B-Instruct",
+    "model_input": {
+      "text": "在前面行人最近的路边停一下。",
+      "response": "{\"动作\":\"靠边停车\",\"参照\":\"行人\",\"方位\":\"无\",\"目标\":\"无\"}"
+    },
+    "intent_source": "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_route_intents_20261215_v1/replay.json"
+  },
+  "mapping_results": {
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.1_nuScenes建图F1对比.png",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/selected69_range50_20261210_v1/summary.json"
+    ],
+    "generator": "scripts/build_result_figures.py",
+    "alt_text": "前视及六相机联合视域下，20米与50米两种距离内的建图F1对比。",
+    "caption": "图5.1 nuScenes两种距离范围下的建图F1",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.1_nuScenes建图F1对比.pdf"
+  },
+  "scenes": {
+    "caption": "图5.2 六相机建图两种输出方式的逐场景F1",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.2_逐场景建图对照.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.2_逐场景建图对照.pdf",
+    "alt_text": "每条细线连接同一场景的两次评价，69个场景的最终输出F1均有所提高。",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/selected69_range50_20261210_v1/by_scene.json"
+    ],
+    "generator": "scripts/figures_v50.py",
+    "kind": "实验统计",
+    "evidence": "sources/绘图数据_v50.json#scenes"
+  },
+  "retrieval": {
+    "caption": "图5.3 静止确认前后无目标指令的误选次数",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.3_静止确认前后目标选择.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.3_静止确认前后目标选择.pdf",
+    "alt_text": "1276条无目标指令中，Qwen2-VL解析后误选次数由168降至18。",
+    "source": [
+      "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_graph_replay_20261215_v1/summary.json"
+    ],
+    "generator": "scripts/figures_v50.py",
+    "kind": "实验统计",
+    "evidence": "sources/绘图数据_v50.json#retrieval"
+  },
+  "maps": {
+    "caption": "图5.4 五种地图约束下的路线生成与检查结果",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.4_五种地图约束下的路线检查.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.4_五种地图约束下的路线检查.pdf",
+    "alt_text": "同时考虑方向和连接时，60条已生成的路线中57条通过车道复核。",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/structure_subset_development_navigation_20261209_v1/summary.json"
+    ],
+    "generator": "scripts/figures_v50.py",
+    "kind": "实验统计",
+    "evidence": "sources/绘图数据_v50.json#maps"
+  },
+  "kitti": {
+    "caption": "图5.5 KITTI Tracking各序列的小汽车中心误差变化",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.5_KITTI逐序列补偿效果.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.5_KITTI逐序列补偿效果.pdf",
+    "alt_text": "各序列在小汽车共同配对上的补偿前后平均误差之差，0004序列减少9.13厘米，0013没有共同配对。",
+    "source": [
+      "/home/lzc/lzc/outputs/results/kitti/validation/iterations/kitti_tracking_vehicle_center_20261208_v1/summary.json"
+    ],
+    "generator": "scripts/figures_v39.py",
+    "kind": "实验统计",
+    "evidence": "sources/绘图数据_v39.json#kitti"
+  },
+  "crop_review": {
+    "caption": "图5.6 道路图像中车辆检测类别的复核结果",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.6_车辆类别复核.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.6_车辆类别复核.pdf",
+    "alt_text": "从左至右为小汽车、配送货车与公交车。随机种子43的Qwen2-VL保留第一张图的类别，纠正后两张图的类别。",
+    "source": [
+      "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f012-d000.png",
+      "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f000-d001.png",
+      "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f016-d001.png",
+      "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/main_experiments/fair_three_task_full_validation_001/new_adapter_seed43/raw_records.jsonl",
+      "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_002/validation.jsonl"
+    ],
+    "generator": "scripts/semantic_evidence_v48.py --draw",
+    "kind": "实验样本",
+    "evidence": "sources/语义实验逐条复核_v48.json#figure"
+  },
+  "qwen": {
+    "caption": "图5.7 目标已进入候选集合时的选择正确率",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.7_候选池内的目标选择.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.7_候选池内的目标选择.pdf",
+    "alt_text": "同一批18条指令，直接选编号、固定规则、解析后查图和增加类别核对分别选对6、15、13和15条。",
+    "source": [
+      "/home/lzc/lzc/outputs/results/qwen/validation/iterations/qwen_navigation_scope_20261209_v1/summary.json",
+      "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_category_consistency_20261215_v1/summary.json"
+    ],
+    "generator": "scripts/figures_v50.py",
+    "kind": "实验统计",
+    "evidence": "sources/绘图数据_v50.json#qwen"
+  },
+  "output": {
+    "caption": "图5.8 nuScenes车周20 m内两种节点输出策略的预测构成",
+    "path": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.8_六相机预测构成.png",
+    "pdf": "/home/lzc/lzc/paper/修订稿_v50/figures/图5.8_六相机预测构成.pdf",
+    "alt_text": "20米范围内，仅保留当帧有观测的对象后，重复预测由4892次减至2204次，正确配对减少794次。",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/selected69_range50_20261210_v1/by_scene.json"
+    ],
+    "generator": "scripts/figures_v39.py",
+    "kind": "实验统计",
+    "evidence": "sources/绘图数据_v39.json#output"
+  }
+}

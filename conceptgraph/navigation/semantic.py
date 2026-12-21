@@ -8,6 +8,7 @@ from functools import lru_cache
 import numpy as np
 
 from conceptgraph.navigation.types import CandidateTarget, ParsedNavigationQuery, SceneGraphEdge, SceneGraphNode
+from conceptgraph.navigation.task_motion import target_motion
 from conceptgraph.scenegraph.relations import edge_relation_for_query, resolve_coordinate_frame
 
 
@@ -206,6 +207,9 @@ def parse_navigation_query(text: str, default_near_distance: float) -> ParsedNav
         r"^(?:前往|去|到)?\s*(?:靠近|位于|在|停在|停靠在|停放在)\s*(?P<anchor>.+?)\s*的\s*(?P<target>.+?)(?:附近|那边|位置)?$",
         text,
     )
+    # “靠近停着的车”中“停着”修饰目标，本身不能充当参照物。
+    if anchor_first and not infer_query_categories(anchor_first.group("anchor")):
+        anchor_first = None
     if (anchor_first is not None or beside_first is not None) and relation in {None, "near"}:
         matched = beside_first if beside_first is not None else anchor_first
         relation = "near"
@@ -273,7 +277,7 @@ def parse_navigation_query(text: str, default_near_distance: float) -> ParsedNav
         anchor_colors=anchor_colors,
         excluded_categories=sorted({category for fragment in negative for category in infer_query_categories(fragment)}),
         excluded_colors=sorted({color for fragment in negative for color in infer_query_colors(fragment)}),
-        requires_static=any(word in target_text for word in ["停着", "静止", "停放", "停靠", "parked", "stationary"]),
+        requires_static=target_motion(target_text, "停车" if re.search(r"停在|停到|停车|停一下|停进",text) else "") == "static",
         display_text=display_text,
         query_mode=query_mode,
         near_distance=default_near_distance if relation == "near" else None,
@@ -314,7 +318,7 @@ def apply_qwen_query_parse(
         anchor_colors=list(semantic_output.get("anchor_colors", rule_query.anchor_colors)),
         excluded_categories=list(semantic_output.get("excluded_categories", rule_query.excluded_categories)),
         excluded_colors=list(semantic_output.get("excluded_colors", rule_query.excluded_colors)),
-        requires_static=bool(semantic_output.get("requires_static", rule_query.requires_static)),
+        requires_static=rule_query.requires_static,
         query_mode=query_mode,
         near_distance=default_near_distance if relation == "near" else None,
         min_target_distance_m=0.0 if (prefer_nearest or prefer_front or relation is not None) else 6.0,
@@ -898,10 +902,10 @@ def rank_candidate_targets(
         }
 
     candidates: list[CandidateTarget] = []
-    dynamic_query = _query_allows_dynamic_target(parsed_query.raw_text)
+    required = "static" if parsed_query.requires_static else target_motion(parsed_query.target_text)
     heading = _estimate_query_heading(parsed_query, vehicle_xy)
     for node_id, node in nodes.items():
-        if parsed_query.requires_static and (node.motion_state != "static" or node.is_short_term):
+        if required != "any" and node.motion_state != required:
             continue
         terms = node_category_terms(node)
         if any(terms & CLASS_COMPATIBILITY.get(c, {c}) for c in parsed_query.excluded_categories):
@@ -966,10 +970,6 @@ def rank_candidate_targets(
                 lambda_relation * relation_score +
                 lambda_distance * distance_prior
             )
-        dynamic_penalty = 1.0
-        if (node.motion_state == "dynamic" or node.is_short_term) and not dynamic_query:
-            dynamic_penalty = 0.65
-            score *= dynamic_penalty
         candidates.append(
             CandidateTarget(
                 node_id=node_id,
@@ -985,7 +985,7 @@ def rank_candidate_targets(
                     "motion_state": node.motion_state,
                     "target_evidence": evidence_reason,
                     "is_short_term": node.is_short_term,
-                    "dynamic_penalty": dynamic_penalty,
+                    "required_motion": required,
                     "semantic_compatibility": compatibility_reason,
                     "target_categories": parsed_query.target_categories,
                     "target_colors": parsed_query.target_colors,
@@ -1022,19 +1022,3 @@ def _front_score(node_xy: np.ndarray, vehicle_xy: np.ndarray, heading: np.ndarra
     if cos_angle <= 0.35:
         return 0.0
     return min(1.0, cos_angle)
-
-
-def _query_allows_dynamic_target(text: str) -> bool:
-    normalized = normalize_text(text)
-    dynamic_words = {
-        "front vehicle",
-        "vehicle ahead",
-        "moving",
-        "dynamic",
-        "nearest vehicle",
-        "最近车辆",
-        "前方车辆",
-        "移动车辆",
-        "动态目标",
-    }
-    return any(word in text or word in normalized for word in dynamic_words)

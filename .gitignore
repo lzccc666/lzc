@@ -200,3 +200,7 @@ outputs/
 /dataset
 /outputs
 /checkpoint
+
+# Downloaded third-party literature caches in historical thesis revisions.
+/paper/修订稿_v[5-8]/references/**/*.html
+/paper/修订稿_v[5-8]/references/**/*fulltext.txt

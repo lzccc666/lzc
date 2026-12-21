@@ -1,0 +1,95 @@
+{
+  "pipeline": {
+    "path": "/home/lzc/lzc/paper/修订稿_v15/figures/Figure3-1_公开录制数据研究流程.png",
+    "source": "本论文第3章方法定义",
+    "export": "350 dpi PNG + vector PDF",
+    "filename": "Figure3-1_公开录制数据研究流程",
+    "generator": "scripts/build_evidence_figures.py",
+    "backend": "Python matplotlib"
+  },
+  "case": {
+    "path": "/home/lzc/lzc/paper/修订稿_v15/figures/图3.1_nuScenes前视目标定位.png",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0916/frames.jsonl.xz",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/scene-0916.jsonl.gz",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0916/source_members.json",
+      "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive09/samples/CAM_FRONT/n015-2018-10-08-15-36-50+0800__CAM_FRONT__1538984240412460.jpg"
+    ],
+    "scene": "scene-0916",
+    "frame_idx": 14,
+    "sample_token": "609d5177362340458a3bfd4949cd1e64",
+    "scope": "front",
+    "method": "S2_6",
+    "metrics": {
+      "predictions": 5,
+      "truth": 5,
+      "true_positive": 5,
+      "unmatched_predictions": 0,
+      "false_negative": 0,
+      "duplicate_nodes": 0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "center_error_m_mean": 0.7823806338907449,
+      "matches": [
+        {
+          "prediction_index": 0,
+          "truth_index": 1,
+          "distance_m": 0.6063164680911048
+        },
+        {
+          "prediction_index": 1,
+          "truth_index": 0,
+          "distance_m": 1.2295673852607543
+        },
+        {
+          "prediction_index": 2,
+          "truth_index": 3,
+          "distance_m": 0.9264800561980874
+        },
+        {
+          "prediction_index": 3,
+          "truth_index": 2,
+          "distance_m": 1.0647509238744026
+        },
+        {
+          "prediction_index": 4,
+          "truth_index": 4,
+          "distance_m": 0.08478833602937569
+        }
+      ]
+    },
+    "visual_verification": [
+      {
+        "category": "motorcycle",
+        "detection_index": 0,
+        "projected_label_overlap": 0.8118493277221945
+      },
+      {
+        "category": "car",
+        "detection_index": 1,
+        "projected_label_overlap": 0.7750287955530785
+      },
+      {
+        "category": "car",
+        "detection_index": 4,
+        "projected_label_overlap": 0.7548270802939399
+      },
+      {
+        "category": "car",
+        "detection_index": 3,
+        "projected_label_overlap": 0.6687449847613122
+      },
+      {
+        "category": "car",
+        "detection_index": 2,
+        "projected_label_overlap": 0.7841325301260762
+      }
+    ],
+    "generator": "scripts/build_localization_case.py"
+  },
+  "relations_case": {
+    "path": "/home/lzc/lzc/paper/修订稿_v15/figures/八方向关系方法示意.png",
+    "source": "single8_method_figure_20261126/图题与复现.md",
+    "export": "350dpi PNG; PDF; SVG"
+  }
+}

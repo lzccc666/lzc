@@ -1,0 +1,60 @@
+[
+  {
+    "method": "S2_6",
+    "scope": "union6",
+    "kind": "geometry",
+    "counts": {
+      "TP": 37874,
+      "all_pred": 337857,
+      "resolved_pred": 48265,
+      "unresolved_pred": 289592,
+      "all_truth": 81940,
+      "conditional_truth": 46930,
+      "full_FP": 299983,
+      "full_FN": 44066,
+      "missing_endpoint_FN": 35010,
+      "covered_endpoint_FN": 9056,
+      "corresponding_endpoint_pairs": 45235,
+      "direction_correct_on_corresponding_pairs": 37874
+    },
+    "scores": {
+      "conditional_precision": 0.7847094167616285,
+      "conditional_recall": 0.8070317494140209,
+      "conditional_F1": 0.7957140606124271,
+      "full_precision": 0.11210068164933686,
+      "full_recall": 0.4622162557969246,
+      "full_F1": 0.18043959342253518,
+      "endpoint_pair_coverage": 0.5727361484012692,
+      "direction_accuracy_on_corresponding_pairs": 0.8372720238753177
+    }
+  },
+  {
+    "method": "S2_6",
+    "scope": "union6",
+    "kind": "production",
+    "counts": {
+      "TP": 37874,
+      "all_pred": 337857,
+      "resolved_pred": 48265,
+      "unresolved_pred": 289592,
+      "all_truth": 81940,
+      "conditional_truth": 46930,
+      "full_FP": 299983,
+      "full_FN": 44066,
+      "missing_endpoint_FN": 35010,
+      "covered_endpoint_FN": 9056,
+      "corresponding_endpoint_pairs": 45235,
+      "direction_correct_on_corresponding_pairs": 37874
+    },
+    "scores": {
+      "conditional_precision": 0.7847094167616285,
+      "conditional_recall": 0.8070317494140209,
+      "conditional_F1": 0.7957140606124271,
+      "full_precision": 0.11210068164933686,
+      "full_recall": 0.4622162557969246,
+      "full_F1": 0.18043959342253518,
+      "endpoint_pair_coverage": 0.5727361484012692,
+      "direction_accuracy_on_corresponding_pairs": 0.8372720238753177
+    }
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "independent_fixtures": {
+    "passed": true,
+    "analytical_direction_boundary_rotated_checks": 167,
+    "single_canonical_pair_and_inverse_query": true,
+    "no_confidence_or_motion_pruning": true,
+    "source_relative_to_target": true,
+    "stable_ID_lexical_order": true,
+    "mapped_ID_order_reversal_fixture": {
+      "predicted_edge": [
+        "a",
+        "front_left",
+        "b"
+      ],
+      "mapping": {
+        "a": "z",
+        "b": "y"
+      },
+      "expected_canonical_GT_fact": [
+        "y",
+        "back_right",
+        "z"
+      ]
+    },
+    "actual_GT_evaluator_fixture_checked": false
+  },
+  "example": [
+    {
+      "source": "a",
+      "target": "b",
+      "relation": "front_left",
+      "distance_m": 5.0
+    }
+  ],
+  "theta_degrees": 36.86989764584402,
+  "source_sha256": {
+    "conceptgraph/scenegraph/relation_single8_20261125.py": "66efdde5b633fdc8a7f9939007cfa20f35d766314a3d274d22b608ba5f7ea124",
+    "conceptgraph/completion/relation_single8_independent_20261125.py": "89556c403f27c9bb97ee2e87a53e8b0b8b04c8d77f693ccdca469e252fc790a1"
+  }
+}

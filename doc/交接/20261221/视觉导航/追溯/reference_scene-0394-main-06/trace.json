@@ -1,0 +1,1532 @@
+{
+  "task": "reference:scene-0394-main-06",
+  "frame": "scene-0394:6",
+  "text": "将车辆驶向观察范围内静止小汽车旁的合法区域",
+  "source_images": {
+    "CAM_FRONT": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+    "CAM_FRONT_LEFT": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT_LEFT/n008-2018-08-31-11-56-46-0400__CAM_FRONT_LEFT__1535731281654799.jpg",
+    "CAM_FRONT_RIGHT": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT_RIGHT/n008-2018-08-31-11-56-46-0400__CAM_FRONT_RIGHT__1535731281670482.jpg",
+    "CAM_BACK": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_BACK/n008-2018-08-31-11-56-46-0400__CAM_BACK__1535731281687558.jpg",
+    "CAM_BACK_LEFT": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_BACK_LEFT/n008-2018-08-31-11-56-46-0400__CAM_BACK_LEFT__1535731281697405.jpg",
+    "CAM_BACK_RIGHT": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_BACK_RIGHT/n008-2018-08-31-11-56-46-0400__CAM_BACK_RIGHT__1535731281678113.jpg"
+  },
+  "decision_time": 1535731281.697405,
+  "graph": {
+    "track-00000058": {
+      "binding": {
+        "uid": 38,
+        "original": "car",
+        "evidence": "scene-0394:2:CAM_FRONT:1535731279.762404:4",
+        "hit": true,
+        "history": [
+          "scene-0394:2:CAM_FRONT:1535731279.762404:4"
+        ],
+        "votes": {
+          "car": 1
+        }
+      },
+      "observation": {
+        "key": "scene-0394:2:CAM_FRONT:1535731279.762404:4",
+        "scene": "scene-0394",
+        "frame": 2,
+        "camera": "CAM_FRONT",
+        "time": 1535731279.762404,
+        "token": "baef86c1085641b8b927847eff5a1434",
+        "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731279762404.jpg",
+        "sha256": "3f9573a7fd2a7fb46ff9e29f920647ac7ac0d0c201dabdb4ace04767f5a70d8e",
+        "det": 4,
+        "box": [
+          675.7777099609375,
+          468.4430847167969,
+          775.54638671875,
+          542.1817016601562
+        ],
+        "roi": [
+          655,
+          448,
+          795,
+          562
+        ],
+        "area": 7356.8042383901775,
+        "short": 73.73861694335938,
+        "confidence": 0.2604820430278778,
+        "label": "car"
+      },
+      "history": [
+        {
+          "key": "scene-0394:2:CAM_FRONT:1535731279.762404:4",
+          "scene": "scene-0394",
+          "frame": 2,
+          "camera": "CAM_FRONT",
+          "time": 1535731279.762404,
+          "token": "baef86c1085641b8b927847eff5a1434",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731279762404.jpg",
+          "sha256": "3f9573a7fd2a7fb46ff9e29f920647ac7ac0d0c201dabdb4ace04767f5a70d8e",
+          "det": 4,
+          "box": [
+            675.7777099609375,
+            468.4430847167969,
+            775.54638671875,
+            542.1817016601562
+          ],
+          "roi": [
+            655,
+            448,
+            795,
+            562
+          ],
+          "area": 7356.8042383901775,
+          "short": 73.73861694335938,
+          "confidence": 0.2604820430278778,
+          "label": "car"
+        }
+      ],
+      "review": {
+        "suggestion": "car",
+        "color": "black",
+        "body": "sedan",
+        "adopted": "car",
+        "reason": "agree",
+        "usable_color": "black",
+        "usable_body": "sedan",
+        "evidence": "scene-0394:2:CAM_FRONT:1535731279.762404:4",
+        "time": 1535731279.762404,
+        "original": "car",
+        "votes": {
+          "car": 1
+        },
+        "returned": 2
+      },
+      "raw": {
+        "class1": "{\"body_type\":\"unknown\",\"colors\":[\"unknown\"],\"confidence\":1.0,\"motion_state\":\"unknown\",\"object_tag\":\"car\",\"possible_tags\":[\"car\"],\"schema_version\":\"1.0.0\",\"summary\":\"car\"}",
+        "color2": "Black",
+        "body2": "sedan"
+      },
+      "geometry": {
+        "original_index": 29,
+        "center_world_m": [
+          468.1187410548215,
+          992.9220683673238,
+          0.25498909309563245
+        ],
+        "measurement": {
+          "source": "current_projected_lidar",
+          "current_points": 0,
+          "current_support_fraction": null,
+          "raw_center_world_m": [
+            468.1495179542858,
+            992.9311699904674,
+            0.25438805298971046
+          ],
+          "observation_keys": [
+            "scene-0394:2:CAM_FRONT:1535731279.762404:4"
+          ],
+          "independent_groups": 1,
+          "source_closed": true,
+          "unknown_reasons": [
+            "insufficient_independent_groups",
+            "span_below_one_second",
+            "no_current_update",
+            "missing_raw_speed"
+          ],
+          "state_uid": 38,
+          "raw_state_id": "track-00000058",
+          "original_dense_or_sparse": "dense_object",
+          "measured_raw_speed_mps": null
+        },
+        "legacy_motion_state": "unknown",
+        "verified_motion_state": "unknown"
+      }
+    },
+    "track-00000104": {
+      "binding": {
+        "uid": 55,
+        "original": "car",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:0",
+        "hit": false,
+        "history": [
+          "scene-0394:4:CAM_FRONT:1535731280.662404:6",
+          "scene-0394:5:CAM_FRONT:1535731281.162404:3",
+          "scene-0394:6:CAM_FRONT:1535731281.662404:0"
+        ],
+        "votes": {
+          "car": 3
+        }
+      },
+      "observation": {
+        "key": "scene-0394:6:CAM_FRONT:1535731281.662404:0",
+        "scene": "scene-0394",
+        "frame": 6,
+        "camera": "CAM_FRONT",
+        "time": 1535731281.662404,
+        "token": "977577ab978445f69be9e5e81e86720b",
+        "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+        "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+        "det": 0,
+        "box": [
+          1315.9791259765625,
+          470.0079345703125,
+          1600.0,
+          633.0958862304688
+        ],
+        "roi": [
+          1295,
+          450,
+          1600,
+          653
+        ],
+        "area": 46320.3825732097,
+        "short": 163.08795166015625,
+        "confidence": 0.6609864234924316,
+        "label": "car"
+      },
+      "history": [
+        {
+          "key": "scene-0394:4:CAM_FRONT:1535731280.662404:6",
+          "scene": "scene-0394",
+          "frame": 4,
+          "camera": "CAM_FRONT",
+          "time": 1535731280.662404,
+          "token": "23b709f0881c4ea39edea4b410f7a94a",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731280662404.jpg",
+          "sha256": "9249a5315c6ae376f0903471ab0bde33e4523e9297aad358b8d558dd6d2b8cb2",
+          "det": 6,
+          "box": [
+            1169.1007080078125,
+            466.16326904296875,
+            1323.5615234375,
+            561.10546875
+          ],
+          "roi": [
+            1149,
+            446,
+            1343,
+            581
+          ],
+          "area": 14664.849585436285,
+          "short": 94.94219970703125,
+          "confidence": 0.3030426800251007,
+          "label": "car"
+        },
+        {
+          "key": "scene-0394:5:CAM_FRONT:1535731281.162404:3",
+          "scene": "scene-0394",
+          "frame": 5,
+          "camera": "CAM_FRONT",
+          "time": 1535731281.162404,
+          "token": "2d05abe9e0204a52b1a133cd45395d06",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281162404.jpg",
+          "sha256": "fcda4a496946ebfdb9387fc09e2f09876d86db6ffd788bd1178388f6d5f435ca",
+          "det": 3,
+          "box": [
+            1226.0111083984375,
+            469.7773132324219,
+            1459.342041015625,
+            588.8231201171875
+          ],
+          "roi": [
+            1206,
+            449,
+            1479,
+            608
+          ],
+          "area": 27777.069144587964,
+          "short": 119.04580688476562,
+          "confidence": 0.4138479232788086,
+          "label": "car"
+        },
+        {
+          "key": "scene-0394:6:CAM_FRONT:1535731281.662404:0",
+          "scene": "scene-0394",
+          "frame": 6,
+          "camera": "CAM_FRONT",
+          "time": 1535731281.662404,
+          "token": "977577ab978445f69be9e5e81e86720b",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+          "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+          "det": 0,
+          "box": [
+            1315.9791259765625,
+            470.0079345703125,
+            1600.0,
+            633.0958862304688
+          ],
+          "roi": [
+            1295,
+            450,
+            1600,
+            653
+          ],
+          "area": 46320.3825732097,
+          "short": 163.08795166015625,
+          "confidence": 0.6609864234924316,
+          "label": "car"
+        }
+      ],
+      "review": {
+        "suggestion": "car",
+        "color": "gray",
+        "body": "sedan",
+        "adopted": "car",
+        "reason": "agree",
+        "usable_color": "unknown",
+        "usable_body": "sedan",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:0",
+        "time": 1535731281.662404,
+        "original": "car",
+        "votes": {
+          "car": 3
+        },
+        "returned": 6
+      },
+      "raw": {
+        "class1": "{\"body_type\":\"unknown\",\"colors\":[\"unknown\"],\"confidence\":1.0,\"motion_state\":\"unknown\",\"object_tag\":\"car\",\"possible_tags\":[\"car\"],\"schema_version\":\"1.0.0\",\"summary\":\"car\"}",
+        "color2": "Silver",
+        "body2": "sedan"
+      },
+      "geometry": {
+        "original_index": 36,
+        "center_world_m": [
+          476.2641403228576,
+          989.4340821417907,
+          0.6447151434543991
+        ],
+        "measurement": {
+          "source": "current_projected_lidar",
+          "current_points": 55,
+          "current_support_fraction": 0.9016393442622951,
+          "raw_center_world_m": [
+            475.7345724439175,
+            988.7290297555622,
+            0.5701469665163311
+          ],
+          "observation_keys": [
+            "scene-0394:4:CAM_FRONT:1535731280.662404:6",
+            "scene-0394:5:CAM_FRONT:1535731281.162404:3",
+            "scene-0394:6:CAM_FRONT:1535731281.662404:0"
+          ],
+          "independent_groups": 3,
+          "source_closed": false,
+          "unknown_reasons": [
+            "unresolved_identity_or_competition"
+          ],
+          "state_uid": 55,
+          "raw_state_id": "track-00000104",
+          "original_dense_or_sparse": "dense_object",
+          "measured_raw_speed_mps": 0.6883810766270458
+        },
+        "legacy_motion_state": "dynamic",
+        "verified_motion_state": "unknown"
+      }
+    },
+    "track-00000109": {
+      "binding": {
+        "uid": 61,
+        "original": "truck",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:7",
+        "hit": false,
+        "history": [
+          "scene-0394:5:CAM_FRONT:1535731281.162404:11",
+          "scene-0394:6:CAM_FRONT:1535731281.662404:7"
+        ],
+        "votes": {
+          "truck": 2
+        }
+      },
+      "observation": {
+        "key": "scene-0394:6:CAM_FRONT:1535731281.662404:7",
+        "scene": "scene-0394",
+        "frame": 6,
+        "camera": "CAM_FRONT",
+        "time": 1535731281.662404,
+        "token": "977577ab978445f69be9e5e81e86720b",
+        "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+        "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+        "det": 7,
+        "box": [
+          1005.6927490234375,
+          452.5434265136719,
+          1102.4029541015625,
+          525.79443359375
+        ],
+        "roi": [
+          985,
+          432,
+          1122,
+          545
+        ],
+        "area": 7084.119916893542,
+        "short": 73.25100708007812,
+        "confidence": 0.15343888103961945,
+        "label": "truck"
+      },
+      "history": [
+        {
+          "key": "scene-0394:5:CAM_FRONT:1535731281.162404:11",
+          "scene": "scene-0394",
+          "frame": 5,
+          "camera": "CAM_FRONT",
+          "time": 1535731281.162404,
+          "token": "2d05abe9e0204a52b1a133cd45395d06",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281162404.jpg",
+          "sha256": "fcda4a496946ebfdb9387fc09e2f09876d86db6ffd788bd1178388f6d5f435ca",
+          "det": 11,
+          "box": [
+            999.7658081054688,
+            452.40203857421875,
+            1087.3233642578125,
+            516.2765502929688
+          ],
+          "roi": [
+            979,
+            432,
+            1107,
+            536
+          ],
+          "area": 5592.696146517992,
+          "short": 63.87451171875,
+          "confidence": 0.13827213644981384,
+          "label": "truck"
+        },
+        {
+          "key": "scene-0394:6:CAM_FRONT:1535731281.662404:7",
+          "scene": "scene-0394",
+          "frame": 6,
+          "camera": "CAM_FRONT",
+          "time": 1535731281.662404,
+          "token": "977577ab978445f69be9e5e81e86720b",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+          "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+          "det": 7,
+          "box": [
+            1005.6927490234375,
+            452.5434265136719,
+            1102.4029541015625,
+            525.79443359375
+          ],
+          "roi": [
+            985,
+            432,
+            1122,
+            545
+          ],
+          "area": 7084.119916893542,
+          "short": 73.25100708007812,
+          "confidence": 0.15343888103961945,
+          "label": "truck"
+        }
+      ],
+      "review": {
+        "suggestion": "car",
+        "color": "yellow",
+        "body": "van",
+        "adopted": "car",
+        "reason": "correct",
+        "usable_color": "yellow",
+        "usable_body": "van",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:7",
+        "time": 1535731281.662404,
+        "original": "truck",
+        "votes": {
+          "truck": 2
+        },
+        "returned": 6
+      },
+      "raw": {
+        "class1": "{\"body_type\":\"unknown\",\"colors\":[\"unknown\"],\"confidence\":1.0,\"motion_state\":\"unknown\",\"object_tag\":\"car\",\"possible_tags\":[\"car\"],\"schema_version\":\"1.0.0\",\"summary\":\"car\"}",
+        "color2": "Yellow",
+        "body2": "van"
+      },
+      "geometry": {
+        "original_index": 39,
+        "center_world_m": [
+          487.8844157913054,
+          1009.0278731752445,
+          1.1609843626237222
+        ],
+        "measurement": {
+          "source": "current_projected_lidar",
+          "current_points": 5,
+          "current_support_fraction": 0.5,
+          "raw_center_world_m": [
+            487.6972407434034,
+            1008.7802515981779,
+            0.774338352856753
+          ],
+          "observation_keys": [
+            "scene-0394:5:CAM_FRONT:1535731281.162404:11",
+            "scene-0394:6:CAM_FRONT:1535731281.662404:7"
+          ],
+          "independent_groups": 2,
+          "source_closed": true,
+          "unknown_reasons": [
+            "insufficient_independent_groups",
+            "span_below_one_second"
+          ],
+          "state_uid": 61,
+          "raw_state_id": "track-00000109",
+          "original_dense_or_sparse": "dense_object",
+          "measured_raw_speed_mps": 0.23496033825787171
+        },
+        "legacy_motion_state": "static",
+        "verified_motion_state": "unknown"
+      }
+    },
+    "track-00000134": {
+      "binding": {
+        "uid": 68,
+        "original": "car",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:1",
+        "hit": false,
+        "history": [
+          "scene-0394:5:CAM_FRONT:1535731281.162404:2",
+          "scene-0394:6:CAM_FRONT:1535731281.662404:1"
+        ],
+        "votes": {
+          "car": 2
+        }
+      },
+      "observation": {
+        "key": "scene-0394:6:CAM_FRONT:1535731281.662404:1",
+        "scene": "scene-0394",
+        "frame": 6,
+        "camera": "CAM_FRONT",
+        "time": 1535731281.662404,
+        "token": "977577ab978445f69be9e5e81e86720b",
+        "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+        "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+        "det": 1,
+        "box": [
+          570.746337890625,
+          479.3890380859375,
+          706.5015258789062,
+          572.4000854492188
+        ],
+        "roi": [
+          550,
+          459,
+          726,
+          592
+        ],
+        "area": 12626.732219789177,
+        "short": 93.01104736328125,
+        "confidence": 0.5761502981185913,
+        "label": "car"
+      },
+      "history": [
+        {
+          "key": "scene-0394:5:CAM_FRONT:1535731281.162404:2",
+          "scene": "scene-0394",
+          "frame": 5,
+          "camera": "CAM_FRONT",
+          "time": 1535731281.162404,
+          "token": "2d05abe9e0204a52b1a133cd45395d06",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281162404.jpg",
+          "sha256": "fcda4a496946ebfdb9387fc09e2f09876d86db6ffd788bd1178388f6d5f435ca",
+          "det": 2,
+          "box": [
+            658.5874633789062,
+            476.21063232421875,
+            752.5944213867188,
+            541.9113159179688
+          ],
+          "roi": [
+            638,
+            456,
+            772,
+            561
+          ],
+          "area": 6176.321403682232,
+          "short": 65.70068359375,
+          "confidence": 0.4257565438747406,
+          "label": "car"
+        },
+        {
+          "key": "scene-0394:6:CAM_FRONT:1535731281.662404:1",
+          "scene": "scene-0394",
+          "frame": 6,
+          "camera": "CAM_FRONT",
+          "time": 1535731281.662404,
+          "token": "977577ab978445f69be9e5e81e86720b",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+          "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+          "det": 1,
+          "box": [
+            570.746337890625,
+            479.3890380859375,
+            706.5015258789062,
+            572.4000854492188
+          ],
+          "roi": [
+            550,
+            459,
+            726,
+            592
+          ],
+          "area": 12626.732219789177,
+          "short": 93.01104736328125,
+          "confidence": 0.5761502981185913,
+          "label": "car"
+        }
+      ],
+      "review": {
+        "suggestion": "car",
+        "color": "black",
+        "body": "sedan",
+        "adopted": "car",
+        "reason": "agree",
+        "usable_color": "black",
+        "usable_body": "sedan",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:1",
+        "time": 1535731281.662404,
+        "original": "car",
+        "votes": {
+          "car": 2
+        },
+        "returned": 6
+      },
+      "raw": {
+        "class1": "{\"body_type\":\"unknown\",\"colors\":[\"unknown\"],\"confidence\":1.0,\"motion_state\":\"unknown\",\"object_tag\":\"car\",\"possible_tags\":[\"car\"],\"schema_version\":\"1.0.0\",\"summary\":\"car\"}",
+        "color2": "Black",
+        "body2": "sedan"
+      },
+      "geometry": {
+        "original_index": 44,
+        "center_world_m": [
+          472.79418834512364,
+          1001.4553897668598,
+          0.18447439223849627
+        ],
+        "measurement": {
+          "source": "current_projected_lidar",
+          "current_points": 10,
+          "current_support_fraction": 1.0,
+          "raw_center_world_m": [
+            472.6011983344167,
+            1001.3227214318327,
+            0.22875307191612448
+          ],
+          "observation_keys": [
+            "scene-0394:5:CAM_FRONT:1535731281.162404:2",
+            "scene-0394:6:CAM_FRONT:1535731281.662404:1"
+          ],
+          "independent_groups": 2,
+          "source_closed": true,
+          "unknown_reasons": [
+            "insufficient_independent_groups",
+            "span_below_one_second"
+          ],
+          "state_uid": 68,
+          "raw_state_id": "track-00000134",
+          "original_dense_or_sparse": "dense_object",
+          "measured_raw_speed_mps": 7.792736753686443
+        },
+        "legacy_motion_state": "dynamic",
+        "verified_motion_state": "unknown"
+      }
+    },
+    "track-00000150": {
+      "binding": {
+        "uid": 79,
+        "original": "car",
+        "evidence": "scene-0394:6:CAM_FRONT_RIGHT:1535731281.670482:2",
+        "hit": false,
+        "history": [
+          "scene-0394:6:CAM_FRONT_RIGHT:1535731281.670482:2"
+        ],
+        "votes": {
+          "car": 1
+        }
+      },
+      "observation": {
+        "key": "scene-0394:6:CAM_FRONT_RIGHT:1535731281.670482:2",
+        "scene": "scene-0394",
+        "frame": 6,
+        "camera": "CAM_FRONT_RIGHT",
+        "time": 1535731281.670482,
+        "token": "5b27aafaae794e7491e4dab6d8d4734f",
+        "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT_RIGHT/n008-2018-08-31-11-56-46-0400__CAM_FRONT_RIGHT__1535731281670482.jpg",
+        "sha256": "2b51fa183df8d56fb836d1839a9c26301b39d2dc13b4b06b8b4826891422747b",
+        "det": 2,
+        "box": [
+          0.0,
+          468.1745300292969,
+          222.09210205078125,
+          649.3826293945312
+        ],
+        "roi": [
+          0,
+          448,
+          242,
+          669
+        ],
+        "area": 40244.88769665174,
+        "short": 181.20809936523438,
+        "confidence": 0.6302836537361145,
+        "label": "car"
+      },
+      "history": [
+        {
+          "key": "scene-0394:6:CAM_FRONT_RIGHT:1535731281.670482:2",
+          "scene": "scene-0394",
+          "frame": 6,
+          "camera": "CAM_FRONT_RIGHT",
+          "time": 1535731281.670482,
+          "token": "5b27aafaae794e7491e4dab6d8d4734f",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT_RIGHT/n008-2018-08-31-11-56-46-0400__CAM_FRONT_RIGHT__1535731281670482.jpg",
+          "sha256": "2b51fa183df8d56fb836d1839a9c26301b39d2dc13b4b06b8b4826891422747b",
+          "det": 2,
+          "box": [
+            0.0,
+            468.1745300292969,
+            222.09210205078125,
+            649.3826293945312
+          ],
+          "roi": [
+            0,
+            448,
+            242,
+            669
+          ],
+          "area": 40244.88769665174,
+          "short": 181.20809936523438,
+          "confidence": 0.6302836537361145,
+          "label": "car"
+        }
+      ],
+      "review": {
+        "suggestion": "car",
+        "color": "gray",
+        "body": "sedan",
+        "adopted": "car",
+        "reason": "agree",
+        "usable_color": "gray",
+        "usable_body": "sedan",
+        "evidence": "scene-0394:6:CAM_FRONT_RIGHT:1535731281.670482:2",
+        "time": 1535731281.670482,
+        "original": "car",
+        "votes": {
+          "car": 1
+        },
+        "returned": 6
+      },
+      "raw": {
+        "class1": "{\"body_type\":\"unknown\",\"colors\":[\"unknown\"],\"confidence\":1.0,\"motion_state\":\"unknown\",\"object_tag\":\"car\",\"possible_tags\":[\"car\"],\"schema_version\":\"1.0.0\",\"summary\":\"car\"}",
+        "color2": "gray",
+        "body2": "sedan"
+      },
+      "geometry": {
+        "original_index": 46,
+        "center_world_m": [
+          476.0879168763717,
+          987.874836517123,
+          0.6839660246768923
+        ],
+        "measurement": {
+          "source": "current_projected_lidar",
+          "current_points": 33,
+          "current_support_fraction": 0.7333333333333333,
+          "raw_center_world_m": [
+            475.5114778941644,
+            987.7600172716961,
+            0.8526582810203782
+          ],
+          "observation_keys": [
+            "scene-0394:6:CAM_FRONT_RIGHT:1535731281.670482:2"
+          ],
+          "independent_groups": 1,
+          "source_closed": false,
+          "unknown_reasons": [
+            "insufficient_independent_groups",
+            "span_below_one_second",
+            "unresolved_identity_or_competition",
+            "missing_raw_speed"
+          ],
+          "state_uid": 79,
+          "raw_state_id": "track-00000150",
+          "original_dense_or_sparse": "dense_object",
+          "measured_raw_speed_mps": null
+        },
+        "legacy_motion_state": "unknown",
+        "verified_motion_state": "unknown"
+      }
+    },
+    "sparse-00000001": {
+      "binding": {
+        "uid": 81,
+        "original": "car",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:2",
+        "hit": false,
+        "history": [
+          "scene-0394:6:CAM_FRONT:1535731281.662404:2"
+        ],
+        "votes": {
+          "car": 1
+        }
+      },
+      "observation": {
+        "key": "scene-0394:6:CAM_FRONT:1535731281.662404:2",
+        "scene": "scene-0394",
+        "frame": 6,
+        "camera": "CAM_FRONT",
+        "time": 1535731281.662404,
+        "token": "977577ab978445f69be9e5e81e86720b",
+        "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+        "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+        "det": 2,
+        "box": [
+          1184.749267578125,
+          455.3775939941406,
+          1391.0841064453125,
+          580.5441284179688
+        ],
+        "roi": [
+          1164,
+          435,
+          1411,
+          600
+        ],
+        "area": 25826.216711904854,
+        "short": 125.16653442382812,
+        "confidence": 0.4021185636520386,
+        "label": "car"
+      },
+      "history": [
+        {
+          "key": "scene-0394:6:CAM_FRONT:1535731281.662404:2",
+          "scene": "scene-0394",
+          "frame": 6,
+          "camera": "CAM_FRONT",
+          "time": 1535731281.662404,
+          "token": "977577ab978445f69be9e5e81e86720b",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+          "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+          "det": 2,
+          "box": [
+            1184.749267578125,
+            455.3775939941406,
+            1391.0841064453125,
+            580.5441284179688
+          ],
+          "roi": [
+            1164,
+            435,
+            1411,
+            600
+          ],
+          "area": 25826.216711904854,
+          "short": 125.16653442382812,
+          "confidence": 0.4021185636520386,
+          "label": "car"
+        }
+      ],
+      "review": {
+        "suggestion": "car",
+        "color": "black",
+        "body": "suv",
+        "adopted": "car",
+        "reason": "agree",
+        "usable_color": "black",
+        "usable_body": "suv",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:2",
+        "time": 1535731281.662404,
+        "original": "car",
+        "votes": {
+          "car": 1
+        },
+        "returned": 6
+      },
+      "raw": {
+        "class1": "{\"body_type\":\"unknown\",\"colors\":[\"unknown\"],\"confidence\":1.0,\"motion_state\":\"unknown\",\"object_tag\":\"car\",\"possible_tags\":[\"car\"],\"schema_version\":\"1.0.0\",\"summary\":\"car\"}",
+        "color2": "black",
+        "body2": "SUV"
+      },
+      "geometry": {
+        "original_index": 48,
+        "center_world_m": [
+          478.6272810059887,
+          993.4730806184509,
+          0.8273818110180083
+        ],
+        "measurement": {
+          "source": "current_projected_lidar",
+          "current_points": 11,
+          "current_support_fraction": 0.55,
+          "raw_center_world_m": [
+            478.33366939177535,
+            993.0225107491002,
+            0.8710001369956919
+          ],
+          "observation_keys": [
+            "scene-0394:6:CAM_FRONT:1535731281.662404:2"
+          ],
+          "independent_groups": 1,
+          "source_closed": false,
+          "unknown_reasons": [
+            "insufficient_independent_groups",
+            "span_below_one_second",
+            "unresolved_identity_or_competition",
+            "missing_raw_speed"
+          ],
+          "state_uid": 81,
+          "raw_state_id": "track-00000154",
+          "original_dense_or_sparse": "dense_object",
+          "measured_raw_speed_mps": null
+        },
+        "legacy_motion_state": "unknown",
+        "verified_motion_state": "unknown"
+      }
+    },
+    "sparse-00000019": {
+      "binding": {
+        "uid": 69,
+        "original": "car",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:6",
+        "hit": false,
+        "history": [
+          "scene-0394:5:CAM_FRONT:1535731281.162404:5",
+          "scene-0394:6:CAM_FRONT:1535731281.662404:6"
+        ],
+        "votes": {
+          "car": 2
+        }
+      },
+      "observation": {
+        "key": "scene-0394:6:CAM_FRONT:1535731281.662404:6",
+        "scene": "scene-0394",
+        "frame": 6,
+        "camera": "CAM_FRONT",
+        "time": 1535731281.662404,
+        "token": "977577ab978445f69be9e5e81e86720b",
+        "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+        "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+        "det": 6,
+        "box": [
+          1050.7532958984375,
+          471.1976013183594,
+          1116.719482421875,
+          532.6941528320312
+        ],
+        "roi": [
+          1030,
+          451,
+          1136,
+          552
+        ],
+        "area": 4056.6929876990616,
+        "short": 61.496551513671875,
+        "confidence": 0.24204744398593903,
+        "label": "car"
+      },
+      "history": [
+        {
+          "key": "scene-0394:5:CAM_FRONT:1535731281.162404:5",
+          "scene": "scene-0394",
+          "frame": 5,
+          "camera": "CAM_FRONT",
+          "time": 1535731281.162404,
+          "token": "2d05abe9e0204a52b1a133cd45395d06",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281162404.jpg",
+          "sha256": "fcda4a496946ebfdb9387fc09e2f09876d86db6ffd788bd1178388f6d5f435ca",
+          "det": 5,
+          "box": [
+            1038.256591796875,
+            469.8606262207031,
+            1090.57470703125,
+            524.599609375
+          ],
+          "roi": [
+            1018,
+            449,
+            1110,
+            544
+          ],
+          "area": 2863.840428479016,
+          "short": 52.318115234375,
+          "confidence": 0.3101179003715515,
+          "label": "car"
+        },
+        {
+          "key": "scene-0394:6:CAM_FRONT:1535731281.662404:6",
+          "scene": "scene-0394",
+          "frame": 6,
+          "camera": "CAM_FRONT",
+          "time": 1535731281.662404,
+          "token": "977577ab978445f69be9e5e81e86720b",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+          "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+          "det": 6,
+          "box": [
+            1050.7532958984375,
+            471.1976013183594,
+            1116.719482421875,
+            532.6941528320312
+          ],
+          "roi": [
+            1030,
+            451,
+            1136,
+            552
+          ],
+          "area": 4056.6929876990616,
+          "short": 61.496551513671875,
+          "confidence": 0.24204744398593903,
+          "label": "car"
+        }
+      ],
+      "review": {
+        "suggestion": "car",
+        "color": "black",
+        "body": "van",
+        "adopted": "car",
+        "reason": "agree",
+        "usable_color": "black",
+        "usable_body": "van",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:6",
+        "time": 1535731281.662404,
+        "original": "car",
+        "votes": {
+          "car": 2
+        },
+        "returned": 6
+      },
+      "raw": {
+        "class1": "{\"body_type\":\"unknown\",\"colors\":[\"unknown\"],\"confidence\":1.0,\"motion_state\":\"unknown\",\"object_tag\":\"car\",\"possible_tags\":[\"car\"],\"schema_version\":\"1.0.0\",\"summary\":\"car\"}",
+        "color2": "Black",
+        "body2": "van"
+      },
+      "geometry": {
+        "original_index": 51,
+        "center_world_m": [
+          487.74537333866266,
+          1008.6791750039876,
+          0.7155018194239036
+        ],
+        "measurement": {
+          "source": "current_projected_lidar",
+          "current_points": 2,
+          "current_support_fraction": 0.4,
+          "raw_center_world_m": [
+            487.78102293014,
+            1008.7010844583726,
+            0.7677486748166752
+          ],
+          "observation_keys": [
+            "scene-0394:5:CAM_FRONT:1535731281.162404:5",
+            "scene-0394:6:CAM_FRONT:1535731281.662404:6"
+          ],
+          "independent_groups": 2,
+          "source_closed": true,
+          "unknown_reasons": [
+            "insufficient_independent_groups",
+            "span_below_one_second"
+          ],
+          "state_uid": 69,
+          "raw_state_id": "sparse-00000019",
+          "original_dense_or_sparse": "sparse_position",
+          "measured_raw_speed_mps": 0.2047299581239544
+        },
+        "legacy_motion_state": "unknown",
+        "verified_motion_state": "unknown"
+      }
+    },
+    "sparse-00000021": {
+      "binding": {
+        "uid": 71,
+        "original": "car",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:4",
+        "hit": false,
+        "history": [
+          "scene-0394:5:CAM_FRONT:1535731281.162404:7",
+          "scene-0394:6:CAM_FRONT:1535731281.662404:4"
+        ],
+        "votes": {
+          "car": 2
+        }
+      },
+      "observation": {
+        "key": "scene-0394:6:CAM_FRONT:1535731281.662404:4",
+        "scene": "scene-0394",
+        "frame": 6,
+        "camera": "CAM_FRONT",
+        "time": 1535731281.662404,
+        "token": "977577ab978445f69be9e5e81e86720b",
+        "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+        "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+        "det": 4,
+        "box": [
+          410.8317565917969,
+          496.5527648925781,
+          486.7892761230469,
+          558.0399169921875
+        ],
+        "roi": [
+          390,
+          476,
+          506,
+          578
+        ],
+        "area": 4670.411556527019,
+        "short": 61.487152099609375,
+        "confidence": 0.29087895154953003,
+        "label": "car"
+      },
+      "history": [
+        {
+          "key": "scene-0394:5:CAM_FRONT:1535731281.162404:7",
+          "scene": "scene-0394",
+          "frame": 5,
+          "camera": "CAM_FRONT",
+          "time": 1535731281.162404,
+          "token": "2d05abe9e0204a52b1a133cd45395d06",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281162404.jpg",
+          "sha256": "fcda4a496946ebfdb9387fc09e2f09876d86db6ffd788bd1178388f6d5f435ca",
+          "det": 7,
+          "box": [
+            477.13458251953125,
+            489.24102783203125,
+            538.5025634765625,
+            543.7338256835938
+          ],
+          "roi": [
+            457,
+            469,
+            558,
+            563
+          ],
+          "area": 3344.112980850041,
+          "short": 54.4927978515625,
+          "confidence": 0.16999094188213348,
+          "label": "car"
+        },
+        {
+          "key": "scene-0394:6:CAM_FRONT:1535731281.662404:4",
+          "scene": "scene-0394",
+          "frame": 6,
+          "camera": "CAM_FRONT",
+          "time": 1535731281.662404,
+          "token": "977577ab978445f69be9e5e81e86720b",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731281662404.jpg",
+          "sha256": "007a1d67ad538021445c8086bf0cc4658810767cd96b3d936b6414e373e0f049",
+          "det": 4,
+          "box": [
+            410.8317565917969,
+            496.5527648925781,
+            486.7892761230469,
+            558.0399169921875
+          ],
+          "roi": [
+            390,
+            476,
+            506,
+            578
+          ],
+          "area": 4670.411556527019,
+          "short": 61.487152099609375,
+          "confidence": 0.29087895154953003,
+          "label": "car"
+        }
+      ],
+      "review": {
+        "suggestion": "car",
+        "color": "black",
+        "body": "sedan",
+        "adopted": "car",
+        "reason": "agree",
+        "usable_color": "black",
+        "usable_body": "sedan",
+        "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:4",
+        "time": 1535731281.662404,
+        "original": "car",
+        "votes": {
+          "car": 2
+        },
+        "returned": 6
+      },
+      "raw": {
+        "class1": "{\"body_type\":\"unknown\",\"colors\":[\"unknown\"],\"confidence\":1.0,\"motion_state\":\"unknown\",\"object_tag\":\"car\",\"possible_tags\":[\"car\"],\"schema_version\":\"1.0.0\",\"summary\":\"car\"}",
+        "color2": "black",
+        "body2": "Sedan"
+      },
+      "geometry": {
+        "original_index": 52,
+        "center_world_m": [
+          470.6889663829002,
+          1008.5957508922065,
+          0.4207185205781107
+        ],
+        "measurement": {
+          "source": "current_projected_lidar",
+          "current_points": 1,
+          "current_support_fraction": 1.0,
+          "raw_center_world_m": [
+            470.21024547470597,
+            1007.8360050215716,
+            0.5609573440128961
+          ],
+          "observation_keys": [
+            "scene-0394:5:CAM_FRONT:1535731281.162404:7",
+            "scene-0394:6:CAM_FRONT:1535731281.662404:4"
+          ],
+          "independent_groups": 2,
+          "source_closed": true,
+          "unknown_reasons": [
+            "insufficient_independent_groups",
+            "span_below_one_second"
+          ],
+          "state_uid": 71,
+          "raw_state_id": "sparse-00000021",
+          "original_dense_or_sparse": "sparse_position",
+          "measured_raw_speed_mps": 4.961675983645106
+        },
+        "legacy_motion_state": "unknown",
+        "verified_motion_state": "unknown"
+      }
+    }
+  },
+  "queries": [],
+  "plans": [
+    {
+      "task_id": "reference:scene-0394-main-06",
+      "scene": "scene-0394",
+      "frame_idx": 6,
+      "status": "NO_SEMANTIC_CANDIDATES",
+      "selected_node_id": null,
+      "selected_prediction_index": null,
+      "selected": null,
+      "semantic_candidates": [],
+      "planning_attempts": [],
+      "predicted_rows": [],
+      "actual_execution": false,
+      "actual_arrival_credit": false,
+      "gt_in_inference": false,
+      "qwen_used": true,
+      "output_mode": "timed_trajectory",
+      "map_sha256": "fc33712481efd763be39ce7edca0ec924d2d1fe20e1c89d52e21bf43d86e6b59",
+      "duration_s": 0.0008525689991074614,
+      "visual_trace": [
+        {
+          "id": "track-00000058",
+          "category": "car",
+          "color": "unknown",
+          "evidence": null,
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "track-00000104",
+          "category": "car",
+          "color": "unknown",
+          "evidence": null,
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "track-00000109",
+          "category": "truck",
+          "color": "unknown",
+          "evidence": null,
+          "reason": "class_distance_or_relation"
+        },
+        {
+          "id": "track-00000134",
+          "category": "car",
+          "color": "unknown",
+          "evidence": null,
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "track-00000150",
+          "category": "car",
+          "color": "unknown",
+          "evidence": null,
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "sparse-00000001",
+          "category": "car",
+          "color": "unknown",
+          "evidence": null,
+          "reason": "motion_not_verified_static"
+        }
+      ],
+      "frame": "scene-0394:6",
+      "arm": 0,
+      "extra_id": null,
+      "text": "将车辆驶向观察范围内静止小汽车旁的合法区域",
+      "correct_target": false,
+      "terminal_2_to_8_m": false,
+      "control_valid": false,
+      "body_clear": false,
+      "correct_clear_near_route": false,
+      "assigned_identity": null,
+      "first_candidate": null,
+      "first_correct": false,
+      "covered": false,
+      "model_intent": {
+        "动作": "接近静止目标",
+        "参照": "无",
+        "方位": "无",
+        "目标": "小汽车"
+      }
+    },
+    {
+      "task_id": "reference:scene-0394-main-06",
+      "scene": "scene-0394",
+      "frame_idx": 6,
+      "status": "NO_VERIFIED_PREDICTED_ROUTE",
+      "selected_node_id": null,
+      "selected_prediction_index": null,
+      "selected": null,
+      "semantic_candidates": [
+        {
+          "prediction_index": 2,
+          "node_id": "track-00000109",
+          "semantic_rank": 1,
+          "semantic_score": 0.8293115905815003
+        }
+      ],
+      "planning_attempts": [
+        {
+          "node_id": "track-00000109",
+          "proposal": {
+            "goal_xy": [
+              479.50653320622945,
+              1005.7582675959995
+            ],
+            "goal_yaw": 1.0474132524072246,
+            "lane_tokens": [
+              "b997cdb3-406b-48f6-b85c-084928f3ea77"
+            ],
+            "map_length_m": 29.947855347367362,
+            "distance_to_predicted_target_m": 7.819678205952641
+          },
+          "failure": "MAP_GEOMETRY_UNCERTIFIABLE",
+          "detail": "中心线含退化线段，不能静默修改冻结拓扑"
+        },
+        {
+          "node_id": "track-00000109",
+          "proposal": {
+            "goal_xy": [
+              481.00336650465977,
+              1008.3521508770626
+            ],
+            "goal_yaw": 1.0474132524072246,
+            "lane_tokens": [
+              "b997cdb3-406b-48f6-b85c-084928f3ea77"
+            ],
+            "map_length_m": 32.94264088210409,
+            "distance_to_predicted_target_m": 5.957349450746335
+          },
+          "failure": "MAP_GEOMETRY_UNCERTIFIABLE",
+          "detail": "中心线含退化线段，不能静默修改冻结拓扑"
+        }
+      ],
+      "predicted_rows": [],
+      "actual_execution": false,
+      "actual_arrival_credit": false,
+      "gt_in_inference": false,
+      "qwen_used": true,
+      "output_mode": "timed_trajectory",
+      "map_sha256": "fc33712481efd763be39ce7edca0ec924d2d1fe20e1c89d52e21bf43d86e6b59",
+      "duration_s": 0.016465208998852177,
+      "visual_trace": [
+        {
+          "id": "track-00000058",
+          "category": "car",
+          "color": "unknown",
+          "evidence": "scene-0394:2:CAM_FRONT:1535731279.762404:4",
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "track-00000104",
+          "category": "car",
+          "color": "unknown",
+          "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:0",
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "track-00000109",
+          "category": "car",
+          "color": "unknown",
+          "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:7",
+          "reason": "eligible"
+        },
+        {
+          "id": "track-00000134",
+          "category": "car",
+          "color": "unknown",
+          "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:1",
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "track-00000150",
+          "category": "car",
+          "color": "unknown",
+          "evidence": "scene-0394:6:CAM_FRONT_RIGHT:1535731281.670482:2",
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "sparse-00000001",
+          "category": "car",
+          "color": "unknown",
+          "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:2",
+          "reason": "motion_not_verified_static"
+        }
+      ],
+      "frame": "scene-0394:6",
+      "arm": 1,
+      "extra_id": null,
+      "text": "将车辆驶向观察范围内静止小汽车旁的合法区域",
+      "correct_target": false,
+      "terminal_2_to_8_m": false,
+      "control_valid": false,
+      "body_clear": false,
+      "correct_clear_near_route": false,
+      "assigned_identity": null,
+      "first_candidate": "track-00000109",
+      "first_correct": true,
+      "covered": true,
+      "model_intent": {
+        "动作": "接近静止目标",
+        "参照": "无",
+        "方位": "无",
+        "目标": "小汽车"
+      }
+    },
+    {
+      "task_id": "reference:scene-0394-main-06",
+      "scene": "scene-0394",
+      "frame_idx": 6,
+      "status": "NO_VERIFIED_PREDICTED_ROUTE",
+      "selected_node_id": null,
+      "selected_prediction_index": null,
+      "selected": null,
+      "semantic_candidates": [
+        {
+          "prediction_index": 2,
+          "node_id": "track-00000109",
+          "semantic_rank": 1,
+          "semantic_score": 0.8293115905815003
+        }
+      ],
+      "planning_attempts": [
+        {
+          "node_id": "track-00000109",
+          "proposal": {
+            "goal_xy": [
+              479.50653320622945,
+              1005.7582675959995
+            ],
+            "goal_yaw": 1.0474132524072246,
+            "lane_tokens": [
+              "b997cdb3-406b-48f6-b85c-084928f3ea77"
+            ],
+            "map_length_m": 29.947855347367362,
+            "distance_to_predicted_target_m": 7.819678205952641
+          },
+          "failure": "MAP_GEOMETRY_UNCERTIFIABLE",
+          "detail": "中心线含退化线段，不能静默修改冻结拓扑"
+        },
+        {
+          "node_id": "track-00000109",
+          "proposal": {
+            "goal_xy": [
+              481.00336650465977,
+              1008.3521508770626
+            ],
+            "goal_yaw": 1.0474132524072246,
+            "lane_tokens": [
+              "b997cdb3-406b-48f6-b85c-084928f3ea77"
+            ],
+            "map_length_m": 32.94264088210409,
+            "distance_to_predicted_target_m": 5.957349450746335
+          },
+          "failure": "MAP_GEOMETRY_UNCERTIFIABLE",
+          "detail": "中心线含退化线段，不能静默修改冻结拓扑"
+        }
+      ],
+      "predicted_rows": [],
+      "actual_execution": false,
+      "actual_arrival_credit": false,
+      "gt_in_inference": false,
+      "qwen_used": true,
+      "output_mode": "timed_trajectory",
+      "map_sha256": "fc33712481efd763be39ce7edca0ec924d2d1fe20e1c89d52e21bf43d86e6b59",
+      "duration_s": 0.016587244001129875,
+      "visual_trace": [
+        {
+          "id": "track-00000058",
+          "category": "car",
+          "color": "black",
+          "evidence": "scene-0394:2:CAM_FRONT:1535731279.762404:4",
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "track-00000104",
+          "category": "car",
+          "color": "unknown",
+          "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:0",
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "track-00000109",
+          "category": "car",
+          "color": "yellow",
+          "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:7",
+          "reason": "eligible"
+        },
+        {
+          "id": "track-00000134",
+          "category": "car",
+          "color": "black",
+          "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:1",
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "track-00000150",
+          "category": "car",
+          "color": "gray",
+          "evidence": "scene-0394:6:CAM_FRONT_RIGHT:1535731281.670482:2",
+          "reason": "motion_not_verified_static"
+        },
+        {
+          "id": "sparse-00000001",
+          "category": "car",
+          "color": "black",
+          "evidence": "scene-0394:6:CAM_FRONT:1535731281.662404:2",
+          "reason": "motion_not_verified_static"
+        }
+      ],
+      "frame": "scene-0394:6",
+      "arm": 2,
+      "extra_id": null,
+      "text": "将车辆驶向观察范围内静止小汽车旁的合法区域",
+      "correct_target": false,
+      "terminal_2_to_8_m": false,
+      "control_valid": false,
+      "body_clear": false,
+      "correct_clear_near_route": false,
+      "assigned_identity": null,
+      "first_candidate": "track-00000109",
+      "first_correct": true,
+      "covered": true,
+      "model_intent": {
+        "动作": "接近静止目标",
+        "参照": "无",
+        "方位": "无",
+        "目标": "小汽车"
+      }
+    }
+  ],
+  "arms": [
+    "多帧类别",
+    "类别复核",
+    "类别复核与外观筛选"
+  ],
+  "trace_columns": [
+    "节点",
+    "类别",
+    "普通检索",
+    "静止确认",
+    "观测键"
+  ]
+}

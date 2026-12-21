@@ -1,0 +1,68 @@
+{
+  "pipeline": {
+    "path": "/home/lzc/lzc/paper/修订稿_v12/figures/Figure3-1_公开录制数据研究流程.png",
+    "source": "本论文第3章方法定义",
+    "export": "350 dpi PNG + vector PDF",
+    "filename": "Figure3-1_公开录制数据研究流程",
+    "generator": "scripts/build_evidence_figures.py",
+    "backend": "Python matplotlib"
+  },
+  "case": {
+    "path": "/home/lzc/lzc/paper/修订稿_v12/figures/图3.1_nuScenes前视目标定位.png",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0004/frames.jsonl.gz",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/scene-0004.jsonl.gz",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0004/source_members.json",
+      "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive01/samples/CAM_FRONT/n015-2018-07-18-11-18-34+0800__CAM_FRONT__1531884000762460.jpg"
+    ],
+    "scene": "scene-0004",
+    "frame_idx": 30,
+    "sample_token": "015a6df7ed1846f9983d0a40005f2d8b",
+    "scope": "front",
+    "method": "S2_6",
+    "metrics": {
+      "predictions": 5,
+      "truth": 5,
+      "true_positive": 5,
+      "unmatched_predictions": 0,
+      "false_negative": 0,
+      "duplicate_nodes": 0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "center_error_m_mean": 0.1923921222872746,
+      "matches": [
+        {
+          "prediction_index": 0,
+          "truth_index": 4,
+          "distance_m": 0.14767070743606434
+        },
+        {
+          "prediction_index": 1,
+          "truth_index": 2,
+          "distance_m": 0.15420444763696353
+        },
+        {
+          "prediction_index": 2,
+          "truth_index": 1,
+          "distance_m": 0.36850293326625594
+        },
+        {
+          "prediction_index": 3,
+          "truth_index": 0,
+          "distance_m": 0.1809414042539369
+        },
+        {
+          "prediction_index": 4,
+          "truth_index": 3,
+          "distance_m": 0.11064111884315231
+        }
+      ]
+    },
+    "generator": "scripts/build_localization_case.py"
+  },
+  "relations_case": {
+    "path": "/home/lzc/lzc/paper/修订稿_v12/figures/八方向关系方法示意.png",
+    "source": "single8_method_figure_20261126/图题与复现.md",
+    "export": "350dpi PNG; PDF; SVG"
+  }
+}

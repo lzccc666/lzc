@@ -2,16 +2,25 @@
   "schema": "execution_handoff_v1",
   "created_utc": "2026-11-25T14:01:46.441800+00:00",
   "user_handoff_hold": {
-    "active": true,
+    "active": false,
     "automatic_expiry": false,
     "release_requires": "人类用户后续明确要求继续；不能由资源预算、源认证或原关系定义确认自动解除",
-    "reason": "先保存全部工作和进度并同步GitHub，准备另一台电脑接手"
+    "reason": "先保存全部工作和进度并同步GitHub，准备另一台电脑接手",
+    "released_utc": "2026-11-26T09:23:53.980215+00:00",
+    "released_by": "用户明确要求在本机继续完整实验"
   },
   "formal_experiment": {
     "run_id": "nuscenes_full_20261125_single8_main_v1",
-    "started": false,
+    "started": true,
     "full850_execution_validated": false,
-    "state": "user_handoff_hold"
+    "state": "local_selected99_registered_comparison_complete",
+    "execution_host": "local workstation",
+    "local_preflight_passed": true,
+    "authorized_scope_scenes": 99,
+    "authorized_scope_frames": 3943,
+    "scope_corrected_utc": "2026-11-26T11:32:28.465969+00:00",
+    "retired_local_run_id": "nuscenes_full_20261125_single8_main_local_v1",
+    "local_run_id": "nuscenes_selected99_single8_local_v1"
   },
   "relation_rule": {
     "contract": "single8_v1_source_relative_to_target",
@@ -23,10 +32,9 @@
   },
   "shared_sensor_data_in_git": false,
   "continuation_requires": [
-    "读取本文件及交接文档",
-    "用户明确继续",
-    "新单关系正式runtime/prepare/promotion/resume接线及CPU验证",
-    "全部10包真实成员认证与独立核验",
-    "真实资源预算门通过"
+    "沿用既有99场景清单、3943关键时刻及原历史身份",
+    "核对论文对照与消融的已完成证据和待补矩阵",
+    "只认证99场景所需传感器输入，分开记录原归档与官方公开镜像的取数证据",
+    "固定实验条件、预算及真实资源护栏"
   ]
 }

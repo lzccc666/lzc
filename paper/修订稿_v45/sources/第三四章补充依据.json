@@ -1,0 +1,177 @@
+{
+  "新增表格": [
+    "表3.2",
+    "表3.3",
+    "表4.2",
+    "表4.3",
+    "表4.4"
+  ],
+  "关系计数": {
+    "TP": 30195,
+    "all_pred": 226672,
+    "resolved_pred": 38109,
+    "unresolved_pred": 188563,
+    "all_truth": 64700,
+    "conditional_truth": 37269,
+    "full_FP": 196477,
+    "full_FN": 34505,
+    "missing_endpoint_FN": 27431,
+    "covered_endpoint_FN": 7074,
+    "corresponding_endpoint_pairs": 36020,
+    "direction_correct_on_corresponding_pairs": 30195
+  },
+  "整图F1、条件F1、共有对象对方向正确率（%）": [
+    20.73,
+    80.12,
+    83.83
+  ],
+  "帧内关系": {
+    "valid_nodes": 65,
+    "invalid_nodes": 0,
+    "candidate_pairs": 2080,
+    "coincident_pairs": 0,
+    "outside_distance_pairs": 1618,
+    "stored_edges": 462,
+    "one_edge_per_unordered_pair": true
+  },
+  "任务分组": {
+    "legacy1115": 744,
+    "unified1200": 1200
+  },
+  "检索状态": {
+    "NO_VISIBLE_CATEGORY_TARGET": 854,
+    "NO_REFERENCE_CANDIDATE": 376,
+    "OBJECT_RETRIEVAL_PROPOSAL": 638,
+    "NEED_REFERENCE_CLARIFICATION": 76
+  },
+  "行人距离序列": [
+    [
+      {
+        "original_index": 11,
+        "distance_m": 23.034721425648964,
+        "relation_witnesses": []
+      },
+      {
+        "original_index": 15,
+        "distance_m": 32.18531353194851,
+        "relation_witnesses": []
+      },
+      {
+        "original_index": 12,
+        "distance_m": 32.60496782832274,
+        "relation_witnesses": []
+      },
+      {
+        "original_index": 17,
+        "distance_m": 38.669839562322785,
+        "relation_witnesses": []
+      },
+      {
+        "original_index": 16,
+        "distance_m": 39.48044004229536,
+        "relation_witnesses": []
+      },
+      {
+        "original_index": 13,
+        "distance_m": 42.2918976836812,
+        "relation_witnesses": []
+      },
+      {
+        "original_index": 14,
+        "distance_m": 49.488006216982185,
+        "relation_witnesses": []
+      }
+    ],
+    [
+      {
+        "original_index": 17,
+        "distance_m": 38.669839562322785,
+        "relation_witnesses": []
+      }
+    ]
+  ],
+  "轨迹长度与终点到框距离（m）": [
+    15.049999985284423,
+    7.99286514464551
+  ],
+  "直行": {
+    "passed": true,
+    "reason": null,
+    "audited_intervals": 564,
+    "trajectory_length_m": 27.70000000000013,
+    "duration_s": 28.20000000000013,
+    "position_error_m": 0.5715649273857216,
+    "yaw_error_deg": 0.00013766452449251592,
+    "traveled_distance_pass": true
+  },
+  "右转": {
+    "passed": true,
+    "reason": null,
+    "audited_intervals": 632,
+    "trajectory_length_m": 31.10000000000018,
+    "duration_s": 31.60000000000018,
+    "position_error_m": 0.6479155984361843,
+    "yaw_error_deg": 0.6408898675137082,
+    "traveled_distance_pass": true
+  },
+  "跟车净距（m）": [
+    16.207583171730487,
+    16.383426580852458,
+    16.559277294985687,
+    16.735143009879955,
+    16.911026439496556,
+    17.08689702006033,
+    17.25880154963963,
+    17.43070833555549,
+    17.602612312798932,
+    17.774509973061026,
+    17.94662374192393,
+    18.146947133226682,
+    18.34726182925578,
+    18.547568711115673,
+    18.7478689798098,
+    18.948169062911813,
+    19.14983562338315,
+    19.351516357151883,
+    19.55323594840274,
+    19.75495187731569,
+    19.957058042312166,
+    20.19492541756449,
+    20.432806961355453,
+    20.670658868766413,
+    20.908503536931086,
+    21.14616436636052,
+    21.35554567233609,
+    21.56488209897039,
+    21.774188722277454,
+    21.984870199950084,
+    22.196863194391234
+  ],
+  "行人附近停车": {
+    "passed": true,
+    "distance_body_to_person_m": 1.724358321112844,
+    "distance_body_to_nearest_road_boundary_m": 0.5249871054496094,
+    "official_person_near_walkway": true
+  },
+  "来源SHA256": {
+    "/home/lzc/lzc/conceptgraph/completion/follow_independent_audit_20261211.py": "0a51ab122c700aa85c27eaa6fc02f9d185087b2a68736e33e3769b66b9e042b6",
+    "/home/lzc/lzc/conceptgraph/navigation/lane_instruction_replay_20261211.py": "d4e83d6c2c59574465af174b882aea2a471b5ab09b6f1648fbc4ef1769ece98e",
+    "/home/lzc/lzc/conceptgraph/navigation/navstage2_20261124.py": "9d27c2f2483bdd5b3400090477ba84346e9ece472c0ab587e455c9b469f4f6f5",
+    "/home/lzc/lzc/conceptgraph/navigation/parking_candidate_replay_20261211.py": "04c8c1bf3e749aafe8ed187ed079d8dfa906c6f1a89e90f1dce8030b3a6ecae8",
+    "/home/lzc/lzc/conceptgraph/navigation/vehicle_geometry.py": "ae93a8ae8e9af6d874eafad1d57e5b2e65f54f45b0c90ccbdcc32d79743a9378",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/navigation_review_portal_20261211_v2/evidence/scene-0009_f25_straight-natural__graph.json": "db8861a6414b16965524cecd9fd655edcac4f68294a2ba2d9ffb7f118049a78b",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/navigation_review_portal_20261211_v2/evidence/scene-0193_f4_follow-nearest-same-route-v2__graph.json": "9101cdea69ddd4aacf48f2284207a3f79e43e31faa20437aaf626cf8275aaed0",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/navigation_review_portal_20261211_v2/evidence/scene-0394_f30_turn_right__graph.json": "4b2ae8b6d768ba62b85f380e1456dac472b5c9f983810048d1f0c01a9cdceb11",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nu_task_selected99_20261126_confirmation_local_v1/scene-0019/method_predictions.jsonl": "4537b2064e5256fdb65604b9b38061aee5c03b00ba625db333c259aed390f214",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nu_task_selected99_20261126_retrieval_local_v1/scene-0019/method_predictions.jsonl": "2c55216611a4cc471b4f776558d66b0f7616d65b7434e8e99faceffc168c943f",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0916/frames.jsonl.xz": "63f49fee040660efaa7e9ecb8691aae65b0f98e40cdff6922d1b86429f72a02c",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/parking_candidate_review_20261211_release_v1/between_vehicles_scene-0128_10.json": "f5213b7c8e9dd0e017b245b77bd0d84c550a2ad51b42eb0e6691f4e9fd0d25ba",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/parking_candidate_review_20261211_release_v1/pedestrian_curb_scene-0102_22.json": "758447ab2e31383ae7dca9b2974cb31cc185ba3aeb6688c0b55bc9638f77a970",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/structure_subset_development_navigation_20261209_v1/summary.json": "f54dc7031beb78b99c7c2819162946d50d41e3eaa2a6ec9328da5109cd4a2960",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_planning_20261208_v1/planning_by_task.jsonl.gz": "4ce40ca708c150b8e86674ae83e7a92daa620f9f3eac9e46b877bb3993aa4c35",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_selection_20261208_v1/selection_by_task.jsonl.gz": "b9c66e42282f375022b9b1b93c93d09b9b8ec2786f1daf8487495529f53cb01d",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/qwen_intent_graph_20261208_v3/model_intents.jsonl": "2c6076418ae1acaf6a0bfbad3c592266a2fcd7a77e48a68c51ae981e727dbbf1",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/qwen_navigation_scope_20261209_v1/summary.json": "0e83ed34afa5e246d23aa7f491cb72963f866cb416f069a9ec0d2c9377cda459",
+    "/home/lzc/lzc/paper/修订稿_v45/sources/第三章逐帧核验_v44.json": "d93ed51e5e48317714695bb1e2a6278eea2d79312145e63bfe260888f39c47f6"
+  }
+}

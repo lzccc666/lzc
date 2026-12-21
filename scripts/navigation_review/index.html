@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>导航案例审核</title>
+<style>
+:root{font:15px/1.55 system-ui,-apple-system,"Microsoft YaHei",sans-serif;color:#1b2939;background:#f1f4f7;--line:#d6dee6;--navy:#17364e;--muted:#546773;--blue:#0e6499;--orange:#a94e1d}
+*{box-sizing:border-box}body{margin:0}button,select,input,textarea{font:inherit}button,select,input,textarea{border:1px solid #bccad5;border-radius:.35rem;background:white;color:inherit;padding:.42rem .57rem}
+button,select{cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #267da7;outline-offset:2px}a{color:var(--blue);text-underline-offset:.17em}h1,h2,h3,p{margin:0}small,.muted{color:var(--muted)}
+.header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem max(1rem,calc((100vw - 1640px)/2));background:white;border-bottom:1px solid var(--line)}h1{font-size:1.46rem;color:var(--navy)}.header p{font-size:.85rem;color:var(--muted)}.actions{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}.actions button{font-size:.85rem}
+main{max-width:1640px;margin:auto;display:grid;grid-template-columns:minmax(250px,23%) minmax(0,1fr);gap:1rem;padding:1rem;align-items:start}
+aside,article{background:white;border:1px solid var(--line);border-radius:.45rem}aside{position:sticky;top:1rem}#filters{padding:.75rem;display:grid;gap:.5rem;border-bottom:1px solid var(--line)}#filters label{display:grid;gap:.14rem;font-size:.83rem;color:var(--muted)}
+#caseList{list-style:none;margin:0;padding:0;height:calc(100vh - 325px);min-height:260px;overflow:auto}.case{padding:.56rem .72rem;display:block;text-align:left;width:100%;border:0;border-radius:0;border-bottom:1px solid #eef2f4;background:white;font-size:.86rem}
+.case:hover{background:#f4f8fb}.case[aria-current=true]{background:#e5f2f9;box-shadow:inset 3px 0 0 #1376aa}.case small{display:block;font-size:.77rem}.case .tag{float:right;margin-left:.2rem}
+#detail{padding:1rem;min-height:450px}#caseHeading{font-size:1.31rem;line-height:1.3;color:var(--navy)}#meta{margin:.35rem 0 .75rem}
+.tag{border-radius:.25rem;padding:.12rem .34rem;font-weight:600;font-size:.73rem;white-space:nowrap}.tag.pending{background:#fff1d9;color:#7c4a07}.tag.automated,.tag.approved{background:#e4f2e9;color:#285941}.tag.returned{background:#f9e9e3;color:#8a3d22}
+nav{display:flex;gap:.75rem;font-size:.87rem;flex-wrap:wrap;margin:.5rem 0}.review{display:grid;grid-template-columns:minmax(9rem,.23fr) minmax(12rem,1fr);gap:.65rem;align-items:center;padding:.7rem;background:#f6f8fb;border:1px solid var(--line);margin:.65rem 0}
+.review label{font-size:.86rem;display:grid;gap:.1rem;align-self:start}.review textarea{resize:vertical;min-height:2.35rem}.review p{grid-column:1/-1;font-size:.8rem;color:var(--muted)}.msg{min-height:1.15rem;font-size:.82rem;color:var(--muted)}
+.visuals{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.75rem;margin-top:.65rem}.visuals h3{font-size:.95rem;color:var(--navy)}.visuals section{min-width:0}
+.diagram{display:block;width:100%;height:auto;border:1px solid #dce5ed;border-radius:.3rem;background:#fcfdfe}
+.legend{display:flex;flex-wrap:wrap;gap:.62rem;font-size:.74rem;color:var(--muted);margin:.45rem 0}.legend i{width:1.1rem;height:.13rem;vertical-align:middle;display:inline-block;margin-right:.2rem}
+#imageSection,#figures{border-top:1px solid var(--line);margin-top:.7rem;padding-top:.52rem}#imageSection h3,#figures h3{font-size:.94rem}
+#cameras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin-top:.3rem}figure{margin:0}figure img{width:100%;display:block;background:#e8edf2}figcaption{font-size:.75rem;color:var(--muted)}
+@media(max-width:850px){main{display:flex;flex-direction:column}aside{position:static;width:100%}#caseList{height:11rem}#detail{width:100%}.header{align-items:flex-start;flex-direction:column}.visuals{grid-template-columns:1fr}#cameras{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{aside,.header .actions,nav,.review{display:none}main{display:block}article{border:none}}
+</style>
+<script src="manifest.js" defer></script>
+<script src="review.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <div><h1>导航案例审核</h1><p id="summary"></p></div>
+  <div class="actions">
+    <button id="import" type="button">导入历史审核 CSV</button><input id="importFile" type="file" accept=".csv,text/csv" hidden>
+    <button id="export" type="button">导出审核记录 CSV</button>
+  </div>
+</header>
+<main>
+  <aside aria-label="案例列表">
+    <div id="filters">
+      <label>导航任务<select id="action"><option value="">全部任务</option></select></label>
+      <label>审核状态<select id="stateFilter"><option value="">全部状态</option><option value="pending">待人工审核</option><option value="approved">通过</option><option value="returned">退回</option></select></label>
+      <label>指令 / 场景 / 帧<input id="query" type="search" placeholder="scene-0012"></label>
+      <small id="shown"></small>
+    </div>
+    <ul id="caseList"></ul>
+  </aside>
+  <article id="detail" aria-label="案例详情">
+    <h2 id="caseHeading"></h2>
+    <p id="meta" class="muted"></p>
+    <nav id="evidence"></nav>
+    <div class="review">
+      <label>审核结论<select id="reviewStatus"><option value="pending">待人工审核</option><option value="approved">通过</option><option value="returned">退回</option></select></label>
+      <label>备注<textarea id="notes" rows="2" placeholder="可记录路缘位置、车位证据或需要调整之处"></textarea></label>
+      <p id="saveMessage" aria-live="polite">审核保存在本浏览器，可导出 CSV 备份。</p>
+    </div>
+    <div class="visuals">
+      <section><h3>同帧场景图 <small id="nodeCount"></small></h3><svg class="diagram" id="overview" role="img" aria-label="当帧观测节点和规划轨迹"></svg></section>
+      <section><h3>局部规划与自车历史</h3><svg class="diagram" id="local" role="img" aria-label="局部场景、自车历史和规划"></svg></section>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div id="imageSection"><h3>同帧六相机图像</h3><div id="cameras"></div></div>
+  </article>
+</main>
+</body>
+</html>

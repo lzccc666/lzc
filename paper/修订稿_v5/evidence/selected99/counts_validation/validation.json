@@ -1,0 +1,19 @@
+{
+  "source": "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/summary.json",
+  "sha256": "5249b3c712ca2257016e8e134adddf27ec13e24b8f630ba23dec6b026ea8b703",
+  "rows": 720,
+  "methods": [
+    "R1",
+    "S2_1",
+    "S2_3",
+    "S2_6",
+    "original_fusion",
+    "single_frame"
+  ],
+  "scopes": [
+    "front",
+    "front3",
+    "union6"
+  ],
+  "status": "counts_validated; full-frame and sharedscan certification still required"
+}

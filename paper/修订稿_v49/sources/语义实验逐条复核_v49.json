@@ -1,0 +1,2053 @@
+{
+  "experiments": {
+    "candidate_selection": {
+      "null": 66,
+      "insufficient_evidence": 11,
+      "stale_information": 11,
+      "conflicting_information": 11
+    },
+    "map_conditions": {
+      "drivable_area": {
+        "queries": 143,
+        "route_generated": 108,
+        "route_generated_rate": 0.7552447552447552,
+        "full_lane_legal": 25,
+        "full_lane_legal_among_routes": 0.23148148148148148,
+        "full_road_legal": 25,
+        "static_rectangle_legal": 0
+      },
+      "free_space": {
+        "queries": 143,
+        "route_generated": 136,
+        "route_generated_rate": 0.951048951048951,
+        "full_lane_legal": 25,
+        "full_lane_legal_among_routes": 0.18382352941176472,
+        "full_road_legal": 14,
+        "static_rectangle_legal": 0
+      },
+      "lane_area": {
+        "queries": 143,
+        "route_generated": 117,
+        "route_generated_rate": 0.8181818181818182,
+        "full_lane_legal": 32,
+        "full_lane_legal_among_routes": 0.27350427350427353,
+        "full_road_legal": 23,
+        "static_rectangle_legal": 0
+      },
+      "lane_connection": {
+        "queries": 143,
+        "route_generated": 79,
+        "route_generated_rate": 0.5524475524475524,
+        "full_lane_legal": 51,
+        "full_lane_legal_among_routes": 0.6455696202531646,
+        "full_road_legal": 30,
+        "static_rectangle_legal": 0
+      },
+      "lane_direction": {
+        "queries": 143,
+        "route_generated": 78,
+        "route_generated_rate": 0.5454545454545454,
+        "full_lane_legal": 30,
+        "full_lane_legal_among_routes": 0.38461538461538464,
+        "full_road_legal": 21,
+        "static_rectangle_legal": 0
+      },
+      "lane_direction_connection": {
+        "queries": 143,
+        "route_generated": 60,
+        "route_generated_rate": 0.4195804195804196,
+        "full_lane_legal": 57,
+        "full_lane_legal_among_routes": 0.95,
+        "full_road_legal": 30,
+        "static_rectangle_legal": 0
+      }
+    },
+    "route_tasks": 67,
+    "route_Qwen_calls": 0,
+    "case": "reference:scene-0394-main-16"
+  },
+  "models": {
+    "base_fullschema": {
+      "scores": {
+        "candidate_rerank": 38,
+        "query_parse": 8,
+        "object_attributes": 122
+      },
+      "retained": 120,
+      "lost": 0,
+      "corrected": 2,
+      "still_wrong": 18
+    },
+    "old_adapter_fullschema": {
+      "scores": {
+        "candidate_rerank": 39,
+        "query_parse": 74,
+        "object_attributes": 120
+      },
+      "retained": 120,
+      "lost": 0,
+      "corrected": 0,
+      "still_wrong": 20
+    },
+    "new_adapter_seed17": {
+      "scores": {
+        "candidate_rerank": 57,
+        "query_parse": 150,
+        "object_attributes": 128
+      },
+      "retained": 120,
+      "lost": 0,
+      "corrected": 8,
+      "still_wrong": 12
+    },
+    "new_adapter_seed29": {
+      "scores": {
+        "candidate_rerank": 51,
+        "query_parse": 150,
+        "object_attributes": 129
+      },
+      "retained": 120,
+      "lost": 0,
+      "corrected": 9,
+      "still_wrong": 11
+    },
+    "new_adapter_seed43": {
+      "scores": {
+        "candidate_rerank": 51,
+        "query_parse": 150,
+        "object_attributes": 134
+      },
+      "retained": 120,
+      "lost": 0,
+      "corrected": 14,
+      "still_wrong": 6
+    }
+  },
+  "all_crops": {
+    "scene-0042-f000-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0042-f000-d001.png",
+      "sha256": "4a3b130061c7c18d52bde0b43cb0a23c3c8cce4f5396520329595ee78aaadecc",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0042-f004-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0042-f004-d000.png",
+      "sha256": "0539be163a9a15ca2abff0acf5137995950710149400a920caac7a027b2ceca6",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0042-f004-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0042-f004-d001.png",
+      "sha256": "f3a6a65d20375d838b93e95236494cba1de4809bc37ff582571b01dfa7283724",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0042-f012-d005": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0042-f012-d005.png",
+      "sha256": "96a05a6cbbd0092899bbae4f14bdd4ddbd279b37610c0c1a5981e631542791fe",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0042-f016-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0042-f016-d001.png",
+      "sha256": "6df7d4cd6de12e1aca4eaa5c72d62885b16d7b5c81733b50ede5c32c7a32806a",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0042-f020-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0042-f020-d001.png",
+      "sha256": "c33c83d73fae43e0ed6659d3e8d108c8a89c9e36ae7ff3a6ad0c979d08ab2ebe",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0042-f024-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0042-f024-d001.png",
+      "sha256": "955ef84c33121a6a4ec5fa958498e30d82e35cc882b0de05ef1ecbf5d7617bdd",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0042-f024-d002": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0042-f024-d002.png",
+      "sha256": "3d964a9b5d13c65a8e1735d804438ff92824fef083a4a0874d5b2febca064bdb",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0042-f024-d004": {
+      "detector": "bus",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0042-f024-d004.png",
+      "sha256": "e12b55453a8d418f25aa6191730f40be4cc408608e72cd1f3ffcc82c23ff7616",
+      "output": {
+        "base_fullschema": "bus",
+        "old_adapter_fullschema": "bus",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0042-f028-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0042-f028-d000.png",
+      "sha256": "5081d8599aa662f5c5b90e203aa9e4f130f66eb5f637704c6f4a71af46c1869f",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0092-f000-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f000-d001.png",
+      "sha256": "5692fc8f4193b1e714d8281d2c3e9a35867b591572c737459cf8dd02c3195558",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0092-f004-d003": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f004-d003.png",
+      "sha256": "5e4c024a5078ee9b80924c3164df3512bac97a001fdf9005746e596f3065b388",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0092-f008-d001": {
+      "detector": "truck",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f008-d001.png",
+      "sha256": "3bc7a9d1e39f896337351bb4a38ea63a049632be8570d2e8297a6734b68b7e50",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0092-f012-d001": {
+      "detector": "truck",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f012-d001.png",
+      "sha256": "d7dfb872e83061c175855be3e83245c50c01004f06375713fcfe00ee1f9b84aa",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0092-f016-d000": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f016-d000.png",
+      "sha256": "9ae6b60eb4c836292175203a163d787a0a77a5e1fc9bb81b7bc81949b126b54a",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0092-f016-d003": {
+      "detector": "car",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f016-d003.png",
+      "sha256": "a0092f70d9c51fa2557e2dd518953fe351335acfb30fc041527e0432a806214d",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0092-f016-d004": {
+      "detector": "car",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f016-d004.png",
+      "sha256": "da9ba2fe97749b69a1c735d46f0eb682fda2902cfb3a36f419bb061ba40a5486",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0092-f016-d007": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f016-d007.png",
+      "sha256": "f57d56b88bae19e879e9992ae2e26ec7cbbb3a84e67966bf8de29777799fa168",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0092-f020-d000": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f020-d000.png",
+      "sha256": "e10c413e5d6b0218f4d7a6a3d880fd82fce4f1805cf07453485f7063ec3841d8",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0092-f020-d001": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f020-d001.png",
+      "sha256": "a373c0e999d46f15d0ec2f1f302f46f72682127ff076fedf442d76b6c40ba32c",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0092-f020-d005": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f020-d005.png",
+      "sha256": "d8a3a7812f0eea29445657033b1ae12889921993b432fdaccc8e273549b8b39d",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0092-f020-d007": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f020-d007.png",
+      "sha256": "2619c830d46978395540bab6094049f2a7efba6da1f9bed896dac1d3d6fa58d8",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0092-f024-d002": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f024-d002.png",
+      "sha256": "a06e778c32378a24528d45ea004b7c1565fadf9e3606bc727a3ce545adf34054",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0092-f024-d003": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f024-d003.png",
+      "sha256": "87444bfb0766739e5848b3c4a3e1dde12ca0a789d9ed070a63a20fb99505b3aa",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0092-f024-d005": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0092-f024-d005.png",
+      "sha256": "d73573701ab65fee5761fab9a73608f0f181d18307047e029d6fb7f4343c1035",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0095-f000-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f000-d000.png",
+      "sha256": "46b6043d64e2085e6943a4f2ae78e9c4f8fc86ca44fd5180ae5f78dce2f17542",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f000-d001": {
+      "detector": "bus",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f000-d001.png",
+      "sha256": "7a424534981b1b36aad0b2affcb89d52fc4c5778b767feb3da694264c38242f8",
+      "output": {
+        "base_fullschema": "bus",
+        "old_adapter_fullschema": "bus",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0095-f000-d002": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f000-d002.png",
+      "sha256": "f3085042783814fe35a6210e9e2e04c0fd14c6d7c16548106d09ccd4f036589e",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0095-f000-d003": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f000-d003.png",
+      "sha256": "5eecfb1762e191de1109ac09f7afda6149bf35561b2c20f43aaefcad44830558",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f000-d010": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f000-d010.png",
+      "sha256": "2348a0495b25564bdaecf4507a2d1829823028fbbcd3934427437bbf06940dbb",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f000-d013": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f000-d013.png",
+      "sha256": "ddf3c41c653b036eb67ec317441918417c1cb74cd4853ebd3c2f9a446802399c",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f000-d015": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f000-d015.png",
+      "sha256": "40977560f1abc45d958ca9d559b9aae6245d237e7b3fa9998ac7eeadbd57debb",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f004-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f004-d000.png",
+      "sha256": "2532e59c7c4e58adbfd57eb4502972c6e7482afcd335521620323e468cf7ecc7",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f004-d002": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f004-d002.png",
+      "sha256": "171f6465ba12fff6aa50a2a52fc4c2585b628fb6ff10586c76b68df7d7d02249",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f004-d003": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f004-d003.png",
+      "sha256": "9d66cef96440c1f778c0cb15b3426090d88e6f456a7f6b83d608d04afc893b2e",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f004-d013": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f004-d013.png",
+      "sha256": "8d998ac8c89a05364679ad6c7fca1660085e7e0d05e963e01844ed2aa3106824",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f004-d022": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f004-d022.png",
+      "sha256": "b9a65f6e2d51ea500f1657563a7f359dd4cbeb2557a7804e2a8fe644391c8ebc",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0095-f004-d024": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f004-d024.png",
+      "sha256": "315617f613cf9b594a9c00712a7f0d9a1c80d9415ac49fa9005aa6c3e6f49d79",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0095-f008-d011": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f008-d011.png",
+      "sha256": "93928edeec7366ae7ee4f6b5a845b78ec9225899878f27867e2d425565b031d1",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f008-d013": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f008-d013.png",
+      "sha256": "8b001f1b347a868373d8825e330f39096a1a480a7dcc3b050150b45b097c7784",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0095-f008-d023": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f008-d023.png",
+      "sha256": "85136c14b1ff12b62ce9392608d7810dbe35ce89bdb220d9204498d46e6072a6",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0095-f016-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f016-d000.png",
+      "sha256": "924df8144b7446920bb85876986ce5eaa1967fbea64092ae5e63e1b6940e05ae",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f016-d002": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f016-d002.png",
+      "sha256": "7951980ee2e10000d4bf63ce77000fc1f3b176ace6a72c5ea4b532db7cc43f69",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f020-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f020-d000.png",
+      "sha256": "1e8750b3fe2065e98140581f23610e56040c73ab767bbb2cb9a0f4b979929efe",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f024-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f024-d000.png",
+      "sha256": "e1ef6e3477c9feafc6a153c6f113104ba25151b1da85cb9d642d6fc99068f821",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f024-d007": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f024-d007.png",
+      "sha256": "98556a38ea984f69f09a76821d47e5cdf292364b358ae627f268044a72ccb615",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f028-d005": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f028-d005.png",
+      "sha256": "0f9aaa00cae94d9c2aa1d6b9ecbf07656a3b3bc38d8dc62b916a71a4f5c1b08c",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f032-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f032-d000.png",
+      "sha256": "ad8d53ffdb591d073cf0e0146bcdb2cb96ae38d40a8274757bdf4f248dd9743a",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f036-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f036-d000.png",
+      "sha256": "28dfe2b22ee44fba34168742b01124ebe4fd5236a69b26422b5d3e4f69a1c307",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0095-f036-d006": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0095-f036-d006.png",
+      "sha256": "d5477c1a0532fed27d16197bc3ec3eb9c3680333d1e75cfb1ed03073b06b0642",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f000-d001": {
+      "detector": "truck",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f000-d001.png",
+      "sha256": "3b7c8569307c91feab25b23d6e619ed7655f379a41c4e49129e2f76b3c1fb0db",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f000-d003": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f000-d003.png",
+      "sha256": "033b8c5fd11bcce793cd243ad2df7d8eac199d038b020f98211ee4c7c504264f",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f000-d004": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f000-d004.png",
+      "sha256": "d8787d602cc83ad0584e38ae55c006601bdeb5823f80cc87e72d34a6a2ae1fe8",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f000-d007": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f000-d007.png",
+      "sha256": "db872a3f63ddad70d5b52d2452566baab1bfc659de00160d45bef64d7734d61a",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f000-d008": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f000-d008.png",
+      "sha256": "c9921beee08d33ef67ae1f35b86ea06baa5ddbdcee6a8da74b0ca204149775d2",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0098-f004-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f004-d001.png",
+      "sha256": "83abeb5ffa822d72b9f1a951782170f6827d8dfea2e6885bbab56a5cedbc9d4e",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f004-d003": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f004-d003.png",
+      "sha256": "a729ee7959620bef0b35086a34db5365a583886ad240dd5aea86c661e14ae1bf",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f008-d005": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f008-d005.png",
+      "sha256": "de2f9a9a04664707e37c3324bbe3ed80282212e2b48eabc38468c213a90c47c6",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f008-d008": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f008-d008.png",
+      "sha256": "67ed02381cd584ba5f08b7be24de277e94e2b43456c2882f389e1006dc20c223",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f008-d014": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f008-d014.png",
+      "sha256": "0fdd97ed77301ede23f22d83d5426ee6607546ef1f9dd337b4c260b7285cdd19",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f012-d006": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f012-d006.png",
+      "sha256": "82e2c6215856c8f3fea0bcd7e9fa00eab34d463c7fb957dc65c4f6f74ee256be",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f012-d014": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f012-d014.png",
+      "sha256": "9f5d05ff18b171d024decae0e1ee4119c6c7145b255dcf14207be6fc8a060332",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f016-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f016-d000.png",
+      "sha256": "9a4cb02c77655cfac7d613d21fae872e983f58a108ca395cc26e9c7b348be1f0",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f016-d001": {
+      "detector": "truck",
+      "reference": "bus",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f016-d001.png",
+      "sha256": "646baf28e4d42e198744494480b745b94e9b7088e85418e60d4cd77c8c4ba93f",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "bus",
+        "new_adapter_seed43": "bus"
+      }
+    },
+    "scene-0098-f016-d003": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f016-d003.png",
+      "sha256": "2870fd2c0e32f0d219c325260c4d950e9584b623a0e7e12eadb179ab6ab64288",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f016-d007": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f016-d007.png",
+      "sha256": "e47b9519c780496d2a053613ae7879d799dbfd6cf2f59c0cc6b59d50d1f2f3c9",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f016-d016": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f016-d016.png",
+      "sha256": "6c706b099f00fe0ebb355ecc59aef47c662c635f5aa6de069b47a70b3799916c",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0098-f020-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f020-d001.png",
+      "sha256": "8c3d0398101010fcce917566145c400048ccc9216edb5337e2e0e7e3badae27b",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f024-d007": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f024-d007.png",
+      "sha256": "f141d8bbf501dc6144b77753ac991b6721e397931a287b597517940ceb2e1a7f",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0098-f024-d015": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f024-d015.png",
+      "sha256": "d95fd54b719f3cc4a6501e3ac3f418025859d34fbe1f304f46f6255b8ada8efb",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0098-f028-d006": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f028-d006.png",
+      "sha256": "13f73cc1513cacd60ed9c8351023928e10e15e43c715792d7db6d4a1d68906c9",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f032-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f032-d000.png",
+      "sha256": "a755fd5d983dc9415b58aa6d0028c6f412a3a85842db153f45eba0220acbc8e3",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f032-d004": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f032-d004.png",
+      "sha256": "fda35ff0f3369f6a8b58adc741702359cc5bf6face8247b73fd1b37050e8e000",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f032-d007": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f032-d007.png",
+      "sha256": "b5d67e66819044f8e646340439791dad1d4c8ef6cee4f628ffd20f00b248c690",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f036-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f036-d001.png",
+      "sha256": "a1db522dd45bcbb336be61a76c02c3680fbb6416ae57c81c8371a409046b9812",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f036-d002": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f036-d002.png",
+      "sha256": "bbedec77648d7fa24704434abaab0984200e6d10cc10e309e86d9480057edc07",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0098-f036-d004": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0098-f036-d004.png",
+      "sha256": "e3ba810ef5fd1aa35b621e8337d1ad2787d685e293c3f769817c660c3217bc45",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f000-d000": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f000-d000.png",
+      "sha256": "e249787084d9acb642ed5d137fde45a39f2c4943ad8e834bd4f08b943de0357c",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0099-f000-d001": {
+      "detector": "truck",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f000-d001.png",
+      "sha256": "cac2f22ee7c436d86e9f635b16fa61e6a54da57d3775a08cf9045c0016d77c92",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f000-d002": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f000-d002.png",
+      "sha256": "54d0bcb58ad5e0afbc0815f9c21710f0fd115778c607ee17ca3c5d66764adc52",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f000-d003": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f000-d003.png",
+      "sha256": "f9fa41d7c13e1dcea6d721f8272fd8e68794e57e0e22c2c86f23d0830c6f4058",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f000-d007": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f000-d007.png",
+      "sha256": "c5fe2813f68d08df082a8ac63df99874574523a0f0a660bc4822f55fea29ef28",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f000-d010": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f000-d010.png",
+      "sha256": "b73a057c25df9605a756f9a882cd0195a4ecd2d2ae0b265fdb27e12b1f61c820",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f000-d013": {
+      "detector": "truck",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f000-d013.png",
+      "sha256": "897e21f47d0700e98e6e37b6b40360ddc6266b1b3ef148cdbd47f7515e786b31",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0099-f004-d000": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f004-d000.png",
+      "sha256": "61f25bf7a0065d3bd5a7bd395a33efa44f8e2b24787a70250f1c6830d6cd0d12",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0099-f004-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f004-d001.png",
+      "sha256": "bf6dc08f3862cffe620c0c11649d2c272732054ccf1f605f2f15682acba669dc",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f004-d002": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f004-d002.png",
+      "sha256": "e6d1566c1f4b388b4a5380628a686047eb930134e408d2adb331e117cf12eedc",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f004-d004": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f004-d004.png",
+      "sha256": "aa75e13c0fd2e28700f2fd9f7eac09b5811a0087a3681a247b9d51e3777912fb",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f004-d005": {
+      "detector": "truck",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f004-d005.png",
+      "sha256": "d0a1966625eff013a064ae69e6dfc27afad51a825d6c8a1f8ceecfa748363ab4",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f004-d006": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f004-d006.png",
+      "sha256": "6614b5dcacc60b65a03f66b027a7e17a4b55087d271d84960863ea775eb1a3e1",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f004-d011": {
+      "detector": "truck",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f004-d011.png",
+      "sha256": "54a228706b8c9007c46302ab256ec2948d547044586eff882bbec6e7a78026bc",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0099-f008-d004": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f008-d004.png",
+      "sha256": "4c9553c9e104918ee7038c768d20a3995c6185ebfe160929a71b64546b86c5a0",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f008-d005": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f008-d005.png",
+      "sha256": "81efb335e85b6bed47bbb13196ca1aeedf2a26cf45fbebc2c293891fad68fba8",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f008-d008": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f008-d008.png",
+      "sha256": "d908972a369d5393c05ef2f80e487c80772e89fd63783d35c1026e31f45de8c2",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f012-d002": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f012-d002.png",
+      "sha256": "d2bfd014cced54ae63085bca395fea41744e2bfc6eb0c908d05bec7364122383",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f012-d008": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f012-d008.png",
+      "sha256": "706d4a29cc76f68ad4095dbfe937ead76a21851415c0497f1365d5bf3c66d3e7",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f016-d003": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f016-d003.png",
+      "sha256": "537bdd09e8f890bda0715549291ce42d5324377e9c48532575cbf9bcbbf4005f",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f016-d004": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f016-d004.png",
+      "sha256": "f8f60f7fd6865009a64ac646be66bdbc3f48dd7f355b86cc0496edfce51134b7",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f016-d007": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f016-d007.png",
+      "sha256": "d8e26ed2df23d8c77a075e6de0246a2b090bf81429b2704aa92ee2b1e388a995",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f020-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f020-d001.png",
+      "sha256": "ea0fcb5ccb115b1345b648bacb3fdd3ca47017f2656a87555a7736b3983dc224",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f020-d005": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f020-d005.png",
+      "sha256": "a7c31db6d05b1c8cdab32c0170ec2c45a8e2b748b20fe76c4c9501f574b11928",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f020-d006": {
+      "detector": "car",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f020-d006.png",
+      "sha256": "5a507e89d444d1f4a8b777169329cbf534ffe14c636c02c627fc2112d7ea345f",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f020-d008": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f020-d008.png",
+      "sha256": "2ac36665b7dd30449e8de4719806e5cdc1d40e6857d57a79be740ea4fd667b3c",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f024-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f024-d000.png",
+      "sha256": "648ac3553cdc86a6eb1602ab5916ad2b718f1ab1e8925063722779ab40364ee7",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f024-d006": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f024-d006.png",
+      "sha256": "4f2b93963444adde3fc429373030775512a75e32f90fb9ed145de06ea2e42c11",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f024-d007": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f024-d007.png",
+      "sha256": "3a982e145be4b9dc16804bb4244987cb9ac2193914fe7083e5794e684c4f8285",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f024-d008": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f024-d008.png",
+      "sha256": "1e3801571e979a72039bc25b6245d2e545e67ee23d3d04ea11f247e9cd0a5b5e",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f024-d009": {
+      "detector": "truck",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f024-d009.png",
+      "sha256": "4412cc483d145df5c7091db1447f50a1c3e9d376cc24dd72d654f5e7217c37bc",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f024-d010": {
+      "detector": "bus",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f024-d010.png",
+      "sha256": "0ad7d939f6f6ab30c79d095a856a2534fc8e1eb1d373a59fb131290a462cf46f",
+      "output": {
+        "base_fullschema": "bus",
+        "old_adapter_fullschema": "bus",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f028-d000": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f028-d000.png",
+      "sha256": "a7275e2e9db0b8edd7e3f6e1159d2dd4311496b1ed52cc3087ab047ee048fe60",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0099-f028-d001": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f028-d001.png",
+      "sha256": "2bb02b347db2a586e834c7e3aa2cfd765f7924156f859f97d15dcf29036d48d3",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f028-d004": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f028-d004.png",
+      "sha256": "fec53a8f68eccdd048b96727f962b58677639fa4c2654d769d586af3e7f71a97",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f028-d010": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f028-d010.png",
+      "sha256": "1aa5142a3d523914f3117b876f108d1ae3c8166944d2bce6e4f3d9a994857ca6",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f028-d011": {
+      "detector": "car",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f028-d011.png",
+      "sha256": "cecaf706e2340736d26912a17181b43fde5f57709eb17a17eac2ddf99acdd675",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f032-d000": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f032-d000.png",
+      "sha256": "b498fbd6ffddb0e5cbfe2e94f3227ffe0e2e107204bfacb8bae906866e055d29",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0099-f032-d001": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f032-d001.png",
+      "sha256": "707953978757f292aaeeffa4c0f164ee5613ccd16b7fd0b9d6af9fa0f3a392a3",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0099-f032-d003": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f032-d003.png",
+      "sha256": "5246993f0df89633523bbf3a564f97a36b9c5cf70c4020703c84c3b90c83b01c",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0099-f032-d011": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f032-d011.png",
+      "sha256": "fb3328b26896545bbecbe245b2b3bd19011644ef12a4273ef47c9f8c43c48aad",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0099-f032-d013": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f032-d013.png",
+      "sha256": "ac4a304da01c579dccb4b5cb91a1b9659da75be992d0496392b209645e9e575e",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0099-f036-d000": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f036-d000.png",
+      "sha256": "ad3dfb74abd31260d32b3151dde07b4db676717cbb236bc99e05416e5705ee99",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0099-f036-d002": {
+      "detector": "truck",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f036-d002.png",
+      "sha256": "e0674bd585c92ee374d9952bcf0cae7bc3580b16ac37fedb98e5ca2400f5bc9a",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "truck",
+        "new_adapter_seed29": "truck",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0099-f036-d004": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f036-d004.png",
+      "sha256": "6fd4fee35f38baafe942a1a59ba63c6c0ded3b2c7a7c1d22443ded54e4455b31",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f036-d005": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f036-d005.png",
+      "sha256": "f50b2ee0b2c70787dcba00881ce39caaff9a6d036b9958d922a4434880101937",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f036-d006": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f036-d006.png",
+      "sha256": "eeb8134c01916ed984ac00f03510c2736929a7d7ee906dd573bae147c5efc5fb",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0099-f036-d010": {
+      "detector": "truck",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0099-f036-d010.png",
+      "sha256": "2301c988d04cc296d63332b7c6f4e55ac7d5921da5e515589debd906f5fb6831",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "truck",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0102-f000-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f000-d000.png",
+      "sha256": "86d6cdf566a24efba529f7a32b3b381be25730b54f60c4698f168cc02a1b086a",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0102-f000-d004": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f000-d004.png",
+      "sha256": "3863ea8205b76ca6e0f64b0141f58615ec08f3fe1f97ad5b0218f0ef184ecba2",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0102-f000-d005": {
+      "detector": "car",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f000-d005.png",
+      "sha256": "d52156146f01b563109e440805d7aa3bc20961d0caf88e73e3ba095bdeb64240",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0102-f000-d009": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f000-d009.png",
+      "sha256": "10b74b0d061fc1c6b00c858273a735b8d942b24a105427e99c036ce97e34da88",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0102-f004-d003": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f004-d003.png",
+      "sha256": "e8e173733f6887a4088c521c3d6263818dd4882a6db0e78576ef3d5b6d5a6b5a",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0102-f004-d005": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f004-d005.png",
+      "sha256": "519756f555da059d85549075730f3bbece1a52f26a2879efa6f9a6218ac82d74",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0102-f004-d006": {
+      "detector": "bicycle",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f004-d006.png",
+      "sha256": "449be7018b0d7d63ea73b67dcac5fd6d958c2eb3384a24c3428dfebf9161371a",
+      "output": {
+        "base_fullschema": "bicycle",
+        "old_adapter_fullschema": "bicycle",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0102-f004-d007": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f004-d007.png",
+      "sha256": "884d096ba451ad21ffd79cfe8c530edf224333b7506b8d4396f0df551e7cff09",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0102-f008-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f008-d000.png",
+      "sha256": "3644eef0abd7deb54c28206bb0f9bc0edcf167dc8fc15246002ac621fe2bb2bb",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0102-f008-d001": {
+      "detector": "car",
+      "reference": "truck",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f008-d001.png",
+      "sha256": "d45d876400fac33a47457865ee8dd06643f7d21384359b62a15dbf4d6a58d377",
+      "output": {
+        "base_fullschema": "truck",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "truck"
+      }
+    },
+    "scene-0102-f012-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f012-d000.png",
+      "sha256": "df715ccdf0f00186d016d230c20cc093633de9a1c3659b8c2f6a4abf177523ce",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0102-f020-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f020-d000.png",
+      "sha256": "e61027cfacb4997535713ca90b3d778d5bfa09f5cf8c30400a9f34328e966edd",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0102-f024-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f024-d000.png",
+      "sha256": "7abf84061b367077626daf8a27cdea48d390eb078809e597980f72ed9af94481",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    },
+    "scene-0102-f032-d004": {
+      "detector": "pedestrian",
+      "reference": "pedestrian",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f032-d004.png",
+      "sha256": "aaf5eb79f5b8c59538c3f46c4e45cf057982ac3e373c9b5827e48d7bb04e5839",
+      "output": {
+        "base_fullschema": "pedestrian",
+        "old_adapter_fullschema": "pedestrian",
+        "new_adapter_seed17": "pedestrian",
+        "new_adapter_seed29": "pedestrian",
+        "new_adapter_seed43": "pedestrian"
+      }
+    },
+    "scene-0102-f036-d000": {
+      "detector": "car",
+      "reference": "car",
+      "file": "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_001/crops/scene-0102-f036-d000.png",
+      "sha256": "cfe502c592e38112a82b6ba1db5c184bd188093771ab5ba724b44e0f42ba6810",
+      "output": {
+        "base_fullschema": "car",
+        "old_adapter_fullschema": "car",
+        "new_adapter_seed17": "car",
+        "new_adapter_seed29": "car",
+        "new_adapter_seed43": "car"
+      }
+    }
+  },
+  "frequency": {
+    "car": 97,
+    "pedestrian": 21,
+    "truck": 21,
+    "bus": 1
+  },
+  "figure": [
+    "scene-0102-f012-d000",
+    "scene-0095-f000-d001",
+    "scene-0098-f016-d001"
+  ],
+  "rules": {
+    "retrieval": {
+      "tasks": 1944,
+      "Qwen_calls": 0,
+      "unique_scenes": 25,
+      "task_sha256": "fdb3fb295d80a34482fa7fd23420e6cdc146f70e6561a032b0c5e2ebe67ac5ee"
+    },
+    "confirmation": {
+      "tasks": 1944,
+      "Qwen_calls": 0,
+      "unique_scenes": 25,
+      "task_sha256": "fdb3fb295d80a34482fa7fd23420e6cdc146f70e6561a032b0c5e2ebe67ac5ee"
+    }
+  },
+  "follow": {
+    "task_id": "scene-0193:f4:follow-nearest-same-route-v2",
+    "model_id": "Qwen/Qwen3-1.7B",
+    "selected_node_id": "track-00000011",
+    "language_model_output": {
+      "instruction": "跟着本车道的前车。",
+      "raw_model_output": "{\"action\":\"follow_vehicle\",\"target_category\":\"vehicle\",\"lane_relation\":\"same_lane\",\"direction\":\"ahead\",\"rank\":null}",
+      "first_model_output": "{\"action\":\"follow_vehicle\",\"target_category\":\"vehicle\",\"lane_relation\":\"same_lane\",\"direction\":\"ahead\",\"rank\":null}",
+      "repair_attempted": false,
+      "status": "parsed",
+      "intent": {
+        "action": "follow_vehicle",
+        "target_category": "vehicle",
+        "lane_relation": "same_lane",
+        "direction": "ahead",
+        "rank": null
+      },
+      "errors": []
+    }
+  },
+  "paired": [
+    {
+      "scope": "front",
+      "baseline": "original_fusion",
+      "method": "R1",
+      "count": 417,
+      "baseline_mean_m": 1.4702526702688772,
+      "method_mean_m": 0.7188507074003456,
+      "baseline_median_m": 1.4100453209236734,
+      "method_median_m": 0.5176693518854832,
+      "log_bootstrap_ci95_delta_m": [
+        -0.8489206056911022,
+        -0.6337550721446094
+      ]
+    },
+    {
+      "scope": "union6",
+      "baseline": "S2_3",
+      "method": "S2_6",
+      "count": 6525,
+      "baseline_mean_m": 0.7128927581766409,
+      "method_mean_m": 0.6614251083167855,
+      "baseline_median_m": 0.4971597989199227,
+      "method_median_m": 0.47726794929457256,
+      "log_bootstrap_ci95_delta_m": [
+        -0.06862214980158868,
+        -0.03816408556155982
+      ]
+    }
+  ],
+  "sources": {
+    "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/main_experiments/fair_three_task_full_validation_001/release.json": "5bf7cfcf692bfcebe5981db1b430d5e0692f079771e0b94fbbca29fc5494e37c",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/qwen_navigation_scope_20261209_v1/summary.json": "0e83ed34afa5e246d23aa7f491cb72963f866cb416f069a9ec0d2c9377cda459",
+    "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/main_experiments/fair_three_task_full_validation_001/source_snapshot.tar.gz": "3b3a414899230c2ae2b906a960d86bdd6843aa0f335a2b4f8b28a34f547923eb",
+    "/home/lzc/lzc/conceptgraph/completion/semantic_contract.py": "7e0beb0e64629c5c6ccbca84dbe091b996713894268956db2b512ef682d92b91",
+    "/home/lzc/lzc/conceptgraph/completion/semantic_evaluation.py": "4a1a3bf2873332a14026262057c161a44780ea469fddd90bf5024014b59fa17e",
+    "/home/lzc/lzc/conceptgraph/vlm/qwen_semantic_delegate.py": "c5d95d971456b96ec41dadbd156c0678005c9c5d0a3a678d805eb11ccf36517a",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/qwen_navigation_scope_20261209_v1/sample_scope.jsonl": "5d1b621c831cc723f997c91e9fce37857ba68e16bd7a13b87ab7f91b8a4978a5",
+    "/home/lzc/lzc/dataset/qwen/structured_supervision_history/structured_supervision_002/validation.jsonl": "1a1d60e55de14f09c38cd2723ef5ecc03e9134b2601e642d51e32b2afa7049b0",
+    "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/main_experiments/fair_three_task_full_validation_001/base_fullschema/raw_records.jsonl": "d54d2ce3a65dccfd635ff6d9d38014339cfcabc229be34cf0d16a59ae9ca531b",
+    "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/main_experiments/fair_three_task_full_validation_001/old_adapter_fullschema/raw_records.jsonl": "58a0bf5b68e7325ff5d7f673ece43408a13673da9c6c86aa3e3f98cb56ebd50f",
+    "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/main_experiments/fair_three_task_full_validation_001/new_adapter_seed17/raw_records.jsonl": "5dd355641d8946eff52ca1f42359451c68f1eb295c27908266785f048c2e8631",
+    "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/main_experiments/fair_three_task_full_validation_001/new_adapter_seed29/raw_records.jsonl": "1b386823a9681436cf1221ef8e8715a04f40ea747e2a616512bf09bfa6aa6b68",
+    "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/main_experiments/fair_three_task_full_validation_001/new_adapter_seed43/raw_records.jsonl": "22f57757050ede2a9fa4a7b660cb52eada17979cbd6ed124b355eb33e2dd9653",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/structure_subset_development_navigation_20261209_v1/summary.json": "f54dc7031beb78b99c7c2819162946d50d41e3eaa2a6ec9328da5109cd4a2960",
+    "/home/lzc/lzc/outputs/reports/chapter4_follow_alternative_20261212/follow_scene-0193_f04.json": "a18573944db877828a62f6626d54adcb73c6aeef59f17a697c5bfecdb6200b59",
+    "/home/lzc/lzc/conceptgraph/completion/vehicle_frontend.py": "b4148bc6c5a30d7cfbf4306430587ef90874c2f46456b4f79e3804eebabc2ed6",
+    "/home/lzc/lzc/conceptgraph/completion/semantic_dataset.py": "787553b5171f884908daa9e769dda31d7e70b2b66ae08b21728881a524b9981f",
+    "/home/lzc/lzc/conceptgraph/scenegraph/node_motion_unified_20261125.py": "b84c42be931ee938fb6a9b0137cc0dc0308acc748f43e419c37bbb7500de7775",
+    "/home/lzc/lzc/conceptgraph/navigation/single8_task_20261125.py": "d64d7e1cffa079f46090429585604487a6b6c34d3ce9384e962e211e0a967261",
+    "/home/lzc/lzc/conceptgraph/navigation/follow_graph_20261211.py": "4baca7eab62cc6c1a855611fb6d5a435216aa41f8b7cf94deb4fb1837799d332",
+    "/home/lzc/lzc/conceptgraph/vlm/qwen_navigation_intent.py": "37a85121a3142783e6af34e0cefb1831404591e18dc91aa4d06f8638bccbf540",
+    "/home/lzc/lzc/conceptgraph/navigation/follow_rule_20261124.py": "2562b455636b3999d702b9b02c1824d2b52147ec72f2f0a16e05c5812abb8505",
+    "/home/lzc/lzc/conceptgraph/navigation/navstage2_20261124.py": "9d27c2f2483bdd5b3400090477ba84346e9ece472c0ab587e455c9b469f4f6f5",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/selected69_regression_20261209_v1/summary.json": "56758a7d814119f65aa6faa53a31c1aed44b8b3c1337e5eac41f0d63605df391",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/qnext_20261124_comparison_v1/registration.json": "098eb955ae1092f61f911d0688bb434a96322e0f0eb36330c7728aa3a4fb4531",
+    "/home/lzc/lzc/paper/修订稿_v49/sources/tables.json": "f493d5384cdcf8b9a4711be5547daa9787e19d0057f46f44acb31da4050b7758",
+    "/home/lzc/lzc/dataset/qwen/qnext_20261124_v1/validation_full.jsonl": "43e05aa6b193db24a7d3fbd4551ed237ebc4fd97185b78601ca664d291ba30df",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_planning_20261208_v1/planning_by_task.jsonl.gz": "4ce40ca708c150b8e86674ae83e7a92daa620f9f3eac9e46b877bb3993aa4c35"
+  }
+}

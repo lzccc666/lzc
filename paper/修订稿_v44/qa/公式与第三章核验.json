@@ -1,0 +1,218 @@
+{
+  "原始清单": "/home/lzc/lzc/dataset/processed/nuscenes_full_20261125_single8_local_v1/method_manifest.json",
+  "YOLO权重": "/home/lzc/lzc/checkpoint/yolov8l-world.pt",
+  "已核对实验版本的源码": [
+    "/home/lzc/lzc/conceptgraph/completion/vehicle_frontend.py",
+    "/home/lzc/lzc/conceptgraph/utils/model_utils.py",
+    "/home/lzc/lzc/conceptgraph/completion/association.py"
+  ],
+  "表3.1参考": "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/selected69_range50_20261210_v1/summary.json",
+  "未舍入均值与降幅": {
+    "car": {
+      "before_m": 1.1138885677488872,
+      "after_m": 1.1041773977295533,
+      "percent": 0.8718259887485654
+    },
+    "dynamic": {
+      "before_m": 1.1079883159469948,
+      "after_m": 1.0878658751768342,
+      "percent": 1.8161239139928986
+    },
+    "adjusted_car": {
+      "n": 428,
+      "before": 1.3582197070366118,
+      "after": 1.0285297444267834,
+      "reduction": 24.273684213370156,
+      "better": 426
+    },
+    "adjusted_dynamic": {
+      "n": 231,
+      "before": 1.5252045748168808,
+      "after": 1.1991513462337087,
+      "reduction": 21.377671819684824,
+      "better": 231
+    }
+  },
+  "公式位置": [
+    {
+      "number": "2.1",
+      "pdf_page": 14,
+      "center_pt": 298.38,
+      "right_pt": 505.24
+    },
+    {
+      "number": "2.2",
+      "pdf_page": 15,
+      "center_pt": 297.7,
+      "right_pt": 505.24
+    },
+    {
+      "number": "2.3",
+      "pdf_page": 16,
+      "center_pt": 298.21,
+      "right_pt": 505.24
+    },
+    {
+      "number": "2.4",
+      "pdf_page": 18,
+      "center_pt": 297.9,
+      "right_pt": 505.24
+    },
+    {
+      "number": "2.5",
+      "pdf_page": 19,
+      "center_pt": 297.81,
+      "right_pt": 505.24
+    },
+    {
+      "number": "2.6",
+      "pdf_page": 20,
+      "center_pt": 297.75,
+      "right_pt": 505.24
+    },
+    {
+      "number": "2.7",
+      "pdf_page": 22,
+      "center_pt": 297.96,
+      "right_pt": 505.24
+    },
+    {
+      "number": "2.8",
+      "pdf_page": 22,
+      "center_pt": 297.75,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.1",
+      "pdf_page": 26,
+      "center_pt": 297.97,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.2",
+      "pdf_page": 27,
+      "center_pt": 297.95,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.3",
+      "pdf_page": 27,
+      "center_pt": 298.05,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.4",
+      "pdf_page": 28,
+      "center_pt": 298.03,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.5",
+      "pdf_page": 28,
+      "center_pt": 298.07,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.6",
+      "pdf_page": 29,
+      "center_pt": 297.8,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.7",
+      "pdf_page": 29,
+      "center_pt": 297.8,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.8",
+      "pdf_page": 34,
+      "center_pt": 297.92,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.9",
+      "pdf_page": 35,
+      "center_pt": 298.0,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.10",
+      "pdf_page": 39,
+      "center_pt": 297.9,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.11",
+      "pdf_page": 41,
+      "center_pt": 297.77,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.12",
+      "pdf_page": 42,
+      "center_pt": 297.7,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.13",
+      "pdf_page": 43,
+      "center_pt": 297.82,
+      "right_pt": 505.24
+    },
+    {
+      "number": "3.14",
+      "pdf_page": 46,
+      "center_pt": 298.06,
+      "right_pt": 505.24
+    },
+    {
+      "number": "4.1",
+      "pdf_page": 54,
+      "center_pt": 297.67,
+      "right_pt": 505.24
+    },
+    {
+      "number": "4.2",
+      "pdf_page": 58,
+      "center_pt": 298.15,
+      "right_pt": 505.24
+    },
+    {
+      "number": "4.3",
+      "pdf_page": 58,
+      "center_pt": 297.78,
+      "right_pt": 505.24
+    },
+    {
+      "number": "4.4",
+      "pdf_page": 59,
+      "center_pt": 297.8,
+      "right_pt": 505.24
+    },
+    {
+      "number": "4.5",
+      "pdf_page": 59,
+      "center_pt": 297.65,
+      "right_pt": 505.24
+    },
+    {
+      "number": "4.6",
+      "pdf_page": 61,
+      "center_pt": 297.75,
+      "right_pt": 505.24
+    },
+    {
+      "number": "4.7",
+      "pdf_page": 63,
+      "center_pt": 297.77,
+      "right_pt": 505.24
+    },
+    {
+      "number": "4.8",
+      "pdf_page": 63,
+      "center_pt": 297.78,
+      "right_pt": 505.24
+    }
+  ]
+}

@@ -1,0 +1,5770 @@
+{
+  "task": "21",
+  "frame": "scene-0386:6",
+  "text": "在前面那辆停着的黑车旁边停一下。",
+  "source_images": {
+    "CAM_FRONT": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n015-2018-08-03-15-31-50+0800__CAM_FRONT__1533281881112460.jpg",
+    "CAM_FRONT_LEFT": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT_LEFT/n015-2018-08-03-15-31-50+0800__CAM_FRONT_LEFT__1533281881104844.jpg",
+    "CAM_FRONT_RIGHT": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT_RIGHT/n015-2018-08-03-15-31-50+0800__CAM_FRONT_RIGHT__1533281881120339.jpg",
+    "CAM_BACK": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_BACK/n015-2018-08-03-15-31-50+0800__CAM_BACK__1533281881137525.jpg",
+    "CAM_BACK_LEFT": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_BACK_LEFT/n015-2018-08-03-15-31-50+0800__CAM_BACK_LEFT__1533281881147423.jpg",
+    "CAM_BACK_RIGHT": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_BACK_RIGHT/n015-2018-08-03-15-31-50+0800__CAM_BACK_RIGHT__1533281881127893.jpg"
+  },
+  "decision_time": 1533281881.147423,
+  "graph": {
+    "track-00000001": {
+      "binding": {
+        "uid": 1,
+        "original": "car",
+        "evidence": "scene-0386:6:CAM_FRONT:1533281881.112460:0",
+        "hit": false,
+        "history": [
+          "scene-0386:1:CAM_FRONT:1533281878.662460:0",
+          "scene-0386:2:CAM_FRONT:1533281879.162460:0",
+          "scene-0386:3:CAM_FRONT:1533281879.662460:0",
+          "scene-0386:4:CAM_FRONT:1533281880.162460:0",
+          "scene-0386:5:CAM_FRONT:1533281880.612460:0",
+          "scene-0386:6:CAM_FRONT:1533281881.112460:0"
+        ],
+        "votes": {
+          "car": 6
+        }
+      },
+      "observation": {
+        "key": "scene-0386:6:CAM_FRONT:1533281881.112460:0",
+        "scene": "scene-0386",
+        "frame": 6,
+        "camera": "CAM_FRONT",
+        "time": 1533281881.11246,
+        "token": "a6cc72121abc4ceca7324c8eb0369d94",
+        "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n015-2018-08-03-15-31-50+0800__CAM_FRONT__1533281881112460.jpg",
+        "sha256": "f6b8b3f3941ca363aa858a6e2a10818ca27096618187adc24380952e0e191b48",
+        "det": 0,
+        "box": [
+          962.0853271484375,
+          472.46356201171875,
+          1178.65234375,
+          636.49462890625
+        ],
+        "roi": [
+          942,
+          452,
+          1198,
+          656
+        ],
+        "area": 35523.71878731996,
+        "short": 164.03106689453125,
+        "confidence": 0.8153468370437622,
+        "label": "car"
+      },
+      "history": [
+        {
+          "key": "scene-0386:1:CAM_FRONT:1533281878.662460:0",
+          "scene": "scene-0386",
+          "frame": 1,
+          "camera": "CAM_FRONT",
+          "time": 1533281878.66246,
+          "token": "853eb310cf6244b58f3b338000af8b76",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n015-2018-08-03-15-31-50+0800__CAM_FRONT__1533281878662460.jpg",
+          "sha256": "f7893e45fb5121fce75d71b7f9f180df0c0032e21b2089319f6705bb7fb6e48f",
+          "det": 0,
+          "box": [
+            890.9225463867188,
+            461.3877258300781,
+            989.2562866210938,
+            542.18017578125
+          ],
+          "roi": [
+            870,
+            441,
+            1009,
+            562
+          ],
+          "area": 7944.623786397278,
+          "short": 80.79244995117188,
+          "confidence": 0.7035930156707764,
+          "label": "car"
+        },
+        {
+          "key": "scene-0386:2:CAM_FRONT:1533281879.162460:0",
+          "scene": "scene-0386",
+          "frame": 2,
+          "camera": "CAM_FRONT",
+          "time": 1533281879.16246,
+          "token": "3644fa1925fa430aa94150c692705c1d",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n015-2018-08-03-15-31-50+0800__CAM_FRONT__1533281879162460.jpg",
+          "sha256": "bbdd1a0c603701e43847d211a9b45a3413a540562372408ebef1b4050bced0d7",
+          "det": 0,
+          "box": [
+            899.1101684570312,
+            470.4888916015625,
+            1011.0604858398438,
+            561.845703125
+          ],
+          "roi": [
+            879,
+            450,
+            1031,
+            581
+          ],
+          "area": 10227.42404513061,
+          "short": 91.3568115234375,
+          "confidence": 0.8444417715072632,
+          "label": "car"
+        },
+        {
+          "key": "scene-0386:3:CAM_FRONT:1533281879.662460:0",
+          "scene": "scene-0386",
+          "frame": 3,
+          "camera": "CAM_FRONT",
+          "time": 1533281879.66246,
+          "token": "85b2bc6b95db4465ac4b237be2687ee6",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n015-2018-08-03-15-31-50+0800__CAM_FRONT__1533281879662460.jpg",
+          "sha256": "6b970a9b0bae150abcda5037c9e483db2569a3e6e3448b9e6b17ede2727fe586",
+          "det": 0,
+          "box": [
+            914.1680908203125,
+            463.2486877441406,
+            1044.6075439453125,
+            569.0071411132812
+          ],
+          "roi": [
+            894,
+            443,
+            1064,
+            589
+          ],
+          "area": 13795.074820816517,
+          "short": 105.75845336914062,
+          "confidence": 0.8692359924316406,
+          "label": "car"
+        },
+        {
+          "key": "scene-0386:4:CAM_FRONT:1533281880.162460:0",
+          "scene": "scene-0386",
+          "frame": 4,
+          "camera": "CAM_FRONT",
+          "time": 1533281880.16246,
+          "token": "34333908309941d09bff0b677e95075f",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n015-2018-08-03-15-31-50+0800__CAM_FRONT__1533281880162460.jpg",
+          "sha256": "9692ac942c5b738ce654ae938b86418cea42cb98caa3a15158ab0904e39d4bf0",
+          "det": 0,
+          "box": [
+            929.8544921875,
+            460.58489990234375,
+            1083.569091796875,
+            582.98583984375
+          ],
+          "roi": [
+            909,
+            440,
+            1103,
+            602
+          ],
+          "area": 18814.811474904418,
+          "short": 122.40093994140625,
+          "confidence": 0.7946419715881348,
+          "label": "car"
+        },
+        {
+          "key": "scene-0386:5:CAM_FRONT:1533281880.612460:0",
+          "scene": "scene-0386",
+          "frame": 5,
+          "camera": "CAM_FRONT",
+          "time": 1533281880.61246,
+          "token": "5016ab1175f74725b049d83a68d56343",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n015-2018-08-03-15-31-50+0800__CAM_FRONT__1533281880612460.jpg",
+          "sha256": "6e316850d7090725be327d81c057127fd045d5e70c049ccbfcf7a651e9a7574f",
+          "det": 0,
+          "box": [
+            945.2211303710938,
+            469.11334228515625,
+            1124.7572021484375,
+            609.8860473632812
+          ],
+          "roi": [
+            925,
+            449,
+            1144,
+            629
+          ],
+          "area": 25273.778483197093,
+          "short": 140.772705078125,
+          "confidence": 0.7195912599563599,
+          "label": "car"
+        },
+        {
+          "key": "scene-0386:6:CAM_FRONT:1533281881.112460:0",
+          "scene": "scene-0386",
+          "frame": 6,
+          "camera": "CAM_FRONT",
+          "time": 1533281881.11246,
+          "token": "a6cc72121abc4ceca7324c8eb0369d94",
+          "path": "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n015-2018-08-03-15-31-50+0800__CAM_FRONT__1533281881112460.jpg",
+          "sha256": "f6b8b3f3941ca363aa858a6e2a10818ca27096618187adc24380952e0e191b48",
+          "det": 0,
+          "box": [
+            962.0853271484375,
+            472.46356201171875,
+            1178.65234375,
+            636.49462890625
+          ],
+          "roi": [
+            942,
+            452,
+            1198,
+            656
+          ],
+          "area": 35523.71878731996,
+          "short": 164.03106689453125,
+          "confidence": 0.8153468370437622,
+          "label": "car"
+        }
+      ],
+      "review": {
+        "suggestion": "car",
+        "color": "black",
+        "body": "suv",
+        "adopted": "car",
+        "reason": "agree",
+        "usable_color": "black",
+        "usable_body": "suv",
+        "evidence": "scene-0386:6:CAM_FRONT:1533281881.112460:0",
+        "time": 1533281881.11246,
+        "original": "car",
+        "votes": {
+          "car": 6
+        },
+        "returned": 6
+      },
+      "raw": {
+        "class1": "{\"body_type\":\"unknown\",\"colors\":[\"unknown\"],\"confidence\":1.0,\"motion_state\":\"unknown\",\"object_tag\":\"car\",\"possible_tags\":[\"car\"],\"schema_version\":\"1.0.0\",\"summary\":\"car\"}",
+        "color2": "black",
+        "body2": "SUV"
+      },
+      "geometry": {
+        "original_index": 1,
+        "center_world_m": [
+          796.1729998360988,
+          1270.069994328504,
+          0.8257013083661736
+        ],
+        "measurement": {
+          "source": "current_projected_lidar",
+          "current_points": 70,
+          "current_support_fraction": 0.958904109589041,
+          "raw_center_world_m": [
+            795.7019776513321,
+            1268.7603607381652,
+            0.6730171329091452
+          ],
+          "observation_keys": [
+            "scene-0386:1:CAM_FRONT:1533281878.662460:0",
+            "scene-0386:2:CAM_FRONT:1533281879.162460:0",
+            "scene-0386:3:CAM_FRONT:1533281879.662460:0",
+            "scene-0386:4:CAM_FRONT:1533281880.162460:0",
+            "scene-0386:5:CAM_FRONT:1533281880.612460:0",
+            "scene-0386:6:CAM_FRONT:1533281881.112460:0"
+          ],
+          "independent_groups": 6,
+          "source_closed": true,
+          "unknown_reasons": [],
+          "state_uid": 1,
+          "raw_state_id": "track-00000001",
+          "original_dense_or_sparse": "dense_object",
+          "measured_raw_speed_mps": 0.10530610636348157
+        },
+        "legacy_motion_state": "static",
+        "verified_motion_state": "static"
+      }
+    }
+  },
+  "queries": [
+    {
+      "id": 21,
+      "frame": "scene-0386:6",
+      "text": "在前面那辆停着的黑车旁边停一下。",
+      "output": "{\"动作\":\"停车\",\"目标\":\"小汽车\",\"颜色\":\"黑\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"前\",\"名次\":1,\"静止\":true}",
+      "seconds": 0.35732235700197634,
+      "arm": 0,
+      "parsed": {
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "black",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 5.774799865321256e-05,
+      "selected": "track-00000001",
+      "candidates": [
+        "track-00000001"
+      ],
+      "trace": [
+        {
+          "id": "track-00000001",
+          "reason": "eligible",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 14.488633524009074
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "frame": "scene-0386:6",
+      "text": "在前面那辆停着的黑车旁边停一下。",
+      "output": "{\"动作\":\"停车\",\"目标\":\"小汽车\",\"颜色\":\"黑\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"前\",\"名次\":1,\"静止\":true}",
+      "seconds": 0.35732235700197634,
+      "arm": 1,
+      "parsed": {
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "black",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 1.7124999430961907e-05,
+      "selected": "track-00000001",
+      "candidates": [
+        "track-00000001"
+      ],
+      "trace": [
+        {
+          "id": "track-00000001",
+          "reason": "eligible",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 14.488633524009074
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "frame": "scene-0386:6",
+      "text": "在前面那辆停着的黑车旁边停一下。",
+      "output": "{\"动作\":\"停车\",\"目标\":\"小汽车\",\"颜色\":\"黑\",\"车型\":\"无\",\"参照\":\"无\",\"参照颜色\":\"无\",\"方位\":\"前\",\"名次\":1,\"静止\":true}",
+      "seconds": 0.35732235700197634,
+      "arm": 2,
+      "parsed": {
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "black",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      },
+      "selection_s": 1.5721001545898616e-05,
+      "selected": "track-00000001",
+      "candidates": [
+        "track-00000001"
+      ],
+      "trace": [
+        {
+          "id": "track-00000001",
+          "reason": "eligible",
+          "anchor_reason": "category",
+          "witnesses": [],
+          "distance": 14.488633524009074
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "task_id": "reference:scene-0386-main-06",
+      "scene": "scene-0386",
+      "frame_idx": 6,
+      "status": "VERIFIED_PREDICTED_ROUTE",
+      "selected_node_id": "track-00000001",
+      "selected_prediction_index": 0,
+      "selected": {
+        "node_id": "track-00000001",
+        "category": "car",
+        "center": [
+          796.1729998360988,
+          1270.069994328504,
+          0.8257013083661736
+        ],
+        "extent": [
+          2.245132040837234,
+          4.051726477348666,
+          1.791057941881771
+        ],
+        "num_detections": 6,
+        "motion_state": "static",
+        "velocity_mps": 0.39447594946739484,
+        "last_seen_frame": 6,
+        "timestamp_s": 1533281881.147423,
+        "depth_evidence": [
+          {
+            "mask_pixels": 30442,
+            "valid_pixels": 73,
+            "retained_pixels": 70,
+            "source": "current_projected_lidar",
+            "units": "m",
+            "robust_filter": true,
+            "selection": "support_core_dispersion_past_depth",
+            "cluster_scores": [
+              {
+                "points": 70,
+                "median_m": 12.99,
+                "spread_m": 0.6122499999999995,
+                "core": 0.7181858116581991,
+                "past_depth_cost": 0.23367682854604332,
+                "score": 2.640849835905835
+              },
+              {
+                "points": 2,
+                "median_m": 29.866999999999997,
+                "spread_m": 0.02699999999999747,
+                "core": 0.5338791767248847,
+                "past_depth_cost": 4.0,
+                "score": -0.9208646789410602
+              },
+              {
+                "points": 1,
+                "median_m": 46.125,
+                "spread_m": 0.0,
+                "core": 0.5477779935264937,
+                "past_depth_cost": 4.0,
+                "score": -1.1056484161935336
+              }
+            ],
+            "cluster_count": 3,
+            "selected_cluster": 0,
+            "depth_quantiles_m": [
+              12.588,
+              12.616900000000001,
+              12.99,
+              14.152400000000002,
+              16.588
+            ],
+            "support_fraction": 0.958904109589041,
+            "sufficient_support": true
+          }
+        ],
+        "source_index": 1,
+        "position_covariance_diag": [
+          0.29664263955805087,
+          0.30165366097865115,
+          0.2948283964115681
+        ],
+        "position_source": "reliable_current_dense_lidar",
+        "prediction_age_s": 0.0,
+        "dense_object_timestamp_s": 1533281881.147423,
+        "state_last_measurement_timestamp_s": 1533281881.147423,
+        "render_timestamp_s": 1533281881.147423,
+        "state_measurement_age_s": 0.0,
+        "visual_color": "unknown",
+        "visual_body": "unknown",
+        "evidence": null
+      },
+      "semantic_candidates": [
+        {
+          "prediction_index": 0,
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "semantic_score": 0.8386408686965492
+        }
+      ],
+      "planning_attempts": [
+        {
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "proposal": {
+            "goal_xy": [
+              788.5039138509628,
+              1263.8929899163195
+            ],
+            "goal_yaw": 0.8831160584609243,
+            "lane_tokens": [
+              "d5abdf79-b891-4462-a650-9120d6a0762c"
+            ],
+            "map_length_m": 6.4935807705547335,
+            "distance_to_predicted_target_m": 7.751702825241284
+          },
+          "failure": null,
+          "expanded": 63,
+          "duration_s": 0.022449954998592148,
+          "independently_verified": false,
+          "independent_sweep": {
+            "passed": true,
+            "violations": [],
+            "audited_states": 90,
+            "audited_intervals": 89,
+            "geometry": "rear_axle_rectangular_body_and_conservative_continuous_sweep",
+            "dynamic_safety_claim": false
+          },
+          "directed_route_verified": true,
+          "predicted_terminal_verified": false
+        },
+        {
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "proposal": {
+            "goal_xy": [
+              789.9326336809339,
+              1265.6282891122873
+            ],
+            "goal_yaw": 0.880868278248264,
+            "lane_tokens": [
+              "d5abdf79-b891-4462-a650-9120d6a0762c",
+              "7a419642-f630-499a-a891-f45f7eb7c995"
+            ],
+            "map_length_m": 8.741358729592923,
+            "distance_to_predicted_target_m": 5.659343661562185
+          },
+          "failure": null,
+          "expanded": 86,
+          "duration_s": 0.03249306199722923,
+          "independently_verified": true,
+          "independent_sweep": {
+            "passed": true,
+            "violations": [],
+            "audited_states": 113,
+            "audited_intervals": 112,
+            "geometry": "rear_axle_rectangular_body_and_conservative_continuous_sweep",
+            "dynamic_safety_claim": false
+          },
+          "directed_route_verified": true,
+          "predicted_terminal_verified": true
+        }
+      ],
+      "predicted_rows": [
+        {
+          "state": {
+            "x": 784.5968187539993,
+            "y": 1258.7994598757145,
+            "yaw_rad": 0.9085396915704413,
+            "speed_mps": 0.0,
+            "steering_rad": 0.0,
+            "time_s": 0.0
+          },
+          "control": null
+        },
+        {
+          "state": {
+            "x": 784.5998931644025,
+            "y": 1258.8034029710302,
+            "yaw_rad": 0.9085800991215933,
+            "speed_mps": 0.1,
+            "steering_rad": 0.043633231299858244,
+            "time_s": 0.1
+          },
+          "control": {
+            "acceleration_mps2": 1.0,
+            "steering_command_rad": 0.043633231299858244
+          }
+        },
+        {
+          "state": {
+            "x": 784.6091140026758,
+            "y": 1258.8152341222442,
+            "yaw_rad": 0.908944229470567,
+            "speed_mps": 0.2,
+            "steering_rad": 0.08726646259971649,
+            "time_s": 0.2
+          },
+          "control": {
+            "acceleration_mps2": 1.0,
+            "steering_command_rad": 0.08726646259971649
+          }
+        },
+        {
+          "state": {
+            "x": 784.6244689415026,
+            "y": 1258.8349629287197,
+            "yaw_rad": 0.9099109296584,
+            "speed_mps": 0.30000000000000004,
+            "steering_rad": 0.12078702707220344,
+            "time_s": 0.30000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 1.0000000000000002,
+            "steering_command_rad": 0.12078702707220344
+          }
+        },
+        {
+          "state": {
+            "x": 784.6459309868637,
+            "y": 1258.8626103582837,
+            "yaw_rad": 0.9114677737450902,
+            "speed_mps": 0.4,
+            "steering_rad": 0.11826680249619477,
+            "time_s": 0.4
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.11826680249619477
+          }
+        },
+        {
+          "state": {
+            "x": 784.6734627341613,
+            "y": 1258.898205333369,
+            "yaw_rad": 0.913414330106642,
+            "speed_mps": 0.5,
+            "steering_rad": 0.11426647452472627,
+            "time_s": 0.5
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.11426647452472627
+          }
+        },
+        {
+          "state": {
+            "x": 784.7070205183412,
+            "y": 1258.9417814025412,
+            "yaw_rad": 0.9156995626187667,
+            "speed_mps": 0.6,
+            "steering_rad": 0.10916760670940143,
+            "time_s": 0.6
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.10916760670940143
+          }
+        },
+        {
+          "state": {
+            "x": 784.7465547402593,
+            "y": 1258.9933763924448,
+            "yaw_rad": 0.91826331457617,
+            "speed_mps": 0.7,
+            "steering_rad": 0.10302128160315588,
+            "time_s": 0.7
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.10302128160315588
+          }
+        },
+        {
+          "state": {
+            "x": 784.7920121622656,
+            "y": 1259.0530305556094,
+            "yaw_rad": 0.9210352420378749,
+            "speed_mps": 0.7999999999999999,
+            "steering_rad": 0.09589896245350811,
+            "time_s": 0.7999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.09589896245350811
+          }
+        },
+        {
+          "state": {
+            "x": 784.8433385901837,
+            "y": 1259.1207844686285,
+            "yaw_rad": 0.9239364588500303,
+            "speed_mps": 0.8999999999999999,
+            "steering_rad": 0.08789450214206725,
+            "time_s": 0.8999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.08789450214206725
+          }
+        },
+        {
+          "state": {
+            "x": 784.9004818243294,
+            "y": 1259.19667678885,
+            "yaw_rad": 0.9268814433724621,
+            "speed_mps": 0.9999999999999999,
+            "steering_rad": 0.07911534170893672,
+            "time_s": 0.9999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.07911534170893672
+          }
+        },
+        {
+          "state": {
+            "x": 784.9604044674616,
+            "y": 1259.2767347084502,
+            "yaw_rad": 0.9296417386331353,
+            "speed_mps": 1.0,
+            "steering_rad": 0.06966554541914771,
+            "time_s": 1.0999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 1.1102230246251565e-15,
+            "steering_command_rad": 0.06966554541914771
+          }
+        },
+        {
+          "state": {
+            "x": 785.0201200309441,
+            "y": 1259.3569472177342,
+            "yaw_rad": 0.9320498096909695,
+            "speed_mps": 1.0,
+            "steering_rad": 0.06018752027453181,
+            "time_s": 1.2
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.06018752027453181
+          }
+        },
+        {
+          "state": {
+            "x": 785.0796560405753,
+            "y": 1259.4372930950572,
+            "yaw_rad": 0.9341150667548463,
+            "speed_mps": 1.0,
+            "steering_rad": 0.05122098578311496,
+            "time_s": 1.3
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.05122098578311496
+          }
+        },
+        {
+          "state": {
+            "x": 785.1390389973278,
+            "y": 1259.5177521648914,
+            "yaw_rad": 0.9358570527972363,
+            "speed_mps": 1.0,
+            "steering_rad": 0.042776988440646445,
+            "time_s": 1.4000000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.042776988440646445
+          }
+        },
+        {
+          "state": {
+            "x": 785.1982939371344,
+            "y": 1259.5983055657161,
+            "yaw_rad": 0.9372954242763027,
+            "speed_mps": 1.0,
+            "steering_rad": 0.03485605743101366,
+            "time_s": 1.5000000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.03485605743101366
+          }
+        },
+        {
+          "state": {
+            "x": 785.2574444275996,
+            "y": 1259.6789356988456,
+            "yaw_rad": 0.9384491574448548,
+            "speed_mps": 1.0,
+            "steering_rad": 0.027425393487754038,
+            "time_s": 1.6000000000000003
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.027425393487754038
+          }
+        },
+        {
+          "state": {
+            "x": 785.3165125971516,
+            "y": 1259.7596261610418,
+            "yaw_rad": 0.9393366328239123,
+            "speed_mps": 1.0,
+            "steering_rad": 0.020489108035815648,
+            "time_s": 1.7000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.020489108035815648
+          }
+        },
+        {
+          "state": {
+            "x": 785.3755191552018,
+            "y": 1259.8403616908074,
+            "yaw_rad": 0.939975861548378,
+            "speed_mps": 1.0,
+            "steering_rad": 0.014025816265529185,
+            "time_s": 1.8000000000000005
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.014025816265529185
+          }
+        },
+        {
+          "state": {
+            "x": 785.4344834238469,
+            "y": 1259.9211281125697,
+            "yaw_rad": 0.9403840504810104,
+            "speed_mps": 1.0,
+            "steering_rad": 0.008015493712020772,
+            "time_s": 1.9000000000000006
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.008015493712020772
+          }
+        },
+        {
+          "state": {
+            "x": 785.4934233756386,
+            "y": 1260.0019122821295,
+            "yaw_rad": 0.9405779557908645,
+            "speed_mps": 1.0,
+            "steering_rad": 0.0024552973531324846,
+            "time_s": 2.0000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.0024552973531324846
+          }
+        },
+        {
+          "state": {
+            "x": 785.552355670272,
+            "y": 1260.0827020379727,
+            "yaw_rad": 0.9405736169413546,
+            "speed_mps": 1.0,
+            "steering_rad": -0.002689595225615366,
+            "time_s": 2.1000000000000005
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.002689595225615366
+          }
+        },
+        {
+          "state": {
+            "x": 785.6112957022361,
+            "y": 1260.163486149052,
+            "yaw_rad": 0.9403864046300319,
+            "speed_mps": 1.0,
+            "steering_rad": -0.007419783487093838,
+            "time_s": 2.2000000000000006
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.007419783487093838
+          }
+        },
+        {
+          "state": {
+            "x": 785.6702576378765,
+            "y": 1260.2442542742033,
+            "yaw_rad": 0.9400312809040852,
+            "speed_mps": 1.0,
+            "steering_rad": -0.011756310068916554,
+            "time_s": 2.3000000000000007
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.011756310068916554
+          }
+        },
+        {
+          "state": {
+            "x": 785.7292544604376,
+            "y": 1260.3249969191431,
+            "yaw_rad": 0.9395223818359932,
+            "speed_mps": 1.0,
+            "steering_rad": -0.015722510405745696,
+            "time_s": 2.400000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.015722510405745696
+          }
+        },
+        {
+          "state": {
+            "x": 785.7882980193941,
+            "y": 1260.4057053932627,
+            "yaw_rad": 0.9388733628070662,
+            "speed_mps": 1.0,
+            "steering_rad": -0.019320930478906685,
+            "time_s": 2.500000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.019320930478906685
+          }
+        },
+        {
+          "state": {
+            "x": 785.8473990752162,
+            "y": 1260.4863717722485,
+            "yaw_rad": 0.9380971954942279,
+            "speed_mps": 1.0,
+            "steering_rad": -0.022585970302923163,
+            "time_s": 2.600000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.022585970302923163
+          }
+        },
+        {
+          "state": {
+            "x": 785.9065673529963,
+            "y": 1260.5669888563123,
+            "yaw_rad": 0.9372061757441692,
+            "speed_mps": 1.0,
+            "steering_rad": -0.025519816984987384,
+            "time_s": 2.700000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.025519816984987384
+          }
+        },
+        {
+          "state": {
+            "x": 785.9658115851919,
+            "y": 1260.6475501381308,
+            "yaw_rad": 0.9362122058224305,
+            "speed_mps": 1.0,
+            "steering_rad": -0.028141678306131842,
+            "time_s": 2.800000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.028141678306131842
+          }
+        },
+        {
+          "state": {
+            "x": 786.0251395599489,
+            "y": 1260.728049768122,
+            "yaw_rad": 0.9351263905302236,
+            "speed_mps": 1.0,
+            "steering_rad": -0.030475557731414207,
+            "time_s": 2.9000000000000012
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.030475557731414207
+          }
+        },
+        {
+          "state": {
+            "x": 786.0845581725604,
+            "y": 1260.8084825185438,
+            "yaw_rad": 0.9339593764762331,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03252235773011722,
+            "time_s": 3.0000000000000013
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03252235773011722
+          }
+        },
+        {
+          "state": {
+            "x": 786.1440734702251,
+            "y": 1260.8888437533917,
+            "yaw_rad": 0.9327211894756733,
+            "speed_mps": 1.0,
+            "steering_rad": -0.034314847849211086,
+            "time_s": 3.1000000000000014
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.034314847849211086
+          }
+        },
+        {
+          "state": {
+            "x": 786.2036907043397,
+            "y": 1260.9691293933795,
+            "yaw_rad": 0.9314212175318364,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03585483124002761,
+            "time_s": 3.2000000000000015
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03585483124002761
+          }
+        },
+        {
+          "state": {
+            "x": 786.2634143718192,
+            "y": 1261.0493358894876,
+            "yaw_rad": 0.9300685063057124,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0371591209944969,
+            "time_s": 3.3000000000000016
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0371591209944969
+          }
+        },
+        {
+          "state": {
+            "x": 786.3232482605473,
+            "y": 1261.1294601937466,
+            "yaw_rad": 0.9286713644705493,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03825078193877292,
+            "time_s": 3.4000000000000017
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03825078193877292
+          }
+        },
+        {
+          "state": {
+            "x": 786.383195497261,
+            "y": 1261.2094997283377,
+            "yaw_rad": 0.9272376994141771,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0391284985947823,
+            "time_s": 3.5000000000000018
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0391284985947823
+          }
+        },
+        {
+          "state": {
+            "x": 786.443258587624,
+            "y": 1261.2894523605198,
+            "yaw_rad": 0.9257748766614959,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03982289368075366,
+            "time_s": 3.600000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03982289368075366
+          }
+        },
+        {
+          "state": {
+            "x": 786.5034394630846,
+            "y": 1261.3693163723815,
+            "yaw_rad": 0.9242896900307773,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04033423821239656,
+            "time_s": 3.700000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04033423821239656
+          }
+        },
+        {
+          "state": {
+            "x": 786.5637395167804,
+            "y": 1261.4490904386357,
+            "yaw_rad": 0.9227886635210121,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040676859264044456,
+            "time_s": 3.800000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040676859264044456
+          }
+        },
+        {
+          "state": {
+            "x": 786.6241596428313,
+            "y": 1261.528773601634,
+            "yaw_rad": 0.9212776620790946,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04087199540208392,
+            "time_s": 3.900000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04087199540208392
+          }
+        },
+        {
+          "state": {
+            "x": 786.684700277703,
+            "y": 1261.608365244509,
+            "yaw_rad": 0.9197622255094817,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04091595703642633,
+            "time_s": 4.000000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04091595703642633
+          }
+        },
+        {
+          "state": {
+            "x": 786.745361433359,
+            "y": 1261.6878650701838,
+            "yaw_rad": 0.9182474365762241,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040837081466253214,
+            "time_s": 4.100000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040837081466253214
+          }
+        },
+        {
+          "state": {
+            "x": 786.8061427368636,
+            "y": 1261.7672730751035,
+            "yaw_rad": 0.9167378865514006,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0406335267849408,
+            "time_s": 4.200000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0406335267849408
+          }
+        },
+        {
+          "state": {
+            "x": 786.8670434591077,
+            "y": 1261.8465895308702,
+            "yaw_rad": 0.9152379787352842,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040317260220313414,
+            "time_s": 4.300000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040317260220313414
+          }
+        },
+        {
+          "state": {
+            "x": 786.9280625466698,
+            "y": 1261.925814963099,
+            "yaw_rad": 0.91375154154131,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03990729358201448,
+            "time_s": 4.4
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03990729358201448
+          }
+        },
+        {
+          "state": {
+            "x": 786.9891986556227,
+            "y": 1262.0049501283725,
+            "yaw_rad": 0.9122821616218868,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03939763172761745,
+            "time_s": 4.5
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03939763172761745
+          }
+        },
+        {
+          "state": {
+            "x": 787.050450177172,
+            "y": 1262.0839959970688,
+            "yaw_rad": 0.9108330519516175,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0388143966905812,
+            "time_s": 4.6
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0388143966905812
+          }
+        },
+        {
+          "state": {
+            "x": 787.1118152696872,
+            "y": 1262.1629537308631,
+            "yaw_rad": 0.9094070176387055,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03815343692575199,
+            "time_s": 4.699999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03815343692575199
+          }
+        },
+        {
+          "state": {
+            "x": 787.1732918799617,
+            "y": 1262.2418246681925,
+            "yaw_rad": 0.9080067580104263,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03742458706326417,
+            "time_s": 4.799999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03742458706326417
+          }
+        },
+        {
+          "state": {
+            "x": 787.2348777676588,
+            "y": 1262.3206103069047,
+            "yaw_rad": 0.9066344797826389,
+            "speed_mps": 1.0,
+            "steering_rad": -0.036644555237732315,
+            "time_s": 4.899999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.036644555237732315
+          }
+        },
+        {
+          "state": {
+            "x": 787.2965705317248,
+            "y": 1262.399312285028,
+            "yaw_rad": 0.9052922298386408,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03580523451834494,
+            "time_s": 4.999999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03580523451834494
+          }
+        },
+        {
+          "state": {
+            "x": 787.3583676289275,
+            "y": 1262.477932367362,
+            "yaw_rad": 0.9039817582471645,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03493072226397494,
+            "time_s": 5.099999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03493072226397494
+          }
+        },
+        {
+          "state": {
+            "x": 787.4202663988809,
+            "y": 1262.5564724266867,
+            "yaw_rad": 0.9027044868111185,
+            "speed_mps": 1.0,
+            "steering_rad": -0.034014611559093695,
+            "time_s": 5.1999999999999975
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.034014611559093695
+          }
+        },
+        {
+          "state": {
+            "x": 787.4822640784223,
+            "y": 1262.634934433063,
+            "yaw_rad": 0.9014618079678502,
+            "speed_mps": 1.0,
+            "steering_rad": -0.033064881753692175,
+            "time_s": 5.299999999999997
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.033064881753692175
+          }
+        },
+        {
+          "state": {
+            "x": 787.5443578193822,
+            "y": 1262.7133204402287,
+            "yaw_rad": 0.9002546966217091,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03209606530603267,
+            "time_s": 5.399999999999997
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03209606530603267
+          }
+        },
+        {
+          "state": {
+            "x": 787.6065447084246,
+            "y": 1262.791632570127,
+            "yaw_rad": 0.8990840426938611,
+            "speed_mps": 1.0,
+            "steering_rad": -0.031098207783225553,
+            "time_s": 5.4999999999999964
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.031098207783225553
+          }
+        },
+        {
+          "state": {
+            "x": 787.6688217794135,
+            "y": 1262.8698730031415,
+            "yaw_rad": 0.8979505065663727,
+            "speed_mps": 1.0,
+            "steering_rad": -0.030093641835418614,
+            "time_s": 5.599999999999996
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.030093641835418614
+          }
+        },
+        {
+          "state": {
+            "x": 787.7311860324351,
+            "y": 1262.9480439628646,
+            "yaw_rad": 0.8968544913821992,
+            "speed_mps": 1.0,
+            "steering_rad": -0.029073910921108156,
+            "time_s": 5.699999999999996
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.029073910921108156
+          }
+        },
+        {
+          "state": {
+            "x": 787.7936344422882,
+            "y": 1263.0261477090867,
+            "yaw_rad": 0.8957964379274097,
+            "speed_mps": 1.0,
+            "steering_rad": -0.028045440672564977,
+            "time_s": 5.799999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.028045440672564977
+          }
+        },
+        {
+          "state": {
+            "x": 787.8561639706426,
+            "y": 1263.1041865277398,
+            "yaw_rad": 0.8947764343660234,
+            "speed_mps": 1.0,
+            "steering_rad": -0.027020832658674887,
+            "time_s": 5.899999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.027020832658674887
+          }
+        },
+        {
+          "state": {
+            "x": 787.9187715803996,
+            "y": 1263.1821627189593,
+            "yaw_rad": 0.8937945485638892,
+            "speed_mps": 1.0,
+            "steering_rad": -0.025988584136719083,
+            "time_s": 5.999999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.025988584136719083
+          }
+        },
+        {
+          "state": {
+            "x": 787.9814542430028,
+            "y": 1263.2600785906836,
+            "yaw_rad": 0.8928506750218075,
+            "speed_mps": 1.0,
+            "steering_rad": -0.024969557217769094,
+            "time_s": 6.099999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.024969557217769094
+          }
+        },
+        {
+          "state": {
+            "x": 788.0442089525974,
+            "y": 1263.337936446674,
+            "yaw_rad": 0.8919445112028308,
+            "speed_mps": 1.0,
+            "steering_rad": -0.023953528682802712,
+            "time_s": 6.199999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.023953528682802712
+          }
+        },
+        {
+          "state": {
+            "x": 788.1070327297551,
+            "y": 1263.415738582858,
+            "yaw_rad": 0.891075848146281,
+            "speed_mps": 1.0,
+            "steering_rad": -0.022945678106775665,
+            "time_s": 6.299999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.022945678106775665
+          }
+        },
+        {
+          "state": {
+            "x": 788.1699226291503,
+            "y": 1263.4934872804527,
+            "yaw_rad": 0.8902441778239352,
+            "speed_mps": 1.0,
+            "steering_rad": -0.021956973204668054,
+            "time_s": 6.399999999999993
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.021956973204668054
+          }
+        },
+        {
+          "state": {
+            "x": 788.2328757495696,
+            "y": 1263.5711847971606,
+            "yaw_rad": 0.889449025254005,
+            "speed_mps": 1.0,
+            "steering_rad": -0.020974670320216254,
+            "time_s": 6.499999999999993
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.020974670320216254
+          }
+        },
+        {
+          "state": {
+            "x": 788.2958892372762,
+            "y": 1263.648833363707,
+            "yaw_rad": 0.8886897868428836,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0200184623843412,
+            "time_s": 6.5999999999999925
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0200184623843412
+          }
+        },
+        {
+          "state": {
+            "x": 788.3589602964067,
+            "y": 1263.7264351746603,
+            "yaw_rad": 0.887965710747336,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01907666650294823,
+            "time_s": 6.699999999999992
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01907666650294823
+          }
+        },
+        {
+          "state": {
+            "x": 788.422086379163,
+            "y": 1263.8039922328433,
+            "yaw_rad": 0.8872712791341808,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018418247246411102,
+            "time_s": 6.799999999999992
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018418247246411102
+          }
+        },
+        {
+          "state": {
+            "x": 788.4852658117123,
+            "y": 1263.8815058375556,
+            "yaw_rad": 0.8865895705081162,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01838986224911816,
+            "time_s": 6.8999999999999915
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01838986224911816
+          }
+        },
+        {
+          "state": {
+            "x": 788.5484980499863,
+            "y": 1263.9589763716715,
+            "yaw_rad": 0.8859084113976188,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388583447364156,
+            "time_s": 6.999999999999991
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388583447364156
+          }
+        },
+        {
+          "state": {
+            "x": 788.6117830423867,
+            "y": 1264.0364038173884,
+            "yaw_rad": 0.885227277094236,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01838852311789669,
+            "time_s": 7.099999999999991
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01838852311789669
+          }
+        },
+        {
+          "state": {
+            "x": 788.6751207585468,
+            "y": 1264.1137881396057,
+            "yaw_rad": 0.8845461439637754,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388520130956654,
+            "time_s": 7.19999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388520130956654
+          }
+        },
+        {
+          "state": {
+            "x": 788.7385111690336,
+            "y": 1264.1911293024602,
+            "yaw_rad": 0.8838650108915287,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519975406328,
+            "time_s": 7.29999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519975406328
+          }
+        },
+        {
+          "state": {
+            "x": 788.8019542444353,
+            "y": 1264.2684272700724,
+            "yaw_rad": 0.883183877822324,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966754523,
+            "time_s": 7.39999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966754523
+          }
+        },
+        {
+          "state": {
+            "x": 788.8654499553179,
+            "y": 1264.3456820065803,
+            "yaw_rad": 0.8825027447532854,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966421005,
+            "time_s": 7.499999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966421005
+          }
+        },
+        {
+          "state": {
+            "x": 788.928998272223,
+            "y": 1264.4228934761422,
+            "yaw_rad": 0.8818216116842521,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966463568,
+            "time_s": 7.599999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966463568
+          }
+        },
+        {
+          "state": {
+            "x": 788.9925991656679,
+            "y": 1264.5000616429365,
+            "yaw_rad": 0.8811404786152162,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966574444,
+            "time_s": 7.699999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966574444
+          }
+        },
+        {
+          "state": {
+            "x": 789.0562526061454,
+            "y": 1264.5771864711617,
+            "yaw_rad": 0.8804593455461767,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966654953,
+            "time_s": 7.799999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966654953
+          }
+        },
+        {
+          "state": {
+            "x": 789.1199585641242,
+            "y": 1264.654267925036,
+            "yaw_rad": 0.8797782124771336,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966789054,
+            "time_s": 7.899999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966789054
+          }
+        },
+        {
+          "state": {
+            "x": 789.1837170100481,
+            "y": 1264.7313059687986,
+            "yaw_rad": 0.8790970794080932,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966488527,
+            "time_s": 7.999999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966488527
+          }
+        },
+        {
+          "state": {
+            "x": 789.2475279143371,
+            "y": 1264.8083005667079,
+            "yaw_rad": 0.8784159463390537,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966738247,
+            "time_s": 8.099999999999987
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966738247
+          }
+        },
+        {
+          "state": {
+            "x": 789.3113912473864,
+            "y": 1264.885251683043,
+            "yaw_rad": 0.8777348132700071,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966876363,
+            "time_s": 8.199999999999987
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966876363
+          }
+        },
+        {
+          "state": {
+            "x": 789.3753069795673,
+            "y": 1264.962159282103,
+            "yaw_rad": 0.8770536802009499,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519967326145,
+            "time_s": 8.299999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519967326145
+          }
+        },
+        {
+          "state": {
+            "x": 789.4392750812266,
+            "y": 1265.039023328207,
+            "yaw_rad": 0.876372547131882,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519967444474,
+            "time_s": 8.399999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519967444474
+          }
+        },
+        {
+          "state": {
+            "x": 789.5032955226867,
+            "y": 1265.1158437856948,
+            "yaw_rad": 0.8756914140628291,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966511564,
+            "time_s": 8.499999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966511564
+          }
+        },
+        {
+          "state": {
+            "x": 789.5673682742457,
+            "y": 1265.1926206189262,
+            "yaw_rad": 0.8750102809937994,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.599999999999985
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.6250784512155,
+            "y": 1265.2616824406546,
+            "yaw_rad": 0.8743972612316782,
+            "speed_mps": 0.8,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.699999999999985
+          },
+          "control": {
+            "acceleration_mps2": -1.9999999999999996,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.6699934075409,
+            "y": 1265.3153727247427,
+            "yaw_rad": 0.8739204680833614,
+            "speed_mps": 0.6000000000000001,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.799999999999985
+          },
+          "control": {
+            "acceleration_mps2": -1.9999999999999996,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7020911896261,
+            "y": 1265.353709813326,
+            "yaw_rad": 0.8735799015488492,
+            "speed_mps": 0.4000000000000001,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.899999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7213561252601,
+            "y": 1265.3767068186069,
+            "yaw_rad": 0.8733755616281424,
+            "speed_mps": 0.20000000000000007,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.999999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 5.551115123125783e-17,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.099999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.199999999999983
+          },
+          "control": {
+            "acceleration_mps2": -5.551115123125783e-16,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.299999999999983
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.399999999999983
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.499999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.599999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.699999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.799999999999981
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.89999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.99999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.09999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.19999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.29999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.399999999999979
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.499999999999979
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.599999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.699999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.799999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.899999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.999999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 11.099999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 11.199999999999976
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        }
+      ],
+      "actual_execution": false,
+      "actual_arrival_credit": false,
+      "gt_in_inference": false,
+      "qwen_used": true,
+      "output_mode": "timed_trajectory",
+      "map_sha256": "17939122b940d7faff50fa7ff623ded7f739549a781c32dff1ecd1ac7bebca02",
+      "path_length_m": 8.349999453223045,
+      "selected_lane_tokens": [
+        "d5abdf79-b891-4462-a650-9120d6a0762c",
+        "7a419642-f630-499a-a891-f45f7eb7c995"
+      ],
+      "duration_s": 0.13320043299972895,
+      "visual_trace": [
+        {
+          "id": "track-00000001",
+          "category": "car",
+          "color": "unknown",
+          "evidence": null,
+          "reason": "eligible"
+        }
+      ],
+      "query_target": "track-00000001",
+      "confirmed_target": "track-00000001",
+      "frame": "scene-0386:6",
+      "arm": 0,
+      "extra_id": 21,
+      "text": "在前面那辆停着的黑车旁边停一下。",
+      "correct_target": true,
+      "terminal_2_to_8_m": true,
+      "control_valid": true,
+      "body_clear": true,
+      "correct_clear_near_route": true,
+      "assigned_identity": "c9130a4001ad4a90a93c04ac5a2e578c",
+      "first_candidate": "track-00000001",
+      "first_correct": true,
+      "covered": true,
+      "model_intent": {
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "black",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      }
+    },
+    {
+      "task_id": "reference:scene-0386-main-06",
+      "scene": "scene-0386",
+      "frame_idx": 6,
+      "status": "VERIFIED_PREDICTED_ROUTE",
+      "selected_node_id": "track-00000001",
+      "selected_prediction_index": 0,
+      "selected": {
+        "node_id": "track-00000001",
+        "category": "car",
+        "center": [
+          796.1729998360988,
+          1270.069994328504,
+          0.8257013083661736
+        ],
+        "extent": [
+          2.245132040837234,
+          4.051726477348666,
+          1.791057941881771
+        ],
+        "num_detections": 6,
+        "motion_state": "static",
+        "velocity_mps": 0.39447594946739484,
+        "last_seen_frame": 6,
+        "timestamp_s": 1533281881.147423,
+        "depth_evidence": [
+          {
+            "mask_pixels": 30442,
+            "valid_pixels": 73,
+            "retained_pixels": 70,
+            "source": "current_projected_lidar",
+            "units": "m",
+            "robust_filter": true,
+            "selection": "support_core_dispersion_past_depth",
+            "cluster_scores": [
+              {
+                "points": 70,
+                "median_m": 12.99,
+                "spread_m": 0.6122499999999995,
+                "core": 0.7181858116581991,
+                "past_depth_cost": 0.23367682854604332,
+                "score": 2.640849835905835
+              },
+              {
+                "points": 2,
+                "median_m": 29.866999999999997,
+                "spread_m": 0.02699999999999747,
+                "core": 0.5338791767248847,
+                "past_depth_cost": 4.0,
+                "score": -0.9208646789410602
+              },
+              {
+                "points": 1,
+                "median_m": 46.125,
+                "spread_m": 0.0,
+                "core": 0.5477779935264937,
+                "past_depth_cost": 4.0,
+                "score": -1.1056484161935336
+              }
+            ],
+            "cluster_count": 3,
+            "selected_cluster": 0,
+            "depth_quantiles_m": [
+              12.588,
+              12.616900000000001,
+              12.99,
+              14.152400000000002,
+              16.588
+            ],
+            "support_fraction": 0.958904109589041,
+            "sufficient_support": true
+          }
+        ],
+        "source_index": 1,
+        "position_covariance_diag": [
+          0.29664263955805087,
+          0.30165366097865115,
+          0.2948283964115681
+        ],
+        "position_source": "reliable_current_dense_lidar",
+        "prediction_age_s": 0.0,
+        "dense_object_timestamp_s": 1533281881.147423,
+        "state_last_measurement_timestamp_s": 1533281881.147423,
+        "render_timestamp_s": 1533281881.147423,
+        "state_measurement_age_s": 0.0,
+        "visual_color": "unknown",
+        "visual_body": "unknown",
+        "evidence": "scene-0386:6:CAM_FRONT:1533281881.112460:0"
+      },
+      "semantic_candidates": [
+        {
+          "prediction_index": 0,
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "semantic_score": 0.8386408686965492
+        }
+      ],
+      "planning_attempts": [
+        {
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "proposal": {
+            "goal_xy": [
+              788.5039138509628,
+              1263.8929899163195
+            ],
+            "goal_yaw": 0.8831160584609243,
+            "lane_tokens": [
+              "d5abdf79-b891-4462-a650-9120d6a0762c"
+            ],
+            "map_length_m": 6.4935807705547335,
+            "distance_to_predicted_target_m": 7.751702825241284
+          },
+          "failure": null,
+          "expanded": 63,
+          "duration_s": 0.022528475001308834,
+          "independently_verified": false,
+          "independent_sweep": {
+            "passed": true,
+            "violations": [],
+            "audited_states": 90,
+            "audited_intervals": 89,
+            "geometry": "rear_axle_rectangular_body_and_conservative_continuous_sweep",
+            "dynamic_safety_claim": false
+          },
+          "directed_route_verified": true,
+          "predicted_terminal_verified": false
+        },
+        {
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "proposal": {
+            "goal_xy": [
+              789.9326336809339,
+              1265.6282891122873
+            ],
+            "goal_yaw": 0.880868278248264,
+            "lane_tokens": [
+              "d5abdf79-b891-4462-a650-9120d6a0762c",
+              "7a419642-f630-499a-a891-f45f7eb7c995"
+            ],
+            "map_length_m": 8.741358729592923,
+            "distance_to_predicted_target_m": 5.659343661562185
+          },
+          "failure": null,
+          "expanded": 86,
+          "duration_s": 0.03267019099803292,
+          "independently_verified": true,
+          "independent_sweep": {
+            "passed": true,
+            "violations": [],
+            "audited_states": 113,
+            "audited_intervals": 112,
+            "geometry": "rear_axle_rectangular_body_and_conservative_continuous_sweep",
+            "dynamic_safety_claim": false
+          },
+          "directed_route_verified": true,
+          "predicted_terminal_verified": true
+        }
+      ],
+      "predicted_rows": [
+        {
+          "state": {
+            "x": 784.5968187539993,
+            "y": 1258.7994598757145,
+            "yaw_rad": 0.9085396915704413,
+            "speed_mps": 0.0,
+            "steering_rad": 0.0,
+            "time_s": 0.0
+          },
+          "control": null
+        },
+        {
+          "state": {
+            "x": 784.5998931644025,
+            "y": 1258.8034029710302,
+            "yaw_rad": 0.9085800991215933,
+            "speed_mps": 0.1,
+            "steering_rad": 0.043633231299858244,
+            "time_s": 0.1
+          },
+          "control": {
+            "acceleration_mps2": 1.0,
+            "steering_command_rad": 0.043633231299858244
+          }
+        },
+        {
+          "state": {
+            "x": 784.6091140026758,
+            "y": 1258.8152341222442,
+            "yaw_rad": 0.908944229470567,
+            "speed_mps": 0.2,
+            "steering_rad": 0.08726646259971649,
+            "time_s": 0.2
+          },
+          "control": {
+            "acceleration_mps2": 1.0,
+            "steering_command_rad": 0.08726646259971649
+          }
+        },
+        {
+          "state": {
+            "x": 784.6244689415026,
+            "y": 1258.8349629287197,
+            "yaw_rad": 0.9099109296584,
+            "speed_mps": 0.30000000000000004,
+            "steering_rad": 0.12078702707220344,
+            "time_s": 0.30000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 1.0000000000000002,
+            "steering_command_rad": 0.12078702707220344
+          }
+        },
+        {
+          "state": {
+            "x": 784.6459309868637,
+            "y": 1258.8626103582837,
+            "yaw_rad": 0.9114677737450902,
+            "speed_mps": 0.4,
+            "steering_rad": 0.11826680249619477,
+            "time_s": 0.4
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.11826680249619477
+          }
+        },
+        {
+          "state": {
+            "x": 784.6734627341613,
+            "y": 1258.898205333369,
+            "yaw_rad": 0.913414330106642,
+            "speed_mps": 0.5,
+            "steering_rad": 0.11426647452472627,
+            "time_s": 0.5
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.11426647452472627
+          }
+        },
+        {
+          "state": {
+            "x": 784.7070205183412,
+            "y": 1258.9417814025412,
+            "yaw_rad": 0.9156995626187667,
+            "speed_mps": 0.6,
+            "steering_rad": 0.10916760670940143,
+            "time_s": 0.6
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.10916760670940143
+          }
+        },
+        {
+          "state": {
+            "x": 784.7465547402593,
+            "y": 1258.9933763924448,
+            "yaw_rad": 0.91826331457617,
+            "speed_mps": 0.7,
+            "steering_rad": 0.10302128160315588,
+            "time_s": 0.7
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.10302128160315588
+          }
+        },
+        {
+          "state": {
+            "x": 784.7920121622656,
+            "y": 1259.0530305556094,
+            "yaw_rad": 0.9210352420378749,
+            "speed_mps": 0.7999999999999999,
+            "steering_rad": 0.09589896245350811,
+            "time_s": 0.7999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.09589896245350811
+          }
+        },
+        {
+          "state": {
+            "x": 784.8433385901837,
+            "y": 1259.1207844686285,
+            "yaw_rad": 0.9239364588500303,
+            "speed_mps": 0.8999999999999999,
+            "steering_rad": 0.08789450214206725,
+            "time_s": 0.8999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.08789450214206725
+          }
+        },
+        {
+          "state": {
+            "x": 784.9004818243294,
+            "y": 1259.19667678885,
+            "yaw_rad": 0.9268814433724621,
+            "speed_mps": 0.9999999999999999,
+            "steering_rad": 0.07911534170893672,
+            "time_s": 0.9999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.07911534170893672
+          }
+        },
+        {
+          "state": {
+            "x": 784.9604044674616,
+            "y": 1259.2767347084502,
+            "yaw_rad": 0.9296417386331353,
+            "speed_mps": 1.0,
+            "steering_rad": 0.06966554541914771,
+            "time_s": 1.0999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 1.1102230246251565e-15,
+            "steering_command_rad": 0.06966554541914771
+          }
+        },
+        {
+          "state": {
+            "x": 785.0201200309441,
+            "y": 1259.3569472177342,
+            "yaw_rad": 0.9320498096909695,
+            "speed_mps": 1.0,
+            "steering_rad": 0.06018752027453181,
+            "time_s": 1.2
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.06018752027453181
+          }
+        },
+        {
+          "state": {
+            "x": 785.0796560405753,
+            "y": 1259.4372930950572,
+            "yaw_rad": 0.9341150667548463,
+            "speed_mps": 1.0,
+            "steering_rad": 0.05122098578311496,
+            "time_s": 1.3
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.05122098578311496
+          }
+        },
+        {
+          "state": {
+            "x": 785.1390389973278,
+            "y": 1259.5177521648914,
+            "yaw_rad": 0.9358570527972363,
+            "speed_mps": 1.0,
+            "steering_rad": 0.042776988440646445,
+            "time_s": 1.4000000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.042776988440646445
+          }
+        },
+        {
+          "state": {
+            "x": 785.1982939371344,
+            "y": 1259.5983055657161,
+            "yaw_rad": 0.9372954242763027,
+            "speed_mps": 1.0,
+            "steering_rad": 0.03485605743101366,
+            "time_s": 1.5000000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.03485605743101366
+          }
+        },
+        {
+          "state": {
+            "x": 785.2574444275996,
+            "y": 1259.6789356988456,
+            "yaw_rad": 0.9384491574448548,
+            "speed_mps": 1.0,
+            "steering_rad": 0.027425393487754038,
+            "time_s": 1.6000000000000003
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.027425393487754038
+          }
+        },
+        {
+          "state": {
+            "x": 785.3165125971516,
+            "y": 1259.7596261610418,
+            "yaw_rad": 0.9393366328239123,
+            "speed_mps": 1.0,
+            "steering_rad": 0.020489108035815648,
+            "time_s": 1.7000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.020489108035815648
+          }
+        },
+        {
+          "state": {
+            "x": 785.3755191552018,
+            "y": 1259.8403616908074,
+            "yaw_rad": 0.939975861548378,
+            "speed_mps": 1.0,
+            "steering_rad": 0.014025816265529185,
+            "time_s": 1.8000000000000005
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.014025816265529185
+          }
+        },
+        {
+          "state": {
+            "x": 785.4344834238469,
+            "y": 1259.9211281125697,
+            "yaw_rad": 0.9403840504810104,
+            "speed_mps": 1.0,
+            "steering_rad": 0.008015493712020772,
+            "time_s": 1.9000000000000006
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.008015493712020772
+          }
+        },
+        {
+          "state": {
+            "x": 785.4934233756386,
+            "y": 1260.0019122821295,
+            "yaw_rad": 0.9405779557908645,
+            "speed_mps": 1.0,
+            "steering_rad": 0.0024552973531324846,
+            "time_s": 2.0000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.0024552973531324846
+          }
+        },
+        {
+          "state": {
+            "x": 785.552355670272,
+            "y": 1260.0827020379727,
+            "yaw_rad": 0.9405736169413546,
+            "speed_mps": 1.0,
+            "steering_rad": -0.002689595225615366,
+            "time_s": 2.1000000000000005
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.002689595225615366
+          }
+        },
+        {
+          "state": {
+            "x": 785.6112957022361,
+            "y": 1260.163486149052,
+            "yaw_rad": 0.9403864046300319,
+            "speed_mps": 1.0,
+            "steering_rad": -0.007419783487093838,
+            "time_s": 2.2000000000000006
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.007419783487093838
+          }
+        },
+        {
+          "state": {
+            "x": 785.6702576378765,
+            "y": 1260.2442542742033,
+            "yaw_rad": 0.9400312809040852,
+            "speed_mps": 1.0,
+            "steering_rad": -0.011756310068916554,
+            "time_s": 2.3000000000000007
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.011756310068916554
+          }
+        },
+        {
+          "state": {
+            "x": 785.7292544604376,
+            "y": 1260.3249969191431,
+            "yaw_rad": 0.9395223818359932,
+            "speed_mps": 1.0,
+            "steering_rad": -0.015722510405745696,
+            "time_s": 2.400000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.015722510405745696
+          }
+        },
+        {
+          "state": {
+            "x": 785.7882980193941,
+            "y": 1260.4057053932627,
+            "yaw_rad": 0.9388733628070662,
+            "speed_mps": 1.0,
+            "steering_rad": -0.019320930478906685,
+            "time_s": 2.500000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.019320930478906685
+          }
+        },
+        {
+          "state": {
+            "x": 785.8473990752162,
+            "y": 1260.4863717722485,
+            "yaw_rad": 0.9380971954942279,
+            "speed_mps": 1.0,
+            "steering_rad": -0.022585970302923163,
+            "time_s": 2.600000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.022585970302923163
+          }
+        },
+        {
+          "state": {
+            "x": 785.9065673529963,
+            "y": 1260.5669888563123,
+            "yaw_rad": 0.9372061757441692,
+            "speed_mps": 1.0,
+            "steering_rad": -0.025519816984987384,
+            "time_s": 2.700000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.025519816984987384
+          }
+        },
+        {
+          "state": {
+            "x": 785.9658115851919,
+            "y": 1260.6475501381308,
+            "yaw_rad": 0.9362122058224305,
+            "speed_mps": 1.0,
+            "steering_rad": -0.028141678306131842,
+            "time_s": 2.800000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.028141678306131842
+          }
+        },
+        {
+          "state": {
+            "x": 786.0251395599489,
+            "y": 1260.728049768122,
+            "yaw_rad": 0.9351263905302236,
+            "speed_mps": 1.0,
+            "steering_rad": -0.030475557731414207,
+            "time_s": 2.9000000000000012
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.030475557731414207
+          }
+        },
+        {
+          "state": {
+            "x": 786.0845581725604,
+            "y": 1260.8084825185438,
+            "yaw_rad": 0.9339593764762331,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03252235773011722,
+            "time_s": 3.0000000000000013
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03252235773011722
+          }
+        },
+        {
+          "state": {
+            "x": 786.1440734702251,
+            "y": 1260.8888437533917,
+            "yaw_rad": 0.9327211894756733,
+            "speed_mps": 1.0,
+            "steering_rad": -0.034314847849211086,
+            "time_s": 3.1000000000000014
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.034314847849211086
+          }
+        },
+        {
+          "state": {
+            "x": 786.2036907043397,
+            "y": 1260.9691293933795,
+            "yaw_rad": 0.9314212175318364,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03585483124002761,
+            "time_s": 3.2000000000000015
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03585483124002761
+          }
+        },
+        {
+          "state": {
+            "x": 786.2634143718192,
+            "y": 1261.0493358894876,
+            "yaw_rad": 0.9300685063057124,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0371591209944969,
+            "time_s": 3.3000000000000016
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0371591209944969
+          }
+        },
+        {
+          "state": {
+            "x": 786.3232482605473,
+            "y": 1261.1294601937466,
+            "yaw_rad": 0.9286713644705493,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03825078193877292,
+            "time_s": 3.4000000000000017
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03825078193877292
+          }
+        },
+        {
+          "state": {
+            "x": 786.383195497261,
+            "y": 1261.2094997283377,
+            "yaw_rad": 0.9272376994141771,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0391284985947823,
+            "time_s": 3.5000000000000018
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0391284985947823
+          }
+        },
+        {
+          "state": {
+            "x": 786.443258587624,
+            "y": 1261.2894523605198,
+            "yaw_rad": 0.9257748766614959,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03982289368075366,
+            "time_s": 3.600000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03982289368075366
+          }
+        },
+        {
+          "state": {
+            "x": 786.5034394630846,
+            "y": 1261.3693163723815,
+            "yaw_rad": 0.9242896900307773,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04033423821239656,
+            "time_s": 3.700000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04033423821239656
+          }
+        },
+        {
+          "state": {
+            "x": 786.5637395167804,
+            "y": 1261.4490904386357,
+            "yaw_rad": 0.9227886635210121,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040676859264044456,
+            "time_s": 3.800000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040676859264044456
+          }
+        },
+        {
+          "state": {
+            "x": 786.6241596428313,
+            "y": 1261.528773601634,
+            "yaw_rad": 0.9212776620790946,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04087199540208392,
+            "time_s": 3.900000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04087199540208392
+          }
+        },
+        {
+          "state": {
+            "x": 786.684700277703,
+            "y": 1261.608365244509,
+            "yaw_rad": 0.9197622255094817,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04091595703642633,
+            "time_s": 4.000000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04091595703642633
+          }
+        },
+        {
+          "state": {
+            "x": 786.745361433359,
+            "y": 1261.6878650701838,
+            "yaw_rad": 0.9182474365762241,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040837081466253214,
+            "time_s": 4.100000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040837081466253214
+          }
+        },
+        {
+          "state": {
+            "x": 786.8061427368636,
+            "y": 1261.7672730751035,
+            "yaw_rad": 0.9167378865514006,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0406335267849408,
+            "time_s": 4.200000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0406335267849408
+          }
+        },
+        {
+          "state": {
+            "x": 786.8670434591077,
+            "y": 1261.8465895308702,
+            "yaw_rad": 0.9152379787352842,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040317260220313414,
+            "time_s": 4.300000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040317260220313414
+          }
+        },
+        {
+          "state": {
+            "x": 786.9280625466698,
+            "y": 1261.925814963099,
+            "yaw_rad": 0.91375154154131,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03990729358201448,
+            "time_s": 4.4
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03990729358201448
+          }
+        },
+        {
+          "state": {
+            "x": 786.9891986556227,
+            "y": 1262.0049501283725,
+            "yaw_rad": 0.9122821616218868,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03939763172761745,
+            "time_s": 4.5
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03939763172761745
+          }
+        },
+        {
+          "state": {
+            "x": 787.050450177172,
+            "y": 1262.0839959970688,
+            "yaw_rad": 0.9108330519516175,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0388143966905812,
+            "time_s": 4.6
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0388143966905812
+          }
+        },
+        {
+          "state": {
+            "x": 787.1118152696872,
+            "y": 1262.1629537308631,
+            "yaw_rad": 0.9094070176387055,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03815343692575199,
+            "time_s": 4.699999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03815343692575199
+          }
+        },
+        {
+          "state": {
+            "x": 787.1732918799617,
+            "y": 1262.2418246681925,
+            "yaw_rad": 0.9080067580104263,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03742458706326417,
+            "time_s": 4.799999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03742458706326417
+          }
+        },
+        {
+          "state": {
+            "x": 787.2348777676588,
+            "y": 1262.3206103069047,
+            "yaw_rad": 0.9066344797826389,
+            "speed_mps": 1.0,
+            "steering_rad": -0.036644555237732315,
+            "time_s": 4.899999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.036644555237732315
+          }
+        },
+        {
+          "state": {
+            "x": 787.2965705317248,
+            "y": 1262.399312285028,
+            "yaw_rad": 0.9052922298386408,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03580523451834494,
+            "time_s": 4.999999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03580523451834494
+          }
+        },
+        {
+          "state": {
+            "x": 787.3583676289275,
+            "y": 1262.477932367362,
+            "yaw_rad": 0.9039817582471645,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03493072226397494,
+            "time_s": 5.099999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03493072226397494
+          }
+        },
+        {
+          "state": {
+            "x": 787.4202663988809,
+            "y": 1262.5564724266867,
+            "yaw_rad": 0.9027044868111185,
+            "speed_mps": 1.0,
+            "steering_rad": -0.034014611559093695,
+            "time_s": 5.1999999999999975
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.034014611559093695
+          }
+        },
+        {
+          "state": {
+            "x": 787.4822640784223,
+            "y": 1262.634934433063,
+            "yaw_rad": 0.9014618079678502,
+            "speed_mps": 1.0,
+            "steering_rad": -0.033064881753692175,
+            "time_s": 5.299999999999997
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.033064881753692175
+          }
+        },
+        {
+          "state": {
+            "x": 787.5443578193822,
+            "y": 1262.7133204402287,
+            "yaw_rad": 0.9002546966217091,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03209606530603267,
+            "time_s": 5.399999999999997
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03209606530603267
+          }
+        },
+        {
+          "state": {
+            "x": 787.6065447084246,
+            "y": 1262.791632570127,
+            "yaw_rad": 0.8990840426938611,
+            "speed_mps": 1.0,
+            "steering_rad": -0.031098207783225553,
+            "time_s": 5.4999999999999964
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.031098207783225553
+          }
+        },
+        {
+          "state": {
+            "x": 787.6688217794135,
+            "y": 1262.8698730031415,
+            "yaw_rad": 0.8979505065663727,
+            "speed_mps": 1.0,
+            "steering_rad": -0.030093641835418614,
+            "time_s": 5.599999999999996
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.030093641835418614
+          }
+        },
+        {
+          "state": {
+            "x": 787.7311860324351,
+            "y": 1262.9480439628646,
+            "yaw_rad": 0.8968544913821992,
+            "speed_mps": 1.0,
+            "steering_rad": -0.029073910921108156,
+            "time_s": 5.699999999999996
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.029073910921108156
+          }
+        },
+        {
+          "state": {
+            "x": 787.7936344422882,
+            "y": 1263.0261477090867,
+            "yaw_rad": 0.8957964379274097,
+            "speed_mps": 1.0,
+            "steering_rad": -0.028045440672564977,
+            "time_s": 5.799999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.028045440672564977
+          }
+        },
+        {
+          "state": {
+            "x": 787.8561639706426,
+            "y": 1263.1041865277398,
+            "yaw_rad": 0.8947764343660234,
+            "speed_mps": 1.0,
+            "steering_rad": -0.027020832658674887,
+            "time_s": 5.899999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.027020832658674887
+          }
+        },
+        {
+          "state": {
+            "x": 787.9187715803996,
+            "y": 1263.1821627189593,
+            "yaw_rad": 0.8937945485638892,
+            "speed_mps": 1.0,
+            "steering_rad": -0.025988584136719083,
+            "time_s": 5.999999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.025988584136719083
+          }
+        },
+        {
+          "state": {
+            "x": 787.9814542430028,
+            "y": 1263.2600785906836,
+            "yaw_rad": 0.8928506750218075,
+            "speed_mps": 1.0,
+            "steering_rad": -0.024969557217769094,
+            "time_s": 6.099999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.024969557217769094
+          }
+        },
+        {
+          "state": {
+            "x": 788.0442089525974,
+            "y": 1263.337936446674,
+            "yaw_rad": 0.8919445112028308,
+            "speed_mps": 1.0,
+            "steering_rad": -0.023953528682802712,
+            "time_s": 6.199999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.023953528682802712
+          }
+        },
+        {
+          "state": {
+            "x": 788.1070327297551,
+            "y": 1263.415738582858,
+            "yaw_rad": 0.891075848146281,
+            "speed_mps": 1.0,
+            "steering_rad": -0.022945678106775665,
+            "time_s": 6.299999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.022945678106775665
+          }
+        },
+        {
+          "state": {
+            "x": 788.1699226291503,
+            "y": 1263.4934872804527,
+            "yaw_rad": 0.8902441778239352,
+            "speed_mps": 1.0,
+            "steering_rad": -0.021956973204668054,
+            "time_s": 6.399999999999993
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.021956973204668054
+          }
+        },
+        {
+          "state": {
+            "x": 788.2328757495696,
+            "y": 1263.5711847971606,
+            "yaw_rad": 0.889449025254005,
+            "speed_mps": 1.0,
+            "steering_rad": -0.020974670320216254,
+            "time_s": 6.499999999999993
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.020974670320216254
+          }
+        },
+        {
+          "state": {
+            "x": 788.2958892372762,
+            "y": 1263.648833363707,
+            "yaw_rad": 0.8886897868428836,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0200184623843412,
+            "time_s": 6.5999999999999925
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0200184623843412
+          }
+        },
+        {
+          "state": {
+            "x": 788.3589602964067,
+            "y": 1263.7264351746603,
+            "yaw_rad": 0.887965710747336,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01907666650294823,
+            "time_s": 6.699999999999992
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01907666650294823
+          }
+        },
+        {
+          "state": {
+            "x": 788.422086379163,
+            "y": 1263.8039922328433,
+            "yaw_rad": 0.8872712791341808,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018418247246411102,
+            "time_s": 6.799999999999992
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018418247246411102
+          }
+        },
+        {
+          "state": {
+            "x": 788.4852658117123,
+            "y": 1263.8815058375556,
+            "yaw_rad": 0.8865895705081162,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01838986224911816,
+            "time_s": 6.8999999999999915
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01838986224911816
+          }
+        },
+        {
+          "state": {
+            "x": 788.5484980499863,
+            "y": 1263.9589763716715,
+            "yaw_rad": 0.8859084113976188,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388583447364156,
+            "time_s": 6.999999999999991
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388583447364156
+          }
+        },
+        {
+          "state": {
+            "x": 788.6117830423867,
+            "y": 1264.0364038173884,
+            "yaw_rad": 0.885227277094236,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01838852311789669,
+            "time_s": 7.099999999999991
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01838852311789669
+          }
+        },
+        {
+          "state": {
+            "x": 788.6751207585468,
+            "y": 1264.1137881396057,
+            "yaw_rad": 0.8845461439637754,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388520130956654,
+            "time_s": 7.19999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388520130956654
+          }
+        },
+        {
+          "state": {
+            "x": 788.7385111690336,
+            "y": 1264.1911293024602,
+            "yaw_rad": 0.8838650108915287,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519975406328,
+            "time_s": 7.29999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519975406328
+          }
+        },
+        {
+          "state": {
+            "x": 788.8019542444353,
+            "y": 1264.2684272700724,
+            "yaw_rad": 0.883183877822324,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966754523,
+            "time_s": 7.39999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966754523
+          }
+        },
+        {
+          "state": {
+            "x": 788.8654499553179,
+            "y": 1264.3456820065803,
+            "yaw_rad": 0.8825027447532854,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966421005,
+            "time_s": 7.499999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966421005
+          }
+        },
+        {
+          "state": {
+            "x": 788.928998272223,
+            "y": 1264.4228934761422,
+            "yaw_rad": 0.8818216116842521,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966463568,
+            "time_s": 7.599999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966463568
+          }
+        },
+        {
+          "state": {
+            "x": 788.9925991656679,
+            "y": 1264.5000616429365,
+            "yaw_rad": 0.8811404786152162,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966574444,
+            "time_s": 7.699999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966574444
+          }
+        },
+        {
+          "state": {
+            "x": 789.0562526061454,
+            "y": 1264.5771864711617,
+            "yaw_rad": 0.8804593455461767,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966654953,
+            "time_s": 7.799999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966654953
+          }
+        },
+        {
+          "state": {
+            "x": 789.1199585641242,
+            "y": 1264.654267925036,
+            "yaw_rad": 0.8797782124771336,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966789054,
+            "time_s": 7.899999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966789054
+          }
+        },
+        {
+          "state": {
+            "x": 789.1837170100481,
+            "y": 1264.7313059687986,
+            "yaw_rad": 0.8790970794080932,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966488527,
+            "time_s": 7.999999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966488527
+          }
+        },
+        {
+          "state": {
+            "x": 789.2475279143371,
+            "y": 1264.8083005667079,
+            "yaw_rad": 0.8784159463390537,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966738247,
+            "time_s": 8.099999999999987
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966738247
+          }
+        },
+        {
+          "state": {
+            "x": 789.3113912473864,
+            "y": 1264.885251683043,
+            "yaw_rad": 0.8777348132700071,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966876363,
+            "time_s": 8.199999999999987
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966876363
+          }
+        },
+        {
+          "state": {
+            "x": 789.3753069795673,
+            "y": 1264.962159282103,
+            "yaw_rad": 0.8770536802009499,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519967326145,
+            "time_s": 8.299999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519967326145
+          }
+        },
+        {
+          "state": {
+            "x": 789.4392750812266,
+            "y": 1265.039023328207,
+            "yaw_rad": 0.876372547131882,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519967444474,
+            "time_s": 8.399999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519967444474
+          }
+        },
+        {
+          "state": {
+            "x": 789.5032955226867,
+            "y": 1265.1158437856948,
+            "yaw_rad": 0.8756914140628291,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966511564,
+            "time_s": 8.499999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966511564
+          }
+        },
+        {
+          "state": {
+            "x": 789.5673682742457,
+            "y": 1265.1926206189262,
+            "yaw_rad": 0.8750102809937994,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.599999999999985
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.6250784512155,
+            "y": 1265.2616824406546,
+            "yaw_rad": 0.8743972612316782,
+            "speed_mps": 0.8,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.699999999999985
+          },
+          "control": {
+            "acceleration_mps2": -1.9999999999999996,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.6699934075409,
+            "y": 1265.3153727247427,
+            "yaw_rad": 0.8739204680833614,
+            "speed_mps": 0.6000000000000001,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.799999999999985
+          },
+          "control": {
+            "acceleration_mps2": -1.9999999999999996,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7020911896261,
+            "y": 1265.353709813326,
+            "yaw_rad": 0.8735799015488492,
+            "speed_mps": 0.4000000000000001,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.899999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7213561252601,
+            "y": 1265.3767068186069,
+            "yaw_rad": 0.8733755616281424,
+            "speed_mps": 0.20000000000000007,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.999999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 5.551115123125783e-17,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.099999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.199999999999983
+          },
+          "control": {
+            "acceleration_mps2": -5.551115123125783e-16,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.299999999999983
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.399999999999983
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.499999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.599999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.699999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.799999999999981
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.89999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.99999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.09999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.19999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.29999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.399999999999979
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.499999999999979
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.599999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.699999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.799999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.899999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.999999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 11.099999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 11.199999999999976
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        }
+      ],
+      "actual_execution": false,
+      "actual_arrival_credit": false,
+      "gt_in_inference": false,
+      "qwen_used": true,
+      "output_mode": "timed_trajectory",
+      "map_sha256": "17939122b940d7faff50fa7ff623ded7f739549a781c32dff1ecd1ac7bebca02",
+      "path_length_m": 8.349999453223045,
+      "selected_lane_tokens": [
+        "d5abdf79-b891-4462-a650-9120d6a0762c",
+        "7a419642-f630-499a-a891-f45f7eb7c995"
+      ],
+      "duration_s": 0.1341060680024384,
+      "visual_trace": [
+        {
+          "id": "track-00000001",
+          "category": "car",
+          "color": "unknown",
+          "evidence": "scene-0386:6:CAM_FRONT:1533281881.112460:0",
+          "reason": "eligible"
+        }
+      ],
+      "query_target": "track-00000001",
+      "confirmed_target": "track-00000001",
+      "frame": "scene-0386:6",
+      "arm": 1,
+      "extra_id": 21,
+      "text": "在前面那辆停着的黑车旁边停一下。",
+      "correct_target": true,
+      "terminal_2_to_8_m": true,
+      "control_valid": true,
+      "body_clear": true,
+      "correct_clear_near_route": true,
+      "assigned_identity": "c9130a4001ad4a90a93c04ac5a2e578c",
+      "first_candidate": "track-00000001",
+      "first_correct": true,
+      "covered": true,
+      "model_intent": {
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "black",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      }
+    },
+    {
+      "task_id": "reference:scene-0386-main-06",
+      "scene": "scene-0386",
+      "frame_idx": 6,
+      "status": "VERIFIED_PREDICTED_ROUTE",
+      "selected_node_id": "track-00000001",
+      "selected_prediction_index": 0,
+      "selected": {
+        "node_id": "track-00000001",
+        "category": "car",
+        "center": [
+          796.1729998360988,
+          1270.069994328504,
+          0.8257013083661736
+        ],
+        "extent": [
+          2.245132040837234,
+          4.051726477348666,
+          1.791057941881771
+        ],
+        "num_detections": 6,
+        "motion_state": "static",
+        "velocity_mps": 0.39447594946739484,
+        "last_seen_frame": 6,
+        "timestamp_s": 1533281881.147423,
+        "depth_evidence": [
+          {
+            "mask_pixels": 30442,
+            "valid_pixels": 73,
+            "retained_pixels": 70,
+            "source": "current_projected_lidar",
+            "units": "m",
+            "robust_filter": true,
+            "selection": "support_core_dispersion_past_depth",
+            "cluster_scores": [
+              {
+                "points": 70,
+                "median_m": 12.99,
+                "spread_m": 0.6122499999999995,
+                "core": 0.7181858116581991,
+                "past_depth_cost": 0.23367682854604332,
+                "score": 2.640849835905835
+              },
+              {
+                "points": 2,
+                "median_m": 29.866999999999997,
+                "spread_m": 0.02699999999999747,
+                "core": 0.5338791767248847,
+                "past_depth_cost": 4.0,
+                "score": -0.9208646789410602
+              },
+              {
+                "points": 1,
+                "median_m": 46.125,
+                "spread_m": 0.0,
+                "core": 0.5477779935264937,
+                "past_depth_cost": 4.0,
+                "score": -1.1056484161935336
+              }
+            ],
+            "cluster_count": 3,
+            "selected_cluster": 0,
+            "depth_quantiles_m": [
+              12.588,
+              12.616900000000001,
+              12.99,
+              14.152400000000002,
+              16.588
+            ],
+            "support_fraction": 0.958904109589041,
+            "sufficient_support": true
+          }
+        ],
+        "source_index": 1,
+        "position_covariance_diag": [
+          0.29664263955805087,
+          0.30165366097865115,
+          0.2948283964115681
+        ],
+        "position_source": "reliable_current_dense_lidar",
+        "prediction_age_s": 0.0,
+        "dense_object_timestamp_s": 1533281881.147423,
+        "state_last_measurement_timestamp_s": 1533281881.147423,
+        "render_timestamp_s": 1533281881.147423,
+        "state_measurement_age_s": 0.0,
+        "visual_color": "black",
+        "visual_body": "suv",
+        "evidence": "scene-0386:6:CAM_FRONT:1533281881.112460:0"
+      },
+      "semantic_candidates": [
+        {
+          "prediction_index": 0,
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "semantic_score": 0.8386408686965492
+        }
+      ],
+      "planning_attempts": [
+        {
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "proposal": {
+            "goal_xy": [
+              788.5039138509628,
+              1263.8929899163195
+            ],
+            "goal_yaw": 0.8831160584609243,
+            "lane_tokens": [
+              "d5abdf79-b891-4462-a650-9120d6a0762c"
+            ],
+            "map_length_m": 6.4935807705547335,
+            "distance_to_predicted_target_m": 7.751702825241284
+          },
+          "failure": null,
+          "expanded": 63,
+          "duration_s": 0.02248193799823639,
+          "independently_verified": false,
+          "independent_sweep": {
+            "passed": true,
+            "violations": [],
+            "audited_states": 90,
+            "audited_intervals": 89,
+            "geometry": "rear_axle_rectangular_body_and_conservative_continuous_sweep",
+            "dynamic_safety_claim": false
+          },
+          "directed_route_verified": true,
+          "predicted_terminal_verified": false
+        },
+        {
+          "node_id": "track-00000001",
+          "semantic_rank": 1,
+          "proposal": {
+            "goal_xy": [
+              789.9326336809339,
+              1265.6282891122873
+            ],
+            "goal_yaw": 0.880868278248264,
+            "lane_tokens": [
+              "d5abdf79-b891-4462-a650-9120d6a0762c",
+              "7a419642-f630-499a-a891-f45f7eb7c995"
+            ],
+            "map_length_m": 8.741358729592923,
+            "distance_to_predicted_target_m": 5.659343661562185
+          },
+          "failure": null,
+          "expanded": 86,
+          "duration_s": 0.03252393699949607,
+          "independently_verified": true,
+          "independent_sweep": {
+            "passed": true,
+            "violations": [],
+            "audited_states": 113,
+            "audited_intervals": 112,
+            "geometry": "rear_axle_rectangular_body_and_conservative_continuous_sweep",
+            "dynamic_safety_claim": false
+          },
+          "directed_route_verified": true,
+          "predicted_terminal_verified": true
+        }
+      ],
+      "predicted_rows": [
+        {
+          "state": {
+            "x": 784.5968187539993,
+            "y": 1258.7994598757145,
+            "yaw_rad": 0.9085396915704413,
+            "speed_mps": 0.0,
+            "steering_rad": 0.0,
+            "time_s": 0.0
+          },
+          "control": null
+        },
+        {
+          "state": {
+            "x": 784.5998931644025,
+            "y": 1258.8034029710302,
+            "yaw_rad": 0.9085800991215933,
+            "speed_mps": 0.1,
+            "steering_rad": 0.043633231299858244,
+            "time_s": 0.1
+          },
+          "control": {
+            "acceleration_mps2": 1.0,
+            "steering_command_rad": 0.043633231299858244
+          }
+        },
+        {
+          "state": {
+            "x": 784.6091140026758,
+            "y": 1258.8152341222442,
+            "yaw_rad": 0.908944229470567,
+            "speed_mps": 0.2,
+            "steering_rad": 0.08726646259971649,
+            "time_s": 0.2
+          },
+          "control": {
+            "acceleration_mps2": 1.0,
+            "steering_command_rad": 0.08726646259971649
+          }
+        },
+        {
+          "state": {
+            "x": 784.6244689415026,
+            "y": 1258.8349629287197,
+            "yaw_rad": 0.9099109296584,
+            "speed_mps": 0.30000000000000004,
+            "steering_rad": 0.12078702707220344,
+            "time_s": 0.30000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 1.0000000000000002,
+            "steering_command_rad": 0.12078702707220344
+          }
+        },
+        {
+          "state": {
+            "x": 784.6459309868637,
+            "y": 1258.8626103582837,
+            "yaw_rad": 0.9114677737450902,
+            "speed_mps": 0.4,
+            "steering_rad": 0.11826680249619477,
+            "time_s": 0.4
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.11826680249619477
+          }
+        },
+        {
+          "state": {
+            "x": 784.6734627341613,
+            "y": 1258.898205333369,
+            "yaw_rad": 0.913414330106642,
+            "speed_mps": 0.5,
+            "steering_rad": 0.11426647452472627,
+            "time_s": 0.5
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.11426647452472627
+          }
+        },
+        {
+          "state": {
+            "x": 784.7070205183412,
+            "y": 1258.9417814025412,
+            "yaw_rad": 0.9156995626187667,
+            "speed_mps": 0.6,
+            "steering_rad": 0.10916760670940143,
+            "time_s": 0.6
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.10916760670940143
+          }
+        },
+        {
+          "state": {
+            "x": 784.7465547402593,
+            "y": 1258.9933763924448,
+            "yaw_rad": 0.91826331457617,
+            "speed_mps": 0.7,
+            "steering_rad": 0.10302128160315588,
+            "time_s": 0.7
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.10302128160315588
+          }
+        },
+        {
+          "state": {
+            "x": 784.7920121622656,
+            "y": 1259.0530305556094,
+            "yaw_rad": 0.9210352420378749,
+            "speed_mps": 0.7999999999999999,
+            "steering_rad": 0.09589896245350811,
+            "time_s": 0.7999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.09589896245350811
+          }
+        },
+        {
+          "state": {
+            "x": 784.8433385901837,
+            "y": 1259.1207844686285,
+            "yaw_rad": 0.9239364588500303,
+            "speed_mps": 0.8999999999999999,
+            "steering_rad": 0.08789450214206725,
+            "time_s": 0.8999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.08789450214206725
+          }
+        },
+        {
+          "state": {
+            "x": 784.9004818243294,
+            "y": 1259.19667678885,
+            "yaw_rad": 0.9268814433724621,
+            "speed_mps": 0.9999999999999999,
+            "steering_rad": 0.07911534170893672,
+            "time_s": 0.9999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.9999999999999998,
+            "steering_command_rad": 0.07911534170893672
+          }
+        },
+        {
+          "state": {
+            "x": 784.9604044674616,
+            "y": 1259.2767347084502,
+            "yaw_rad": 0.9296417386331353,
+            "speed_mps": 1.0,
+            "steering_rad": 0.06966554541914771,
+            "time_s": 1.0999999999999999
+          },
+          "control": {
+            "acceleration_mps2": 1.1102230246251565e-15,
+            "steering_command_rad": 0.06966554541914771
+          }
+        },
+        {
+          "state": {
+            "x": 785.0201200309441,
+            "y": 1259.3569472177342,
+            "yaw_rad": 0.9320498096909695,
+            "speed_mps": 1.0,
+            "steering_rad": 0.06018752027453181,
+            "time_s": 1.2
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.06018752027453181
+          }
+        },
+        {
+          "state": {
+            "x": 785.0796560405753,
+            "y": 1259.4372930950572,
+            "yaw_rad": 0.9341150667548463,
+            "speed_mps": 1.0,
+            "steering_rad": 0.05122098578311496,
+            "time_s": 1.3
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.05122098578311496
+          }
+        },
+        {
+          "state": {
+            "x": 785.1390389973278,
+            "y": 1259.5177521648914,
+            "yaw_rad": 0.9358570527972363,
+            "speed_mps": 1.0,
+            "steering_rad": 0.042776988440646445,
+            "time_s": 1.4000000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.042776988440646445
+          }
+        },
+        {
+          "state": {
+            "x": 785.1982939371344,
+            "y": 1259.5983055657161,
+            "yaw_rad": 0.9372954242763027,
+            "speed_mps": 1.0,
+            "steering_rad": 0.03485605743101366,
+            "time_s": 1.5000000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.03485605743101366
+          }
+        },
+        {
+          "state": {
+            "x": 785.2574444275996,
+            "y": 1259.6789356988456,
+            "yaw_rad": 0.9384491574448548,
+            "speed_mps": 1.0,
+            "steering_rad": 0.027425393487754038,
+            "time_s": 1.6000000000000003
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.027425393487754038
+          }
+        },
+        {
+          "state": {
+            "x": 785.3165125971516,
+            "y": 1259.7596261610418,
+            "yaw_rad": 0.9393366328239123,
+            "speed_mps": 1.0,
+            "steering_rad": 0.020489108035815648,
+            "time_s": 1.7000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.020489108035815648
+          }
+        },
+        {
+          "state": {
+            "x": 785.3755191552018,
+            "y": 1259.8403616908074,
+            "yaw_rad": 0.939975861548378,
+            "speed_mps": 1.0,
+            "steering_rad": 0.014025816265529185,
+            "time_s": 1.8000000000000005
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.014025816265529185
+          }
+        },
+        {
+          "state": {
+            "x": 785.4344834238469,
+            "y": 1259.9211281125697,
+            "yaw_rad": 0.9403840504810104,
+            "speed_mps": 1.0,
+            "steering_rad": 0.008015493712020772,
+            "time_s": 1.9000000000000006
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.008015493712020772
+          }
+        },
+        {
+          "state": {
+            "x": 785.4934233756386,
+            "y": 1260.0019122821295,
+            "yaw_rad": 0.9405779557908645,
+            "speed_mps": 1.0,
+            "steering_rad": 0.0024552973531324846,
+            "time_s": 2.0000000000000004
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": 0.0024552973531324846
+          }
+        },
+        {
+          "state": {
+            "x": 785.552355670272,
+            "y": 1260.0827020379727,
+            "yaw_rad": 0.9405736169413546,
+            "speed_mps": 1.0,
+            "steering_rad": -0.002689595225615366,
+            "time_s": 2.1000000000000005
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.002689595225615366
+          }
+        },
+        {
+          "state": {
+            "x": 785.6112957022361,
+            "y": 1260.163486149052,
+            "yaw_rad": 0.9403864046300319,
+            "speed_mps": 1.0,
+            "steering_rad": -0.007419783487093838,
+            "time_s": 2.2000000000000006
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.007419783487093838
+          }
+        },
+        {
+          "state": {
+            "x": 785.6702576378765,
+            "y": 1260.2442542742033,
+            "yaw_rad": 0.9400312809040852,
+            "speed_mps": 1.0,
+            "steering_rad": -0.011756310068916554,
+            "time_s": 2.3000000000000007
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.011756310068916554
+          }
+        },
+        {
+          "state": {
+            "x": 785.7292544604376,
+            "y": 1260.3249969191431,
+            "yaw_rad": 0.9395223818359932,
+            "speed_mps": 1.0,
+            "steering_rad": -0.015722510405745696,
+            "time_s": 2.400000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.015722510405745696
+          }
+        },
+        {
+          "state": {
+            "x": 785.7882980193941,
+            "y": 1260.4057053932627,
+            "yaw_rad": 0.9388733628070662,
+            "speed_mps": 1.0,
+            "steering_rad": -0.019320930478906685,
+            "time_s": 2.500000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.019320930478906685
+          }
+        },
+        {
+          "state": {
+            "x": 785.8473990752162,
+            "y": 1260.4863717722485,
+            "yaw_rad": 0.9380971954942279,
+            "speed_mps": 1.0,
+            "steering_rad": -0.022585970302923163,
+            "time_s": 2.600000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.022585970302923163
+          }
+        },
+        {
+          "state": {
+            "x": 785.9065673529963,
+            "y": 1260.5669888563123,
+            "yaw_rad": 0.9372061757441692,
+            "speed_mps": 1.0,
+            "steering_rad": -0.025519816984987384,
+            "time_s": 2.700000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.025519816984987384
+          }
+        },
+        {
+          "state": {
+            "x": 785.9658115851919,
+            "y": 1260.6475501381308,
+            "yaw_rad": 0.9362122058224305,
+            "speed_mps": 1.0,
+            "steering_rad": -0.028141678306131842,
+            "time_s": 2.800000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.028141678306131842
+          }
+        },
+        {
+          "state": {
+            "x": 786.0251395599489,
+            "y": 1260.728049768122,
+            "yaw_rad": 0.9351263905302236,
+            "speed_mps": 1.0,
+            "steering_rad": -0.030475557731414207,
+            "time_s": 2.9000000000000012
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.030475557731414207
+          }
+        },
+        {
+          "state": {
+            "x": 786.0845581725604,
+            "y": 1260.8084825185438,
+            "yaw_rad": 0.9339593764762331,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03252235773011722,
+            "time_s": 3.0000000000000013
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03252235773011722
+          }
+        },
+        {
+          "state": {
+            "x": 786.1440734702251,
+            "y": 1260.8888437533917,
+            "yaw_rad": 0.9327211894756733,
+            "speed_mps": 1.0,
+            "steering_rad": -0.034314847849211086,
+            "time_s": 3.1000000000000014
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.034314847849211086
+          }
+        },
+        {
+          "state": {
+            "x": 786.2036907043397,
+            "y": 1260.9691293933795,
+            "yaw_rad": 0.9314212175318364,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03585483124002761,
+            "time_s": 3.2000000000000015
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03585483124002761
+          }
+        },
+        {
+          "state": {
+            "x": 786.2634143718192,
+            "y": 1261.0493358894876,
+            "yaw_rad": 0.9300685063057124,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0371591209944969,
+            "time_s": 3.3000000000000016
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0371591209944969
+          }
+        },
+        {
+          "state": {
+            "x": 786.3232482605473,
+            "y": 1261.1294601937466,
+            "yaw_rad": 0.9286713644705493,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03825078193877292,
+            "time_s": 3.4000000000000017
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03825078193877292
+          }
+        },
+        {
+          "state": {
+            "x": 786.383195497261,
+            "y": 1261.2094997283377,
+            "yaw_rad": 0.9272376994141771,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0391284985947823,
+            "time_s": 3.5000000000000018
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0391284985947823
+          }
+        },
+        {
+          "state": {
+            "x": 786.443258587624,
+            "y": 1261.2894523605198,
+            "yaw_rad": 0.9257748766614959,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03982289368075366,
+            "time_s": 3.600000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03982289368075366
+          }
+        },
+        {
+          "state": {
+            "x": 786.5034394630846,
+            "y": 1261.3693163723815,
+            "yaw_rad": 0.9242896900307773,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04033423821239656,
+            "time_s": 3.700000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04033423821239656
+          }
+        },
+        {
+          "state": {
+            "x": 786.5637395167804,
+            "y": 1261.4490904386357,
+            "yaw_rad": 0.9227886635210121,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040676859264044456,
+            "time_s": 3.800000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040676859264044456
+          }
+        },
+        {
+          "state": {
+            "x": 786.6241596428313,
+            "y": 1261.528773601634,
+            "yaw_rad": 0.9212776620790946,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04087199540208392,
+            "time_s": 3.900000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04087199540208392
+          }
+        },
+        {
+          "state": {
+            "x": 786.684700277703,
+            "y": 1261.608365244509,
+            "yaw_rad": 0.9197622255094817,
+            "speed_mps": 1.0,
+            "steering_rad": -0.04091595703642633,
+            "time_s": 4.000000000000002
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.04091595703642633
+          }
+        },
+        {
+          "state": {
+            "x": 786.745361433359,
+            "y": 1261.6878650701838,
+            "yaw_rad": 0.9182474365762241,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040837081466253214,
+            "time_s": 4.100000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040837081466253214
+          }
+        },
+        {
+          "state": {
+            "x": 786.8061427368636,
+            "y": 1261.7672730751035,
+            "yaw_rad": 0.9167378865514006,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0406335267849408,
+            "time_s": 4.200000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0406335267849408
+          }
+        },
+        {
+          "state": {
+            "x": 786.8670434591077,
+            "y": 1261.8465895308702,
+            "yaw_rad": 0.9152379787352842,
+            "speed_mps": 1.0,
+            "steering_rad": -0.040317260220313414,
+            "time_s": 4.300000000000001
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.040317260220313414
+          }
+        },
+        {
+          "state": {
+            "x": 786.9280625466698,
+            "y": 1261.925814963099,
+            "yaw_rad": 0.91375154154131,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03990729358201448,
+            "time_s": 4.4
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03990729358201448
+          }
+        },
+        {
+          "state": {
+            "x": 786.9891986556227,
+            "y": 1262.0049501283725,
+            "yaw_rad": 0.9122821616218868,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03939763172761745,
+            "time_s": 4.5
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03939763172761745
+          }
+        },
+        {
+          "state": {
+            "x": 787.050450177172,
+            "y": 1262.0839959970688,
+            "yaw_rad": 0.9108330519516175,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0388143966905812,
+            "time_s": 4.6
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0388143966905812
+          }
+        },
+        {
+          "state": {
+            "x": 787.1118152696872,
+            "y": 1262.1629537308631,
+            "yaw_rad": 0.9094070176387055,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03815343692575199,
+            "time_s": 4.699999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03815343692575199
+          }
+        },
+        {
+          "state": {
+            "x": 787.1732918799617,
+            "y": 1262.2418246681925,
+            "yaw_rad": 0.9080067580104263,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03742458706326417,
+            "time_s": 4.799999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03742458706326417
+          }
+        },
+        {
+          "state": {
+            "x": 787.2348777676588,
+            "y": 1262.3206103069047,
+            "yaw_rad": 0.9066344797826389,
+            "speed_mps": 1.0,
+            "steering_rad": -0.036644555237732315,
+            "time_s": 4.899999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.036644555237732315
+          }
+        },
+        {
+          "state": {
+            "x": 787.2965705317248,
+            "y": 1262.399312285028,
+            "yaw_rad": 0.9052922298386408,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03580523451834494,
+            "time_s": 4.999999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03580523451834494
+          }
+        },
+        {
+          "state": {
+            "x": 787.3583676289275,
+            "y": 1262.477932367362,
+            "yaw_rad": 0.9039817582471645,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03493072226397494,
+            "time_s": 5.099999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03493072226397494
+          }
+        },
+        {
+          "state": {
+            "x": 787.4202663988809,
+            "y": 1262.5564724266867,
+            "yaw_rad": 0.9027044868111185,
+            "speed_mps": 1.0,
+            "steering_rad": -0.034014611559093695,
+            "time_s": 5.1999999999999975
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.034014611559093695
+          }
+        },
+        {
+          "state": {
+            "x": 787.4822640784223,
+            "y": 1262.634934433063,
+            "yaw_rad": 0.9014618079678502,
+            "speed_mps": 1.0,
+            "steering_rad": -0.033064881753692175,
+            "time_s": 5.299999999999997
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.033064881753692175
+          }
+        },
+        {
+          "state": {
+            "x": 787.5443578193822,
+            "y": 1262.7133204402287,
+            "yaw_rad": 0.9002546966217091,
+            "speed_mps": 1.0,
+            "steering_rad": -0.03209606530603267,
+            "time_s": 5.399999999999997
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.03209606530603267
+          }
+        },
+        {
+          "state": {
+            "x": 787.6065447084246,
+            "y": 1262.791632570127,
+            "yaw_rad": 0.8990840426938611,
+            "speed_mps": 1.0,
+            "steering_rad": -0.031098207783225553,
+            "time_s": 5.4999999999999964
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.031098207783225553
+          }
+        },
+        {
+          "state": {
+            "x": 787.6688217794135,
+            "y": 1262.8698730031415,
+            "yaw_rad": 0.8979505065663727,
+            "speed_mps": 1.0,
+            "steering_rad": -0.030093641835418614,
+            "time_s": 5.599999999999996
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.030093641835418614
+          }
+        },
+        {
+          "state": {
+            "x": 787.7311860324351,
+            "y": 1262.9480439628646,
+            "yaw_rad": 0.8968544913821992,
+            "speed_mps": 1.0,
+            "steering_rad": -0.029073910921108156,
+            "time_s": 5.699999999999996
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.029073910921108156
+          }
+        },
+        {
+          "state": {
+            "x": 787.7936344422882,
+            "y": 1263.0261477090867,
+            "yaw_rad": 0.8957964379274097,
+            "speed_mps": 1.0,
+            "steering_rad": -0.028045440672564977,
+            "time_s": 5.799999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.028045440672564977
+          }
+        },
+        {
+          "state": {
+            "x": 787.8561639706426,
+            "y": 1263.1041865277398,
+            "yaw_rad": 0.8947764343660234,
+            "speed_mps": 1.0,
+            "steering_rad": -0.027020832658674887,
+            "time_s": 5.899999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.027020832658674887
+          }
+        },
+        {
+          "state": {
+            "x": 787.9187715803996,
+            "y": 1263.1821627189593,
+            "yaw_rad": 0.8937945485638892,
+            "speed_mps": 1.0,
+            "steering_rad": -0.025988584136719083,
+            "time_s": 5.999999999999995
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.025988584136719083
+          }
+        },
+        {
+          "state": {
+            "x": 787.9814542430028,
+            "y": 1263.2600785906836,
+            "yaw_rad": 0.8928506750218075,
+            "speed_mps": 1.0,
+            "steering_rad": -0.024969557217769094,
+            "time_s": 6.099999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.024969557217769094
+          }
+        },
+        {
+          "state": {
+            "x": 788.0442089525974,
+            "y": 1263.337936446674,
+            "yaw_rad": 0.8919445112028308,
+            "speed_mps": 1.0,
+            "steering_rad": -0.023953528682802712,
+            "time_s": 6.199999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.023953528682802712
+          }
+        },
+        {
+          "state": {
+            "x": 788.1070327297551,
+            "y": 1263.415738582858,
+            "yaw_rad": 0.891075848146281,
+            "speed_mps": 1.0,
+            "steering_rad": -0.022945678106775665,
+            "time_s": 6.299999999999994
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.022945678106775665
+          }
+        },
+        {
+          "state": {
+            "x": 788.1699226291503,
+            "y": 1263.4934872804527,
+            "yaw_rad": 0.8902441778239352,
+            "speed_mps": 1.0,
+            "steering_rad": -0.021956973204668054,
+            "time_s": 6.399999999999993
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.021956973204668054
+          }
+        },
+        {
+          "state": {
+            "x": 788.2328757495696,
+            "y": 1263.5711847971606,
+            "yaw_rad": 0.889449025254005,
+            "speed_mps": 1.0,
+            "steering_rad": -0.020974670320216254,
+            "time_s": 6.499999999999993
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.020974670320216254
+          }
+        },
+        {
+          "state": {
+            "x": 788.2958892372762,
+            "y": 1263.648833363707,
+            "yaw_rad": 0.8886897868428836,
+            "speed_mps": 1.0,
+            "steering_rad": -0.0200184623843412,
+            "time_s": 6.5999999999999925
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.0200184623843412
+          }
+        },
+        {
+          "state": {
+            "x": 788.3589602964067,
+            "y": 1263.7264351746603,
+            "yaw_rad": 0.887965710747336,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01907666650294823,
+            "time_s": 6.699999999999992
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01907666650294823
+          }
+        },
+        {
+          "state": {
+            "x": 788.422086379163,
+            "y": 1263.8039922328433,
+            "yaw_rad": 0.8872712791341808,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018418247246411102,
+            "time_s": 6.799999999999992
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018418247246411102
+          }
+        },
+        {
+          "state": {
+            "x": 788.4852658117123,
+            "y": 1263.8815058375556,
+            "yaw_rad": 0.8865895705081162,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01838986224911816,
+            "time_s": 6.8999999999999915
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01838986224911816
+          }
+        },
+        {
+          "state": {
+            "x": 788.5484980499863,
+            "y": 1263.9589763716715,
+            "yaw_rad": 0.8859084113976188,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388583447364156,
+            "time_s": 6.999999999999991
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388583447364156
+          }
+        },
+        {
+          "state": {
+            "x": 788.6117830423867,
+            "y": 1264.0364038173884,
+            "yaw_rad": 0.885227277094236,
+            "speed_mps": 1.0,
+            "steering_rad": -0.01838852311789669,
+            "time_s": 7.099999999999991
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.01838852311789669
+          }
+        },
+        {
+          "state": {
+            "x": 788.6751207585468,
+            "y": 1264.1137881396057,
+            "yaw_rad": 0.8845461439637754,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388520130956654,
+            "time_s": 7.19999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388520130956654
+          }
+        },
+        {
+          "state": {
+            "x": 788.7385111690336,
+            "y": 1264.1911293024602,
+            "yaw_rad": 0.8838650108915287,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519975406328,
+            "time_s": 7.29999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519975406328
+          }
+        },
+        {
+          "state": {
+            "x": 788.8019542444353,
+            "y": 1264.2684272700724,
+            "yaw_rad": 0.883183877822324,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966754523,
+            "time_s": 7.39999999999999
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966754523
+          }
+        },
+        {
+          "state": {
+            "x": 788.8654499553179,
+            "y": 1264.3456820065803,
+            "yaw_rad": 0.8825027447532854,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966421005,
+            "time_s": 7.499999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966421005
+          }
+        },
+        {
+          "state": {
+            "x": 788.928998272223,
+            "y": 1264.4228934761422,
+            "yaw_rad": 0.8818216116842521,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966463568,
+            "time_s": 7.599999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966463568
+          }
+        },
+        {
+          "state": {
+            "x": 788.9925991656679,
+            "y": 1264.5000616429365,
+            "yaw_rad": 0.8811404786152162,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966574444,
+            "time_s": 7.699999999999989
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966574444
+          }
+        },
+        {
+          "state": {
+            "x": 789.0562526061454,
+            "y": 1264.5771864711617,
+            "yaw_rad": 0.8804593455461767,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966654953,
+            "time_s": 7.799999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966654953
+          }
+        },
+        {
+          "state": {
+            "x": 789.1199585641242,
+            "y": 1264.654267925036,
+            "yaw_rad": 0.8797782124771336,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966789054,
+            "time_s": 7.899999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966789054
+          }
+        },
+        {
+          "state": {
+            "x": 789.1837170100481,
+            "y": 1264.7313059687986,
+            "yaw_rad": 0.8790970794080932,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966488527,
+            "time_s": 7.999999999999988
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966488527
+          }
+        },
+        {
+          "state": {
+            "x": 789.2475279143371,
+            "y": 1264.8083005667079,
+            "yaw_rad": 0.8784159463390537,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966738247,
+            "time_s": 8.099999999999987
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966738247
+          }
+        },
+        {
+          "state": {
+            "x": 789.3113912473864,
+            "y": 1264.885251683043,
+            "yaw_rad": 0.8777348132700071,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966876363,
+            "time_s": 8.199999999999987
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966876363
+          }
+        },
+        {
+          "state": {
+            "x": 789.3753069795673,
+            "y": 1264.962159282103,
+            "yaw_rad": 0.8770536802009499,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519967326145,
+            "time_s": 8.299999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519967326145
+          }
+        },
+        {
+          "state": {
+            "x": 789.4392750812266,
+            "y": 1265.039023328207,
+            "yaw_rad": 0.876372547131882,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519967444474,
+            "time_s": 8.399999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519967444474
+          }
+        },
+        {
+          "state": {
+            "x": 789.5032955226867,
+            "y": 1265.1158437856948,
+            "yaw_rad": 0.8756914140628291,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966511564,
+            "time_s": 8.499999999999986
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966511564
+          }
+        },
+        {
+          "state": {
+            "x": 789.5673682742457,
+            "y": 1265.1926206189262,
+            "yaw_rad": 0.8750102809937994,
+            "speed_mps": 1.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.599999999999985
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.6250784512155,
+            "y": 1265.2616824406546,
+            "yaw_rad": 0.8743972612316782,
+            "speed_mps": 0.8,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.699999999999985
+          },
+          "control": {
+            "acceleration_mps2": -1.9999999999999996,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.6699934075409,
+            "y": 1265.3153727247427,
+            "yaw_rad": 0.8739204680833614,
+            "speed_mps": 0.6000000000000001,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.799999999999985
+          },
+          "control": {
+            "acceleration_mps2": -1.9999999999999996,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7020911896261,
+            "y": 1265.353709813326,
+            "yaw_rad": 0.8735799015488492,
+            "speed_mps": 0.4000000000000001,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.899999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7213561252601,
+            "y": 1265.3767068186069,
+            "yaw_rad": 0.8733755616281424,
+            "speed_mps": 0.20000000000000007,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 8.999999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 5.551115123125783e-17,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.099999999999984
+          },
+          "control": {
+            "acceleration_mps2": -2.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.199999999999983
+          },
+          "control": {
+            "acceleration_mps2": -5.551115123125783e-16,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.299999999999983
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.399999999999983
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.499999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.599999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.699999999999982
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.799999999999981
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.89999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 9.99999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.09999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.19999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.29999999999998
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.399999999999979
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.499999999999979
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.599999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.699999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.799999999999978
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.899999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 10.999999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 11.099999999999977
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        },
+        {
+          "state": {
+            "x": 789.7277788146898,
+            "y": 1265.3843716121755,
+            "yaw_rad": 0.8733074483212402,
+            "speed_mps": 0.0,
+            "steering_rad": -0.018388519966192767,
+            "time_s": 11.199999999999976
+          },
+          "control": {
+            "acceleration_mps2": 0.0,
+            "steering_command_rad": -0.018388519966192767
+          }
+        }
+      ],
+      "actual_execution": false,
+      "actual_arrival_credit": false,
+      "gt_in_inference": false,
+      "qwen_used": true,
+      "output_mode": "timed_trajectory",
+      "map_sha256": "17939122b940d7faff50fa7ff623ded7f739549a781c32dff1ecd1ac7bebca02",
+      "path_length_m": 8.349999453223045,
+      "selected_lane_tokens": [
+        "d5abdf79-b891-4462-a650-9120d6a0762c",
+        "7a419642-f630-499a-a891-f45f7eb7c995"
+      ],
+      "duration_s": 0.1337089640001068,
+      "visual_trace": [
+        {
+          "id": "track-00000001",
+          "category": "car",
+          "color": "black",
+          "evidence": "scene-0386:6:CAM_FRONT:1533281881.112460:0",
+          "reason": "eligible"
+        }
+      ],
+      "query_target": "track-00000001",
+      "confirmed_target": "track-00000001",
+      "frame": "scene-0386:6",
+      "arm": 2,
+      "extra_id": 21,
+      "text": "在前面那辆停着的黑车旁边停一下。",
+      "correct_target": true,
+      "terminal_2_to_8_m": true,
+      "control_valid": true,
+      "body_clear": true,
+      "correct_clear_near_route": true,
+      "assigned_identity": "c9130a4001ad4a90a93c04ac5a2e578c",
+      "first_candidate": "track-00000001",
+      "first_correct": true,
+      "covered": true,
+      "model_intent": {
+        "ego_side": null,
+        "action": "停车",
+        "target": "car",
+        "color": "black",
+        "body": null,
+        "anchor": null,
+        "anchor_color": null,
+        "anchor_body": null,
+        "relation": null,
+        "rank": 1,
+        "static": true
+      }
+    }
+  ],
+  "arms": [
+    "多帧类别",
+    "类别复核",
+    "类别复核与外观筛选"
+  ],
+  "trace_columns": null
+}

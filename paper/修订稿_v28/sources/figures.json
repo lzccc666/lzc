@@ -1,0 +1,204 @@
+{
+  "pipeline": {
+    "path": "/home/lzc/lzc/paper/修订稿_v25/figures/Figure3-1_公开录制数据研究流程.png",
+    "source": "本论文第3章方法定义",
+    "export": "350 dpi PNG + vector PDF",
+    "filename": "Figure3-1_公开录制数据研究流程",
+    "generator": "scripts/build_evidence_figures.py",
+    "backend": "Python matplotlib"
+  },
+  "case": {
+    "path": "/home/lzc/lzc/paper/修订稿_v28/figures/图3.1_nuScenes前视定位与中心补偿.png",
+    "cases": [
+      {
+        "path": "/home/lzc/lzc/paper/修订稿_v28/figures/图3.1_原场景.png",
+        "source": [
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0916/frames.jsonl.xz",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/scene-0916.jsonl.gz",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0916/source_members.json",
+          "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive09/samples/CAM_FRONT/n015-2018-10-08-15-36-50+0800__CAM_FRONT__1538984240412460.jpg",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_selected99_20261208_v1/by_frame.jsonl.gz"
+        ],
+        "scene": "scene-0916",
+        "frame_idx": 14,
+        "sample_token": "609d5177362340458a3bfd4949cd1e64",
+        "scope": "front",
+        "method": "S2_6",
+        "metrics": {
+          "predictions": 5,
+          "truth": 5,
+          "true_positive": 5,
+          "unmatched_predictions": 0,
+          "false_negative": 0,
+          "duplicate_nodes": 0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "center_error_m_mean": 0.7823806338907449,
+          "matches": [
+            {
+              "prediction_index": 0,
+              "truth_index": 1,
+              "distance_m": 0.6063164680911048
+            },
+            {
+              "prediction_index": 1,
+              "truth_index": 0,
+              "distance_m": 1.2295673852607543
+            },
+            {
+              "prediction_index": 2,
+              "truth_index": 3,
+              "distance_m": 0.9264800561980874
+            },
+            {
+              "prediction_index": 3,
+              "truth_index": 2,
+              "distance_m": 1.0647509238744026
+            },
+            {
+              "prediction_index": 4,
+              "truth_index": 4,
+              "distance_m": 0.08478833602937569
+            }
+          ]
+        },
+        "center_offsets_xy_m": {},
+        "visual_verification": [
+          {
+            "category": "motorcycle",
+            "detection_index": 0,
+            "projected_label_overlap": 0.8118493277221907
+          },
+          {
+            "category": "car",
+            "detection_index": 1,
+            "projected_label_overlap": 0.7750287955530785
+          },
+          {
+            "category": "car",
+            "detection_index": 4,
+            "projected_label_overlap": 0.7548270802939393
+          },
+          {
+            "category": "car",
+            "detection_index": 3,
+            "projected_label_overlap": 0.6687449847613122
+          },
+          {
+            "category": "car",
+            "detection_index": 2,
+            "projected_label_overlap": 0.7841325301260765
+          }
+        ],
+        "generator": "scripts/build_localization_case.py"
+      },
+      {
+        "path": "/home/lzc/lzc/paper/修订稿_v28/figures/图3.1_中心补偿场景.png",
+        "source": [
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0035/frames.jsonl.xz",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/scene-0035.jsonl.gz",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0035/source_members.json",
+          "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive01/samples/CAM_FRONT/n015-2018-07-24-10-42-41+0800__CAM_FRONT__1532400196612460.jpg",
+          "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_selected99_20261208_v1/by_frame.jsonl.gz"
+        ],
+        "scene": "scene-0035",
+        "frame_idx": 26,
+        "sample_token": "c76efd09fff94c32b9a77b0c634856af",
+        "scope": "front",
+        "method": "S2_6",
+        "metrics": {
+          "predictions": 5,
+          "truth": 6,
+          "true_positive": 3,
+          "unmatched_predictions": 2,
+          "false_negative": 3,
+          "duplicate_nodes": 0,
+          "recall": 0.5,
+          "precision": 0.6,
+          "center_error_m_mean": 0.48543429142707833,
+          "matches": [
+            {
+              "prediction_index": 0,
+              "truth_index": 0,
+              "distance_m": 0.824380712541641
+            },
+            {
+              "prediction_index": 1,
+              "truth_index": 2,
+              "distance_m": 0.5325923933265938
+            },
+            {
+              "prediction_index": 3,
+              "truth_index": 3,
+              "distance_m": 0.0993297684130002
+            }
+          ]
+        },
+        "center_offsets": {
+          "track-00000259": [
+            0.13123053996512524,
+            0.5356710261526616
+          ]
+        },
+        "visual_verification": [
+          {
+            "category": "motorcycle",
+            "detection_index": 3,
+            "projected_label_overlap": 0.5199471438625922
+          },
+          {
+            "category": "car",
+            "detection_index": 1,
+            "projected_label_overlap": 0.8373443449755761
+          },
+          {
+            "category": "truck",
+            "detection_index": 0,
+            "projected_label_overlap": 0.7356801974518089
+          }
+        ],
+        "generator": "scripts/build_localization_case.py"
+      }
+    ],
+    "generator": "scripts/combine_localization_cases.py"
+  },
+  "relations_case": {
+    "path": "/home/lzc/lzc/paper/修订稿_v25/figures/八方向关系方法示意.png",
+    "source": "single8_method_figure_20261126/图题与复现.md",
+    "export": "350dpi PNG; PDF; SVG"
+  },
+  "mapping_results": {
+    "path": "/home/lzc/lzc/paper/修订稿_v25/figures/图5.1_nuScenes建图F1对比.png",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/selected69_range50_20261210_v1/summary.json"
+    ],
+    "generator": "scripts/build_result_figures.py"
+  },
+  "navigation_route": {
+    "path": "/home/lzc/lzc/paper/修订稿_v25/figures/图4.1_nuScenes导航规划示例.png",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_planning_20261208_v1/planning_by_task.jsonl.gz",
+      "/home/lzc/lzc/dataset/processed/navstage2_20261124_v2/method_inputs.jsonl",
+      "/home/lzc/lzc/dataset/nuscenes_map_expansion/expansion/boston-seaport.json"
+    ],
+    "generator": "scripts/build_result_figures.py",
+    "scene": "scene-0394",
+    "frame_idx": 16,
+    "task_id": "reference:scene-0394-main-16",
+    "path_length_m": 15.049999985284423
+  },
+  "center_example": {
+    "path": "/home/lzc/lzc/paper/修订稿_v25/figures/图3.2_可见面车辆中心补偿示例.png",
+    "source": [
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_selected99_20261208_v1/by_frame.jsonl.gz",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0075/frames.jsonl.xz",
+      "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/scene-0075.jsonl.gz"
+    ],
+    "generator": "scripts/build_result_figures.py",
+    "scene": "scene-0075",
+    "frame_idx": 16,
+    "node_id": "sparse-00000077",
+    "before_m": 0.9289234898530394,
+    "after_m": 0.3343230976495008
+  }
+}

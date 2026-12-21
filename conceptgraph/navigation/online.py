@@ -142,8 +142,8 @@ class SnapshotNodeTracker:
             )
             delta_s = None if previous is None else now_s - previous.metadata["timestamp_s"]
             speed = 0.0 if delta_s is None else displacement / delta_s
-            motion_evidence = raw.get("motion_state")
-            if motion_evidence not in {"static", "dynamic"}:
+            motion_evidence = raw.get("verified_motion_state", raw.get("motion_state"))
+            if motion_evidence not in {"static", "dynamic", "unknown"}:
                 motion_evidence = ("unknown" if timestamp_s is not None and previous is None and tag in DYNAMIC_CLASSES
                                    else "dynamic" if tag in DYNAMIC_CLASSES and speed > 0.75
                                    else "static")
@@ -1410,7 +1410,7 @@ def _coerce_nodes(objects: Any) -> dict[int, SceneGraphNode]:
             )
             if isinstance(raw.get("class_name"), (list, tuple)) and raw["class_name"]:
                 tag = str(raw["class_name"][0])
-            motion = str(raw.get("motion_state", "dynamic" if raw.get("dynamic") else "static"))
+            motion = str(raw.get("verified_motion_state", raw.get("motion_state", "dynamic" if raw.get("dynamic") else "unknown")))
             node = SceneGraphNode(
                 node_id=node_id,
                 object_tag=tag,

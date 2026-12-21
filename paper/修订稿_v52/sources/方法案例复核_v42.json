@@ -1,0 +1,690 @@
+{
+  "scene-0075对应标注实例": "2d81b9ae48a94fa588ff558c284cb057",
+  "图3.2连续三帧": {
+    "frames": [
+      {
+        "frame": 14,
+        "points": 12,
+        "normal_span": 0.17842665086300258,
+        "tangent_span": 2.0069436568993524,
+        "projection": 0.17125100539396954,
+        "offset": 0.3395356691748929,
+        "before": [
+          -0.7151709337849752,
+          0.43616009680454226
+        ],
+        "after": [
+          -0.3763630325452364,
+          0.4139412602111079
+        ],
+        "errors": [
+          0.8376783956718837,
+          0.5594609004852857
+        ]
+      },
+      {
+        "frame": 15,
+        "points": 12,
+        "normal_span": 0.01892974450265683,
+        "tangent_span": 1.7673474615332907,
+        "projection": 0.000989055648460635,
+        "offset": 0.5895460721003475,
+        "before": [
+          -0.8905779642632297,
+          0.14913421024982654
+        ],
+        "after": [
+          -0.3010747561210465,
+          0.1562432691904984
+        ],
+        "errors": [
+          0.9029784732196431,
+          0.33920195745408394
+        ]
+      },
+      {
+        "frame": 16,
+        "points": 18,
+        "normal_span": 0.09836964809574056,
+        "tangent_span": 3.1033772738040852,
+        "projection": -0.053965506245731376,
+        "offset": 0.6,
+        "before": [
+          -0.9259454243847358,
+          -0.07432308565796575
+        ],
+        "after": [
+          -0.32594542655675895,
+          -0.07437413884356965
+        ],
+        "errors": [
+          0.9289234898530394,
+          0.3343230976495494
+        ]
+      }
+    ],
+    "averages_m": [
+      0.8898601195815221,
+      0.4109953185296396
+    ],
+    "clusters": [
+      {
+        "points": 1,
+        "median_m": 11.717,
+        "spread_m": 0.0,
+        "core": 0.82491093174737,
+        "past_depth_cost": 0.02027846180792814,
+        "score": 1.1613452911233786
+      },
+      {
+        "points": 1,
+        "median_m": 24.224,
+        "spread_m": 0.0,
+        "core": 0.5381995853982163,
+        "past_depth_cost": 0.024494208758367674,
+        "score": 0.8725260712990051
+      },
+      {
+        "points": 18,
+        "median_m": 25.7225,
+        "spread_m": 0.08725000000000094,
+        "core": 0.6681350917057771,
+        "past_depth_cost": 0.012268049914102025,
+        "score": 2.121133056331946
+      },
+      {
+        "points": 4,
+        "median_m": 31.684,
+        "spread_m": 0.024499999999999744,
+        "core": 0.6781785768111495,
+        "past_depth_cost": 4.0,
+        "score": -0.5207774669718002
+      },
+      {
+        "points": 5,
+        "median_m": 57.08,
+        "spread_m": 0.006000000000000227,
+        "core": 0.537324186747601,
+        "past_depth_cost": 4.0,
+        "score": -0.5673216567743211
+      }
+    ]
+  },
+  "scene-0916对应标注实例": "fd4ce422e0db4ad3ab978a811ba04d3a",
+  "跨相机编号延续": {
+    "frames": [
+      {
+        "frame": 19,
+        "view": "CAM_FRONT",
+        "timestamp": 1538984242.91246,
+        "forward_m": 21.4763181388255,
+        "right_m": 8.55774603113996,
+        "distance_m": 23.118547920090847,
+        "points": 12,
+        "groups": 1
+      },
+      {
+        "frame": 20,
+        "view": "CAM_FRONT",
+        "timestamp": 1538984243.41246,
+        "forward_m": 20.002870602836026,
+        "right_m": 5.997631292051418,
+        "distance_m": 20.88268214260793,
+        "points": 12,
+        "groups": 2
+      },
+      {
+        "frame": 21,
+        "view": "CAM_FRONT",
+        "timestamp": 1538984243.91246,
+        "forward_m": 17.977944437356843,
+        "right_m": 6.351017351155242,
+        "distance_m": 19.066774965561553,
+        "points": 27,
+        "groups": 3
+      },
+      {
+        "frame": 22,
+        "view": "CAM_FRONT",
+        "timestamp": 1538984244.41246,
+        "forward_m": 15.467115749195274,
+        "right_m": 6.328682459698323,
+        "distance_m": 16.711788990850074,
+        "points": 42,
+        "groups": 4
+      },
+      {
+        "frame": 23,
+        "view": "CAM_FRONT",
+        "timestamp": 1538984244.91246,
+        "forward_m": 12.99033028357336,
+        "right_m": 6.139710538768716,
+        "distance_m": 14.368184519144744,
+        "points": 75,
+        "groups": 5
+      },
+      {
+        "frame": 24,
+        "view": "CAM_FRONT_RIGHT",
+        "timestamp": 1538984245.420339,
+        "forward_m": 10.053630053782134,
+        "right_m": 6.480147243466714,
+        "distance_m": 11.961094663755512,
+        "points": 111,
+        "groups": 6
+      },
+      {
+        "frame": 25,
+        "view": "CAM_FRONT_RIGHT",
+        "timestamp": 1538984245.920339,
+        "forward_m": 7.365106375026686,
+        "right_m": 6.2971890803594475,
+        "distance_m": 9.690169360194743,
+        "points": 234,
+        "groups": 7
+      },
+      {
+        "frame": 26,
+        "view": "CAM_FRONT_RIGHT",
+        "timestamp": 1538984246.420339,
+        "forward_m": 4.538415266049531,
+        "right_m": 6.196999140961389,
+        "distance_m": 7.681146495165134,
+        "points": 364,
+        "groups": 8
+      },
+      {
+        "frame": 27,
+        "view": "CAM_FRONT_RIGHT",
+        "timestamp": 1538984246.920339,
+        "forward_m": 1.8160585408356251,
+        "right_m": 5.991619404482271,
+        "distance_m": 6.260796411951958,
+        "points": 529,
+        "groups": 8
+      },
+      {
+        "frame": 28,
+        "view": "CAM_BACK_RIGHT",
+        "timestamp": 1538984247.427893,
+        "forward_m": -1.644806670923193,
+        "right_m": 6.408846327130032,
+        "distance_m": 6.616547455394054,
+        "points": 545,
+        "groups": 8
+      },
+      {
+        "frame": 29,
+        "view": "CAM_BACK_RIGHT",
+        "timestamp": 1538984247.927893,
+        "forward_m": -5.131577228625701,
+        "right_m": 6.954815795184655,
+        "distance_m": 8.643063553989395,
+        "points": 540,
+        "groups": 8
+      },
+      {
+        "frame": 30,
+        "view": "CAM_BACK_RIGHT",
+        "timestamp": 1538984248.427893,
+        "forward_m": -6.592304527056263,
+        "right_m": 6.5003837190782585,
+        "distance_m": 9.258156807524065,
+        "points": 234,
+        "groups": 8
+      },
+      {
+        "frame": 31,
+        "view": "CAM_BACK",
+        "timestamp": 1538984248.937525,
+        "forward_m": -9.67451665320328,
+        "right_m": 5.794247342873613,
+        "distance_m": 11.27694882242114,
+        "points": 220,
+        "groups": 8
+      },
+      {
+        "frame": 32,
+        "view": "CAM_BACK",
+        "timestamp": 1538984249.437525,
+        "forward_m": -12.604072994355482,
+        "right_m": 5.801655756999409,
+        "distance_m": 13.875224883574521,
+        "points": 133,
+        "groups": 8
+      },
+      {
+        "frame": 33,
+        "view": "CAM_BACK",
+        "timestamp": 1538984249.937525,
+        "forward_m": -15.39176226482906,
+        "right_m": 5.413825560518566,
+        "distance_m": 16.31612248105352,
+        "points": 95,
+        "groups": 8
+      },
+      {
+        "frame": 34,
+        "view": "CAM_BACK",
+        "timestamp": 1538984250.437525,
+        "forward_m": -18.304290893236406,
+        "right_m": 4.377933598921303,
+        "distance_m": 18.820557050756527,
+        "points": 71,
+        "groups": 8
+      },
+      {
+        "frame": 35,
+        "view": "CAM_BACK",
+        "timestamp": 1538984250.937525,
+        "forward_m": -20.95133846210297,
+        "right_m": 2.5668410912311135,
+        "distance_m": 21.107990348236086,
+        "points": 39,
+        "groups": 8
+      },
+      {
+        "frame": 36,
+        "view": "CAM_BACK",
+        "timestamp": 1538984251.437525,
+        "forward_m": -23.13598582390846,
+        "right_m": -0.2797189681708616,
+        "distance_m": 23.13767669290172,
+        "points": 33,
+        "groups": 8
+      },
+      {
+        "frame": 37,
+        "view": "CAM_BACK",
+        "timestamp": 1538984251.937525,
+        "forward_m": -24.64131332520417,
+        "right_m": -4.4795935315300675,
+        "distance_m": 25.045180785903916,
+        "points": 35,
+        "groups": 8
+      },
+      {
+        "frame": 38,
+        "view": "CAM_BACK",
+        "timestamp": 1538984252.437525,
+        "forward_m": -24.84845762183531,
+        "right_m": -9.508476433477389,
+        "distance_m": 26.605581562336507,
+        "points": 29,
+        "groups": 8
+      },
+      {
+        "frame": 39,
+        "view": "CAM_BACK",
+        "timestamp": 1538984252.937527,
+        "forward_m": -24.371499136465523,
+        "right_m": -14.801285701398712,
+        "distance_m": 28.513997064129217,
+        "points": 33,
+        "groups": 8
+      },
+      {
+        "frame": 40,
+        "view": "CAM_BACK",
+        "timestamp": 1538984253.437525,
+        "forward_m": -23.032012610935524,
+        "right_m": -18.191281746831187,
+        "distance_m": 29.349554281162206,
+        "points": 14,
+        "groups": 8
+      }
+    ],
+    "intervals_s": [
+      0.5078790187835693,
+      0.5075538158416748,
+      0.5096321105957031
+    ]
+  },
+  "表4.2": {
+    "examples": [
+      {
+        "sample": "real_graph_validation_scene-0095_006_similar_instances",
+        "query": "在所有小汽车中按距离选择第二近的一辆",
+        "intent": {
+          "targets": [
+            "car"
+          ],
+          "anchor": null,
+          "relation": null,
+          "rank": 2,
+          "reliable": false
+        },
+        "selected": 961
+      },
+      {
+        "sample": "real_graph_validation_scene-0095_006_multiple_targets",
+        "query": "在行人或小汽车中选择最近的对象",
+        "intent": {
+          "targets": [
+            "pedestrian",
+            "car"
+          ],
+          "anchor": null,
+          "relation": null,
+          "rank": 1,
+          "reliable": false
+        },
+        "selected": 350
+      },
+      {
+        "sample": "real_graph_validation_scene-0095_006_complex_relation",
+        "query": "以小汽车为参照，选择其右侧最近的小汽车",
+        "intent": {
+          "targets": [
+            "car"
+          ],
+          "anchor": "car",
+          "relation": "right_of",
+          "rank": 1,
+          "reliable": false
+        },
+        "selected": 350
+      }
+    ],
+    "distances_m": [
+      [
+        350,
+        9.652
+      ],
+      [
+        961,
+        10.049
+      ],
+      [
+        504,
+        12.652
+      ],
+      [
+        333,
+        15.537
+      ],
+      [
+        497,
+        16.133
+      ],
+      [
+        759,
+        21.404
+      ],
+      [
+        301,
+        24.821
+      ],
+      [
+        191,
+        40.554
+      ]
+    ],
+    "relations": [
+      {
+        "relation": "right_of",
+        "source": 333,
+        "target": 504
+      },
+      {
+        "relation": "right_of",
+        "source": 333,
+        "target": 759
+      },
+      {
+        "relation": "right_of",
+        "source": 333,
+        "target": 497
+      },
+      {
+        "relation": "right_of",
+        "source": 301,
+        "target": 333
+      },
+      {
+        "relation": "right_of",
+        "source": 301,
+        "target": 759
+      },
+      {
+        "relation": "right_of",
+        "source": 504,
+        "target": 497
+      },
+      {
+        "relation": "right_of",
+        "source": 759,
+        "target": 497
+      },
+      {
+        "relation": "right_of",
+        "source": 961,
+        "target": 333
+      },
+      {
+        "relation": "right_of",
+        "source": 961,
+        "target": 504
+      },
+      {
+        "relation": "right_of",
+        "source": 961,
+        "target": 350
+      },
+      {
+        "relation": "right_of",
+        "source": 350,
+        "target": 504
+      },
+      {
+        "relation": "right_of",
+        "source": 350,
+        "target": 759
+      },
+      {
+        "relation": "right_of",
+        "source": 350,
+        "target": 497
+      }
+    ]
+  },
+  "八方向目标检索": [
+    {
+      "task": "legacy1115:scene-0012:12:3",
+      "query": "去小汽车后方停着的小汽车旁边",
+      "candidates": [
+        {
+          "original_index": 0,
+          "distance_m": 19.645616760392645,
+          "relation_witnesses": [
+            {
+              "reference_original_index": 2,
+              "pair": {
+                "source": "track-00000001",
+                "target": "sparse-00000008",
+                "relation": "back",
+                "distance_m": 6.180599092410389
+              }
+            }
+          ]
+        },
+        {
+          "original_index": 2,
+          "distance_m": 24.329449738992043,
+          "relation_witnesses": [
+            {
+              "reference_original_index": 3,
+              "pair": {
+                "source": "sparse-00000008",
+                "target": "sparse-00000005",
+                "relation": "back_left",
+                "distance_m": 10.332060220173549
+              }
+            }
+          ]
+        },
+        {
+          "original_index": 3,
+          "distance_m": 33.16488648751827,
+          "relation_witnesses": [
+            {
+              "reference_original_index": 4,
+              "pair": {
+                "source": "sparse-00000005",
+                "target": "sparse-00000009",
+                "relation": "back_left",
+                "distance_m": 3.276424162052662
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task": "legacy1115:scene-0012:12:4",
+      "query": "去小汽车前方停着的小汽车旁边",
+      "candidates": [
+        {
+          "original_index": 2,
+          "distance_m": 24.329449738992043,
+          "relation_witnesses": [
+            {
+              "reference_original_index": 0,
+              "pair": {
+                "source": "sparse-00000008",
+                "target": "track-00000001",
+                "relation": "front",
+                "distance_m": 6.180599092410389
+              }
+            }
+          ]
+        },
+        {
+          "original_index": 3,
+          "distance_m": 33.16488648751827,
+          "relation_witnesses": [
+            {
+              "reference_original_index": 2,
+              "pair": {
+                "source": "sparse-00000005",
+                "target": "sparse-00000008",
+                "relation": "front_right",
+                "distance_m": 10.332060220173549
+              }
+            }
+          ]
+        },
+        {
+          "original_index": 4,
+          "distance_m": 36.23296752263578,
+          "relation_witnesses": [
+            {
+              "reference_original_index": 3,
+              "pair": {
+                "source": "sparse-00000009",
+                "target": "sparse-00000005",
+                "relation": "front_right",
+                "distance_m": 3.276424162052662
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "图4.3制动与停车": {
+    "lengths_m": [
+      0.4999999999999999,
+      14.299999999999962,
+      0.2499999999999991,
+      2.7755575615628815e-18
+    ],
+    "braking_distances_m": [
+      8.118763415081233,
+      8.07277159892392,
+      8.037517151499264,
+      8.012616011244743,
+      7.997788620637851,
+      7.99286514464551
+    ],
+    "speeds_mps": [
+      1.0,
+      0.8,
+      0.6000000000000001,
+      0.4000000000000001,
+      0.20000000000000007,
+      5.551115123125783e-17
+    ],
+    "relative_centers": [
+      [
+        5.271922572858784,
+        -8.740975202653544
+      ],
+      [
+        5.398324999696797,
+        -8.525284622365916
+      ]
+    ]
+  },
+  "图4.5右转": {
+    "peak": {
+      "x": 527.2727037097468,
+      "y": 1074.5635682596803,
+      "yaw_rad": -0.05419734697375134,
+      "speed_mps": 1.0,
+      "steering_rad": -0.3200713599749156,
+      "time_s": 23.50000000000013
+    },
+    "radii_m": [
+      8.145567844024237,
+      9.796182981807073
+    ],
+    "angles_deg": [
+      45.744969864162925,
+      30.577294888724804,
+      -6.617868357155694,
+      -31.154926607119528,
+      -31.639939024787363
+    ],
+    "audit": {
+      "passed": true,
+      "reason": null,
+      "audited_intervals": 632,
+      "trajectory_length_m": 31.10000000000018,
+      "duration_s": 31.60000000000018,
+      "position_error_m": 0.6479155984361843,
+      "yaw_error_deg": 0.6408898675137082,
+      "traveled_distance_pass": true
+    }
+  },
+  "来源SHA256": {
+    "/home/lzc/lzc/conceptgraph/completion/follow_independent_audit_20261211.py": "0a51ab122c700aa85c27eaa6fc02f9d185087b2a68736e33e3769b66b9e042b6",
+    "/home/lzc/lzc/conceptgraph/navigation/lane_instruction_replay_20261211.py": "d4e83d6c2c59574465af174b882aea2a471b5ab09b6f1648fbc4ef1769ece98e",
+    "/home/lzc/lzc/conceptgraph/navigation/navstage2_20261124.py": "9d27c2f2483bdd5b3400090477ba84346e9ece472c0ab587e455c9b469f4f6f5",
+    "/home/lzc/lzc/conceptgraph/navigation/parking_candidate_replay_20261211.py": "04c8c1bf3e749aafe8ed187ed079d8dfa906c6f1a89e90f1dce8030b3a6ecae8",
+    "/home/lzc/lzc/conceptgraph/navigation/vehicle_geometry.py": "ae93a8ae8e9af6d874eafad1d57e5b2e65f54f45b0c90ccbdcc32d79743a9378",
+    "/home/lzc/lzc/conceptgraph/scenegraph/vehicle_center.py": "10b97c11372b4b6e91e8cc6f0f255472f84b5f85c2677e1512a6e3103c185c28",
+    "/home/lzc/lzc/conceptgraph/vlm/qwen_navigation_intent.py": "37a85121a3142783e6af34e0cefb1831404591e18dc91aa4d06f8638bccbf540",
+    "/home/lzc/lzc/dataset/qwen/qnext_20261124_v1/validation_full.jsonl": "43e05aa6b193db24a7d3fbd4551ed237ebc4fd97185b78601ca664d291ba30df",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/navigation_review_portal_20261211_v2/evidence/scene-0009_f25_straight-natural__graph.json": "db8861a6414b16965524cecd9fd655edcac4f68294a2ba2d9ffb7f118049a78b",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/navigation_review_portal_20261211_v2/evidence/scene-0193_f4_follow-nearest-same-route-v2__graph.json": "9101cdea69ddd4aacf48f2284207a3f79e43e31faa20437aaf626cf8275aaed0",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/navigation_review_portal_20261211_v2/evidence/scene-0394_f30_turn_right__graph.json": "4b2ae8b6d768ba62b85f380e1456dac472b5c9f983810048d1f0c01a9cdceb11",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nu_task_selected99_20261126_confirmation_local_v1/scene-0019/method_predictions.jsonl": "4537b2064e5256fdb65604b9b38061aee5c03b00ba625db333c259aed390f214",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nu_task_selected99_20261126_retrieval_local_v1/scene-0012/evaluation.jsonl": "875b45996f331c4c6912c8b5cd34ee2bad28878f05ac69e8fb9c1108564c4bbf",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nu_task_selected99_20261126_retrieval_local_v1/scene-0012/method_predictions.jsonl": "c573ba1bca85f114e04e84fb5cf8828c12c671d127c52532bbaf924a9a54e07c",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nu_task_selected99_20261126_retrieval_local_v1/scene-0019/method_predictions.jsonl": "2c55216611a4cc471b4f776558d66b0f7616d65b7434e8e99faceffc168c943f",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/scene-0075.jsonl.gz": "8b2eea167d62137fe7de758774cee62fe9bad378dc1d47802ae326fe38e2d067",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/scene-0916.jsonl.gz": "f983c85a49ae995491ad6642c05c1d9f3345f8c885c416065d93a4d6ee54e13f",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0075/frames.jsonl.xz": "6a16824959c02ca07831013af6684684aae4b82f6c60275cbc54490522c20f86",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0916/frames.jsonl.xz": "63f49fee040660efaa7e9ecb8691aae65b0f98e40cdff6922d1b86429f72a02c",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/parking_candidate_review_20261211_release_v1/between_vehicles_scene-0128_10.json": "f5213b7c8e9dd0e017b245b77bd0d84c550a2ad51b42eb0e6691f4e9fd0d25ba",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/parking_candidate_review_20261211_release_v1/pedestrian_curb_scene-0102_22.json": "758447ab2e31383ae7dca9b2974cb31cc185ba3aeb6688c0b55bc9638f77a970",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/structure_subset_development_navigation_20261209_v1/summary.json": "f54dc7031beb78b99c7c2819162946d50d41e3eaa2a6ec9328da5109cd4a2960",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_planning_20261208_v1/planning_by_task.jsonl.gz": "4ce40ca708c150b8e86674ae83e7a92daa620f9f3eac9e46b877bb3993aa4c35",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_selected99_20261208_v1/by_frame.jsonl.gz": "d28e637d89c864d718b8dbf3fbbd295bf38754107f77cd8c8b767ed7e166be07",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_selection_20261208_v1/selection_by_task.jsonl.gz": "b9c66e42282f375022b9b1b93c93d09b9b8ec2786f1daf8487495529f53cb01d",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/qwen_intent_graph_20261208_v3/model_intents.jsonl": "2c6076418ae1acaf6a0bfbad3c592266a2fcd7a77e48a68c51ae981e727dbbf1",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/qwen_intent_graph_20261208_v3/qwen_intent_graph_predictions.jsonl": "e3cbfb4fcc362ded3c08022139cfea867233174cc6d95b9860e94eea425bc7d7",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/qwen_navigation_scope_20261209_v1/summary.json": "0e83ed34afa5e246d23aa7f491cb72963f866cb416f069a9ec0d2c9377cda459"
+  }
+}

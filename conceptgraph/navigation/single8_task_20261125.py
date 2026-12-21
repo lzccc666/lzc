@@ -72,15 +72,19 @@ def pair_matches(edges,subject,reference,requested,*,near_m=6.,positions=None):
     return bool(description is not None and label_matches(description['relation'],requested)),description
 
 
-def select(protocol,query,records,predictions,pose,idx,stamp,*,confirmed=False):
+def select(protocol,query,records,predictions,pose,idx,stamp,*,confirmed=False,parsed=None):
     from conceptgraph.scenegraph.relation_single8_20261125 import build_edges_from_centers
-    parsed=parse_query(query);forward=np.asarray(pose)[:2,2];forward=forward/np.linalg.norm(forward)
+    parsed=parse_query(query) if parsed is None else parsed
+    forward=np.asarray(pose)[:2,2];forward=forward/np.linalg.norm(forward)
     positions={r['node_id']:r['center_world_m'] for r in records}
     if len(positions)!=len(records):raise AssertionError('duplicate_input_node_identity')
     edges=build_edges_from_centers([dict(id=r['node_id'],center=r['center_world_m']) for r in records],forward,max_distance_m=12.)
     anchors=[r for r in records if r['category'] in parsed['anchor_categories']]
     allowed={r['original_index']:True for r in records}
-    if confirmed:
+    required=parsed.get("motion","any")
+    if required!="any":
+        allowed={r["original_index"]: r["verified_motion_state"]==required for r in records}
+    elif confirmed:
         from conceptgraph.completion.relation_nav_runtime_20261125 import adapt_nodes
         safe=copy.deepcopy(records)
         for node in safe:
@@ -92,9 +96,11 @@ def select(protocol,query,records,predictions,pose,idx,stamp,*,confirmed=False):
         candidate_ids=[],eligible_original_indices=[],visible_original_indices=[r['original_index'] for r in records],
         static_condition_requested=parsed['requires_static'],static_condition_verified=False,
         selection_kind='confirmed_static_selection' if confirmed else 'object_retrieval_diagnostic',
-        motion_filter_applied=confirmed,GT_in_method=False,Qwen_calls=0,vehicle_safety_authorized=False,trajectory_generated=False,
+        motion_filter_applied=confirmed or required!='any',required_motion=required,GT_in_method=False,Qwen_calls=0,vehicle_safety_authorized=False,trajectory_generated=False,
         relation_contract='single8_45deg_source_relative_target',reference_frame='CAM_FRONT_optical_forward_XY_proxy',
         reference_original_indices=[r['original_index'] for r in anchors],graph_pair_edges=len(edges))
+    if "motion" in parsed:
+        result["selection_kind"]="task_selection"
     if not parsed['supported']:
         result.update(status='UNSUPPORTED_QUERY',reason=parsed['reason']);return result
     if parsed['relation']:
@@ -117,9 +123,9 @@ def select(protocol,query,records,predictions,pose,idx,stamp,*,confirmed=False):
                   candidate_scores=[dict(original_index=v[1],distance_m=v[0],relation_witnesses=v[3]) for v in candidates])
     if candidates:
         _,index,node,_=candidates[0]
-        result.update(status='CONFIRMED_STATIC_TARGET' if confirmed else 'OBJECT_RETRIEVAL_PROPOSAL',
+        result.update(status='TASK_TARGET' if 'motion' in parsed else ('CONFIRMED_STATIC_TARGET' if confirmed else 'OBJECT_RETRIEVAL_PROPOSAL'),
             selected_id=index,selected_original_index=index,selected_source_node_id=node['node_id'],
-            static_condition_verified=confirmed,
+            static_condition_verified=confirmed or required=='static',
             selected_motion_evidence=dict(estimated=node.get('estimated_motion_state',node.get('legacy_motion_state','unknown')),
                                          verified=node.get('verified_motion_state',node.get('motion_state','unknown'))))
     return result

@@ -1,0 +1,39 @@
+{
+  "file_sha256": {
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_planning_20261208_v1/planning_by_task.jsonl.gz": "4ce40ca708c150b8e86674ae83e7a92daa620f9f3eac9e46b877bb3993aa4c35",
+    "/home/lzc/lzc/dataset/processed/navstage2_20261124_v2/method_inputs.jsonl": "1eda724fed59032875a3c92b5051533594858c0f87789323a0249b2fc70c7894",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0394/frames.jsonl.xz": "9dc61abff5a135ebc3f18b3eeff01ad77e62aa57caad4a8ea11e8f592e75d145",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0394/source_members.json": "3dd4d304c119bee893066fc603fb958a882875cbe0d0047b45e54a50e1c762b3",
+    "/home/lzc/lzc/dataset/processed/nuscenes_selected99_single8_local_v1/geometry/scene-0394.json": "9408b84910d727e321d90cdc1c9b64b52ffeea5f5502a9e88b1cf62eead3ffbb",
+    "/home/lzc/lzc/dataset/nuscenes_map_expansion/expansion/boston-seaport.json": "fc33712481efd763be39ce7edca0ec924d2d1fe20e1c89d52e21bf43d86e6b59",
+    "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n008-2018-08-31-11-56-46-0400__CAM_FRONT__1535731286762404.jpg": "739e0399cf729307456bdb30e198b21e2222c25afdf548c77248b4209219c4c5",
+    "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/sweeps/LIDAR_TOP/n008-2018-08-31-11-56-46-0400__LIDAR_TOP__1535731286746270.pcd.bin": "8f70cd1b0e8170d2325f8bb8c9a1c2a7bb898e180e84b58ed36021dc9df5bddb"
+  },
+  "bbox": [
+    97.8193359375,
+    487.62359619140625,
+    324.2260437011719,
+    600.8242797851562
+  ],
+  "observation": "scene-0394:16:CAM_FRONT:1535731286.762404:2",
+  "sample": "8f270dabb5364047b2c2d1824d99140a",
+  "lidar_count": 34656,
+  "coordinates_m": {
+    "target": [
+      -8.84598071439079,
+      19.759046660416768
+    ],
+    "A": [
+      0.08195646627875686,
+      15.423164499941699
+    ],
+    "B": [
+      0.10672382810824743,
+      18.412821945609657
+    ],
+    "end": [
+      0.07842158246957887,
+      15.049754320957092
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "S2_6 union6 <=20m XY to current CAM_FRONT, matching-before-filter prohibited",
+  "counts": {
+    "predictions": 47523,
+    "truth": 21373,
+    "true_positive": 18807,
+    "unmatched_predictions": 28716,
+    "false_negative": 2566,
+    "duplicate_nodes": 6323,
+    "frames": 3943,
+    "same_class_3m_GT_occupied": 6323,
+    "different_class_only_within_3m": 4731,
+    "no_GT_within_3m": 17662
+  },
+  "logs": 40,
+  "wall_s": 17.691538930987008,
+  "limits": [
+    "Categories are mutually exclusive geometric diagnostics, not verified detection error causes",
+    "Repeated observations are not unique physical objects",
+    "Same-class occupied count equals original duplicate_nodes in every frame"
+  ]
+}

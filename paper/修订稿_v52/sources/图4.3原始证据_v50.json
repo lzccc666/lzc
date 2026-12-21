@@ -1,0 +1,40 @@
+{
+  "file_sha256": {
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/thesis_unified_20261215_v2/4.3.json": "201aaab0fffdaaa4a83fcedfa542a4bf155153ac49d6280a1aad1b390f114392",
+    "/home/lzc/lzc/dataset/processed/navstage2_20261124_v2/method_inputs.jsonl": "1eda724fed59032875a3c92b5051533594858c0f87789323a0249b2fc70c7894",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0386/frames.jsonl.xz": "10262470e5f1203553c539823de49059c5a346973318708fa37a12ea673c4e8c",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/scene-0386/source_members.json": "01c2ee8f03342eb9ca52f3badfba0f747eaa902f55e8ff71047307e118a1a86b",
+    "/home/lzc/lzc/dataset/processed/nuscenes_selected99_single8_local_v1/geometry/scene-0386.json": "9cd8d24207bb83443bb6dac4dcfc8342fa64dbe9d2436e99f3155679a11914a4",
+    "/home/lzc/lzc/dataset/nuscenes_map_expansion/expansion/singapore-onenorth.json": "17939122b940d7faff50fa7ff623ded7f739549a781c32dff1ecd1ac7bebca02",
+    "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/samples/CAM_FRONT/n015-2018-08-03-15-31-50+0800__CAM_FRONT__1533281881112460.jpg": "f6b8b3f3941ca363aa858a6e2a10818ca27096618187adc24380952e0e191b48",
+    "/home/lzc/lzc/dataset/raw/nuscenes_selected99_single8_local_v1/archive04/sweeps/LIDAR_TOP/n015-2018-08-03-15-31-50+0800__LIDAR_TOP__1533281881101037.pcd.bin": "7f100750eec074cb95857c206b40ffafa80cfd38bcb6a04bcdb3b18d71b9489f",
+    "/home/lzc/lzc/outputs/results/qwen/validation/iterations/thesis_route_intents_20261215_v1/replay.json": "a04f681a03ba444a4a4ba88c2bce485f7d66a739e4e036e4f5d9d952d5eebf71"
+  },
+  "bbox": [
+    962.0853271484375,
+    472.46356201171875,
+    1178.65234375,
+    636.49462890625
+  ],
+  "observation": "scene-0386:6:CAM_FRONT:1533281881.112460:0",
+  "sample": "ee60ecaf4fa6444ca41da3c6fec6e820",
+  "lidar_count": 34720,
+  "coordinates_m": {
+    "target": [
+      2.1988240207735457,
+      16.006189059946223
+    ],
+    "A": [
+      -0.050840367376927986,
+      6.419256625833436
+    ],
+    "B": [
+      0.008825548723255139,
+      8.666242079844043
+    ],
+    "end": [
+      -0.0027399727448633726,
+      8.347922269279488
+    ]
+  }
+}

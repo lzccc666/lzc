@@ -1,0 +1,19 @@
+{
+  "status": "passed_numeric_and_receipts",
+  "receipts": {
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/inference_complete.json": "e9f0fefdad2bd7ffc58ee373581d42612514e1ade22774937a7e7fa02b5bf154",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/evaluation/summary.json": "5249b3c712ca2257016e8e134adddf27ec13e24b8f630ba23dec6b026ea8b703",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/sharedscan_evaluation/summary.json": "49bdd01f6e30305fa5352626b9bf0cc740417605c95770881a4b6d06ccd630ff",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/statistics/summary.json": "069028fbd1469a0c2d723cf05815f08f0f3fbfaadb315d1e73f6af9a523925d7",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/nuscenes_selected99_single8_local_v1/navigation_summary.json": "127726426d377f92cc745d376b57ca96c7c138b1ba0fe4012293ff182a25b176",
+    "/home/lzc/lzc/dataset/processed/nuscenes_selected99_single8_local_v1/evaluation_protocol.json": "87ad3ddb6c08a93d55dcbd0d7a698b8e0e402fbc2e11f952ef1f4834387157c4",
+    "/home/lzc/lzc/dataset/processed/nuscenes_selected99_single8_local_v1/sharedscan_auxiliary_protocol_v1.json": "5fc742e45253b7e59f3533f387ed30980ea67306d16dfddeaec2948f1a26c2c5",
+    "/home/lzc/lzc/dataset/processed/nuscenes_selected99_single8_local_v1/statistics_protocol_v1.json": "b127409b1ba79c0b0fed8c3921c372e67e66a7b9b69114880a2555764ba92e4e"
+  },
+  "comparison_sha256": "c8f4c4094c0411400aae1395119f4687af243f9629d48644bcf0e703501e6607",
+  "figures": {
+    "主六条件_共同分母.svg": "7e8cddc006c7a73a1d229a03e513b85374b722f773215b50f6721b8fc47bd70b",
+    "召回率_配对区间.svg": "6eb7de1fab788d46aa43e89600f9fc13f2cf7a58d8453a2e1d0d3e4d642216c0"
+  },
+  "navigation_scope": "38 scenes; legacy1115 695/420; unified1200 138/1002/60 pending"
+}

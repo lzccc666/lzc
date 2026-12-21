@@ -1,0 +1,273 @@
+{
+  "20 m 场景F1变化（百分点）": {
+    "最小值、中位数、最大值、极差": [
+      6.337593106666986,
+      15.007703789301374,
+      28.4321608040201,
+      22.094567697353114
+    ],
+    "最小值和最大值场景（增幅、场景、标注数、两组预测数、两组配对数）": [
+      [
+        6.337593106666986,
+        "scene-0916",
+        747,
+        1137,
+        827,
+        686,
+        623
+      ],
+      [
+        28.4321608040201,
+        "scene-0271",
+        94,
+        206,
+        105,
+        87,
+        86
+      ]
+    ]
+  },
+  "50 m 场景F1变化（百分点）": {
+    "最小值、中位数、最大值、极差": [
+      4.188660017840029,
+      14.805624483043836,
+      35.143713630752956,
+      30.955053612912927
+    ],
+    "最小值和最大值场景（增幅、场景、标注数、两组预测数、两组配对数）": [
+      [
+        4.188660017840029,
+        "scene-0324",
+        1601,
+        1736,
+        1135,
+        990,
+        869
+      ],
+      [
+        35.143713630752956,
+        "scene-0184",
+        58,
+        154,
+        49,
+        42,
+        40
+      ]
+    ]
+  },
+  "表5.12 相机数量对对象覆盖和相邻帧换号的影响": [
+    [
+      "单相机",
+      "1102",
+      "4690",
+      "396",
+      "8.44",
+      "19.20"
+    ],
+    [
+      "三相机",
+      "2182",
+      "10182",
+      "1307",
+      "12.84",
+      "31.43"
+    ],
+    [
+      "六相机",
+      "2883",
+      "24351",
+      "3458",
+      "14.20",
+      "38.01"
+    ]
+  ],
+  "重现记录（两端均配对、同号、换号、无法判定）": [
+    [
+      75,
+      55,
+      20,
+      2461
+    ],
+    [
+      341,
+      224,
+      117,
+      2195
+    ],
+    [
+      1136,
+      727,
+      409,
+      1400
+    ]
+  ],
+  "表5.13 六种地图约束下的路径搜索结果": [
+    [
+      "自由空间",
+      "7",
+      "0",
+      "0",
+      "0",
+      "136"
+    ],
+    [
+      "可行驶区域",
+      "7",
+      "28",
+      "0",
+      "0",
+      "108"
+    ],
+    [
+      "车道区域",
+      "7",
+      "0",
+      "19",
+      "0",
+      "117"
+    ],
+    [
+      "车道＋方向",
+      "7",
+      "0",
+      "56",
+      "2",
+      "78"
+    ],
+    [
+      "车道＋连接",
+      "7",
+      "0",
+      "20",
+      "37",
+      "79"
+    ],
+    [
+      "车道＋方向＋连接",
+      "7",
+      "0",
+      "30",
+      "46",
+      "60"
+    ]
+  ],
+  "车道连接与增加方向条件的配对（空值为未生成）": [
+    [
+      null,
+      null,
+      64
+    ],
+    [
+      true,
+      true,
+      51
+    ],
+    [
+      false,
+      true,
+      6
+    ],
+    [
+      false,
+      false,
+      3
+    ],
+    [
+      false,
+      null,
+      19
+    ]
+  ],
+  "60条路线的重复计数": {
+    "rectangle_outside_lane_union": 39,
+    "rectangle_outside_drivable": 56,
+    "起点": 12,
+    "终点": 58,
+    "三种均有": 18,
+    "点和车道均通过": 30,
+    "rectangle_intersects_observed_obstacle": 36
+  },
+  "scene-0016剩余路程（m）": 7.035533905932738,
+  "表5.14 目标接近任务的逐项检查结果": [
+    [
+      "未生成",
+      "无可用前视节点",
+      "15",
+      "22.39"
+    ],
+    [
+      "未生成",
+      "无符合指令的候选对象",
+      "34",
+      "50.75"
+    ],
+    [
+      "未生成",
+      "候选接近点规划未通过",
+      "3",
+      "4.48"
+    ],
+    [
+      "已生成",
+      "目标身份未能确认",
+      "5",
+      "7.46"
+    ],
+    [
+      "已生成",
+      "目标正确，停车距离超限",
+      "1",
+      "1.49"
+    ],
+    [
+      "已生成",
+      "各项检查均通过",
+      "9",
+      "13.43"
+    ]
+  ],
+  "scene-0252候选、停车预测框、停车标注距离（m）": [
+    7.465727308133089,
+    7.8269716873222785,
+    8.348711520894637
+  ],
+  "跟车案例": [
+    {
+      "failures": [],
+      "geometry_time_feasible": true,
+      "joint_success": false,
+      "method_status": "PREDICTED_GEOMETRY_TIME_TRAJECTORY",
+      "predicted_trajectory_emitted": true,
+      "selected_identity_correct": false,
+      "source_has_target": true,
+      "task_id": "scene-0013:f10:follow-nearest-same-route-v1",
+      "trajectory_geometry_time_passed": true
+    },
+    {
+      "failures": [
+        "no_forward_progress"
+      ],
+      "geometry_time_feasible": false,
+      "joint_success": false,
+      "method_status": "PREDICTED_GEOMETRY_TIME_TRAJECTORY",
+      "predicted_trajectory_emitted": true,
+      "selected_identity_correct": true,
+      "source_has_target": true,
+      "task_id": "scene-0042:f10:follow-nearest-same-route-v1",
+      "trajectory_geometry_time_passed": false
+    }
+  ],
+  "来源SHA256": {
+    "/home/lzc/lzc/conceptgraph/completion/follow_rule_20261124_experiment.py": "28de8cd78aa11b0ecc31cc3b9239931e9043b7a1c85cdc5b5cb136ccca6c652e",
+    "/home/lzc/lzc/conceptgraph/completion/map_constraint_ablation.py": "7d9471cc181fc98cb7f5f00f9473e5c88b4944e8443473e8139ff89c620863fb",
+    "/home/lzc/lzc/conceptgraph/completion/temporal_identity_evaluation.py": "c5a57b4edc7ee979888b139988f99a8df62031985fec9b3b73b5b49581f59b15",
+    "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/ablations/map_constraints_dev_full_001/cases.jsonl": "26872a87b2f5f3338e0fe3ebdc45654a3059c99826bedac8cea38e3c43795e57",
+    "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/ablations/map_constraints_dev_full_001/release.json": "6af804bef95232babe302e49b7e6066f39a0bd3fd30a1089a78c3969309bb6e8",
+    "/home/lzc/lzc/outputs/project_v2/thesis_completion_v1/annotation/reference_regions_reserved_full_003/contexts/scene-0252_0016.json": "aaa6f104da356e0d4d70c7b897e1fe9d0d3c066961cc3ac9352a6065f11db542",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/selected69_range50_20261210_v1/by_scene.json": "055bf7610cf6aa8ae0f5e2fe96d6ecb0689ad2303b566b5d26863d709d7aae1c",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/structure_subset_development_navigation_20261209_v1/summary.json": "f54dc7031beb78b99c7c2819162946d50d41e3eaa2a6ec9328da5109cd4a2960",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_follow_20261208_v1/baseline/evaluation.jsonl": "c4675f2e7a2e2b8fd68fa2de00cd98039a09d9af6104bd9c65c588d910a86e16",
+    "/home/lzc/lzc/outputs/results/nuscenes/validation/iterations/vehicle_center_planning_20261208_v1/planning_by_task.jsonl.gz": "4ce40ca708c150b8e86674ae83e7a92daa620f9f3eac9e46b877bb3993aa4c35",
+    "/home/lzc/lzc/scripts/vehicle_center_navigation_20261208.py": "9b85b214cf89d9f6d7ac55eb50190fb3f7cd6b6e901e824a0d55b3a593f062b8"
+  }
+}
